@@ -20,11 +20,11 @@
   "Hero": {
     "eyebrow": "Costume sur mesure · En ligne",
     "title": "Un costume <em>taillé</em> pour vous.",
-    "description": "Deux pièces sur mesure à <price>645 €</price>, construction semi-entoilée et épaule cousue main, livré en 2 à 3 semaines. Rendez-vous privé avec Luc pour définir votre style et prendre vos mesures ensemble.",
+    "description": "Deux pièces sur mesure à <price>445 €</price>, chemise incluse, construction semi-entoilée et épaule cousue main, livré en 2 à 3 semaines. Rendez-vous privé avec Luc pour définir votre style et prendre vos mesures ensemble.",
     "configureCta": "Configurer mon costume",
     "howItWorksCta": "Comment ça marche",
     "stripPrice": "Prix tout inclus",
-    "stripPriceValue": "645 €",
+    "stripPriceValue": "445 €",
     "stripDelay": "Délai de livraison",
     "stripDelayValue": "2 – 3 semaines",
     "stripAppointment": "Rendez-vous avec Luc",
@@ -38,29 +38,29 @@
     "suit": {
       "label": "Costume Deux Pièces",
       "sub": "La formule complète",
-      "price": "À partir de 645 €",
-      "description": "Blazer et pantalon assortis, taillés sur mesure selon vos proportions et votre style.",
+      "price": "À partir de 445 €",
+      "description": "Blazer et pantalon assortis, plus une chemise incluse, taillés sur mesure selon vos proportions et votre style.",
       "photoAlt": "Costume rayures"
     },
     "blazer": {
       "label": "Blazer sur mesure",
       "sub": "Haut uniquement",
-      "price": "À partir de 475 €",
+      "price": "À partir de 288 €",
       "description": "Un blazer seul pour compléter un pantalon existant ou porter en casual.",
       "photoAlt": "Blazer navy rayures"
     },
     "trousers": {
       "label": "Pantalon sur mesure",
       "sub": "Bas uniquement",
-      "price": "À partir de 199 €",
+      "price": "À partir de 188 €",
       "description": "Pantalon de costume ou chino, coupé selon votre morphologie et vos préférences.",
       "photoAlt": "Pantalon costume rayures"
     },
     "shirt": {
-      "label": "Chemise sur mesure",
-      "sub": "Réglée en une fois",
-      "price": "135 €",
-      "description": "Col, poignet, tissu et coupe choisis avec Luc — livrée comme le reste, en 2 à 3 semaines.",
+      "label": "Chemises sur mesure",
+      "sub": "88 € la chemise, minimum 3",
+      "price": "238 € le lot de 3",
+      "description": "Col, poignet, tissu et coupe choisis avec Luc — livrées comme le reste, en 2 à 3 semaines.",
       "photoAlt": ""
     }
   },
@@ -106,7 +106,7 @@
     "item3Title": "Épaule cousue main",
     "item3Body": "L'épaule milanaise est montée à la main par notre atelier : une finition que l'on retrouve normalement sur des costumes bien plus chers.",
     "item4Title": "Prix transparent",
-    "item4Body": "645 € tout inclus : rendez-vous, production, contrôle qualité et livraison. Aucun frais caché.",
+    "item4Body": "445 € tout inclus : rendez-vous, production, contrôle qualité et livraison, chemise comprise. Aucun frais caché.",
     "item5Title": "Contrôle avant expédition",
     "item5Body": "Votre pièce est inspectée avant d'être expédiée. Elle quitte l'atelier uniquement si elle est conforme.",
     "item6Title": "Suivi après livraison",
@@ -117,7 +117,7 @@
     "heading": "Votre costume vous attend.",
     "configureCta": "Configurer mon costume",
     "learnMoreCta": "En savoir plus",
-    "stat1Value": "645 €",
+    "stat1Value": "445 €",
     "stat1Label": "Tout inclus",
     "stat2Value": "2–3 sem.",
     "stat2Label": "Délai de livraison",
@@ -139,7 +139,7 @@
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Costume sur mesure",
-      "description": "Costume deux pièces sur mesure à 645 €, livré en 2 à 3 semaines. Rendez-vous privé avec Luc pour prendre vos mesures ensemble."
+      "description": "Costume deux pièces sur mesure à 445 €, chemise incluse, livré en 2 à 3 semaines. Rendez-vous privé avec Luc pour prendre vos mesures ensemble."
     },
     "customize": {
       "title": "Configurez votre pièce — SLY Atelier",
@@ -458,7 +458,7 @@
       "types": {
         "suit": {
           "label": "Costume Deux Pièces",
-          "sub": "Blazer + Pantalon"
+          "sub": "Blazer + Pantalon + Chemise"
         },
         "blazer": {
           "label": "Blazer",
@@ -469,8 +469,8 @@
           "sub": "Bas uniquement"
         },
         "shirt": {
-          "label": "Chemise sur mesure",
-          "sub": "Réglée en une fois"
+          "label": "Chemises sur mesure",
+          "sub": "Lot de 3, réglé en une fois"
         }
       },
       "jacketStyles": {
@@ -890,7 +890,11 @@
       "deposit": "Acompte à régler",
       "delay": "Délai",
       "delayValue": "2 – 3 semaines",
-      "jacketPocket": "Poches"
+      "jacketPocket": "Poches",
+      "shirtIncluded": "Chemise incluse",
+      "shirtIncludedValue": "1 chemise — tissu et coupe à définir avec Luc pendant le rendez-vous",
+      "shirtLot": "Quantité",
+      "shirtLotValue": "Lot de 3 chemises — tissus et variantes à définir avec Luc pendant le rendez-vous"
     },
     "resume": {
       "title": "Reprendre votre configuration ?",
@@ -903,15 +907,5 @@
       "title": "Poches de la veste",
       "subtitle": "Le style des poches change le rendu global de la veste."
     }
-  },
-  "GenderGate": {
-    "eyebrow": "SLY Atelier",
-    "mensLabel": "Homme",
-    "mensSub": "Costume, veste, pantalon, chemise — sur mesure.",
-    "mensCta": "Découvrir",
-    "mensImageAlt": "Costume sur mesure SLY Atelier",
-    "womensLabel": "Femme",
-    "womensSub": "Le sur-mesure féminin arrive bientôt.",
-    "womensCta": "En savoir plus"
   }
 }

@@ -10,10 +10,10 @@ const BESPOKE_TYPES = ["suit", "blazer", "trousers", "shirt"] as const;
 type BespokeType = (typeof BESPOKE_TYPES)[number];
 
 const TYPE_DESCRIPTIONS: Record<BespokeType, string> = {
-  suit: "Costume deux pièces — veste et pantalon.",
+  suit: "Costume deux pièces — veste et pantalon, chemise incluse.",
   blazer: "Une veste seule, sans pantalon assorti.",
   trousers: "Un pantalon seul.",
-  shirt: "Une chemise, réglée en une fois.",
+  shirt: "Lot de 3 chemises minimum, réglé en une fois.",
 };
 
 const STEPS = [

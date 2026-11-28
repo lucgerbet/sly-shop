@@ -72,6 +72,13 @@ describe("buildSummaryRows", () => {
     expect(rowValue(rows, "Acompte à régler")).toMatch(/^\d+ €$/);
   });
 
+  it("flags the included shirt on a suit order, and the new price", () => {
+    const rows = buildSummaryRows({ ...emptyConfig, type: "suit" });
+    expect(rowValue(rows, "Chemise incluse")).toContain("1 chemise");
+    expect(rowValue(rows, "Prix")).toBe("445 €");
+    expect(rowValue(buildSummaryRows({ ...emptyConfig, type: "blazer" }), "Chemise incluse")).toBeUndefined();
+  });
+
   it("shows shirt-specific rows, no jacket/trouser rows, and a single full-payment row instead of a deposit", () => {
     const config: Config = {
       ...emptyConfig,
@@ -93,6 +100,7 @@ describe("buildSummaryRows", () => {
     expect(rowValue(rows, "Couleur / Motif")).toBeUndefined();
     expect(rowValue(rows, "Mensurations")).toBe("tour de cou 40cm · manches 64cm");
     expect(rowValue(rows, "Acompte à régler")).toBeUndefined();
-    expect(rowValue(rows, "Montant à régler")).toBe("135 € (payé en une fois)");
+    expect(rowValue(rows, "Montant à régler")).toBe("238 € (payé en une fois)");
+    expect(rowValue(rows, "Quantité")).toContain("Lot de 3 chemises");
   });
 });

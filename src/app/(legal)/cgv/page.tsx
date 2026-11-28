@@ -38,8 +38,9 @@ export default function CGV() {
           <section>
             <h2 className="text-ink font-medium mb-2">3. Prix et acompte</h2>
             <p>
-              Les prix sont indiqués en euros, toutes taxes comprises. Le prix du costume deux pièces est de 645 €
-              (575 € sur présentation d&apos;un code promotionnel valide). Pour réserver
+              Les prix sont indiqués en euros, toutes taxes comprises. Le prix du costume deux pièces, chemise incluse, est de 445 €
+              ; le blazer seul est à 288 €, le pantalon seul à 188 €. La chemise sur mesure est vendue 88 € l&apos;unité,
+              avec un minimum de commande de 3 chemises pour 238 €, réglées en une fois. Pour réserver
               le rendez-vous vidéo, un acompte de 150 € est réglé en ligne. Cet acompte est déduit du prix total de
               la commande. Le solde est réglé après validation des choix et des mesures lors du rendez-vous.
             </p>
