@@ -458,8 +458,8 @@ function StepColor({ config, setConfig }: { config: Config; setConfig: React.Dis
 // configuration at all: the lead-capture call fires the moment this step is
 // completed, well before the client would otherwise reach payment.
 // Flat swatch grid, not the suit's family→shade→solid/pattern cascade — no
-// real shirt-fabric photos exist yet, and an 88€ shirt doesn't warrant the
-// same depth of choice as a 445€ suit. See SHIRT_FABRICS in data.ts.
+// real shirt-fabric photos exist yet, and a 135€ shirt doesn't warrant the
+// same depth of choice as a 645€ suit. See SHIRT_FABRICS in data.ts.
 function StepShirtColor({ config, set }: { config: Config; set: (k: keyof Config, v: string | boolean) => void }) {
   const t = useTranslations("Configurator.shirtColor");
   const shirtFabrics = useLocalizedOptions("shirtFabrics", SHIRT_FABRICS);

@@ -21,10 +21,10 @@ export const OCCASIONS = [
 ];
 
 export const TYPES = [
-  { id: "suit", label: "Costume Deux Pièces", sub: "Blazer + Pantalon + Chemise", price: "445 €" },
-  { id: "blazer", label: "Blazer", sub: "Haut uniquement", price: "288 €" },
-  { id: "trousers", label: "Pantalon", sub: "Bas uniquement", price: "188 €" },
-  { id: "shirt", label: "Chemises sur mesure", sub: "Lot de 3, réglé en une fois", price: "238 €" },
+  { id: "suit", label: "Costume Deux Pièces", sub: "Blazer + Pantalon", price: "645 €" },
+  { id: "blazer", label: "Blazer", sub: "Haut uniquement", price: "475 €" },
+  { id: "trousers", label: "Pantalon", sub: "Bas uniquement", price: "199 €" },
+  { id: "shirt", label: "Chemise sur mesure", sub: "Réglée en une fois", price: "135 €" },
 ];
 
 // Trouser cuts — the single style choice for both the "suit" trouser section
@@ -324,7 +324,7 @@ export const TROUSER_LININGS = [
 // The shirt fabric picker is deliberately a single flat list, not the suit's
 // family→shade→solid/pattern cascade — no real fabric photos exist for shirt
 // cotton yet (unlike the 6 wool swatches under public/photos/fabrics/), and a
-// 88€ shirt doesn't warrant the same depth of choice as a 445€ suit. Flat hex
+// 135€ shirt doesn't warrant the same depth of choice as a 645€ suit. Flat hex
 // swatches only, same honest "no photo yet" pattern already used for the
 // suit shades that don't have a texture photo either.
 export const SHIRT_FABRICS = [

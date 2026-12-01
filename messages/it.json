@@ -20,11 +20,11 @@
   "Hero": {
     "eyebrow": "Abito su misura · Online",
     "title": "Un abito <em>fatto</em> per te.",
-    "description": "Un abito due pezzi su misura a <price>445 €</price>, camicia inclusa, costruzione semi-sfoderata e spalla cucita a mano, consegnato in 2-3 settimane. Un appuntamento privato con Luc per definire il tuo stile e prendere le misure insieme.",
+    "description": "Un abito due pezzi su misura a <price>645 €</price>, costruzione semi-sfoderata e spalla cucita a mano, consegnato in 2-3 settimane. Un appuntamento privato con Luc per definire il tuo stile e prendere le misure insieme.",
     "configureCta": "Configura il mio abito",
     "howItWorksCta": "Come funziona",
     "stripPrice": "Prezzo tutto incluso",
-    "stripPriceValue": "445 €",
+    "stripPriceValue": "645 €",
     "stripDelay": "Tempi di consegna",
     "stripDelayValue": "2 – 3 settimane",
     "stripAppointment": "Appuntamento con Luc",
@@ -38,28 +38,28 @@
     "suit": {
       "label": "Abito due pezzi",
       "sub": "La formula completa",
-      "price": "A partire da 445 €",
-      "description": "Giacca e pantaloni coordinati più una camicia inclusa, tagliati su misura secondo le tue proporzioni e il tuo stile.",
+      "price": "A partire da 645 €",
+      "description": "Giacca e pantaloni coordinati, tagliati su misura secondo le tue proporzioni e il tuo stile.",
       "photoAlt": "Abito a righe"
     },
     "blazer": {
       "label": "Giacca su misura",
       "sub": "Solo capo superiore",
-      "price": "A partire da 288 €",
+      "price": "A partire da 475 €",
       "description": "Una giacca da sola, da abbinare a un pantalone che hai già o da indossare in versione casual.",
       "photoAlt": "Giacca blu a righe"
     },
     "trousers": {
       "label": "Pantalone su misura",
       "sub": "Solo capo inferiore",
-      "price": "A partire da 188 €",
+      "price": "A partire da 199 €",
       "description": "Pantalone da abito o chino, tagliato secondo la tua corporatura e le tue preferenze.",
       "photoAlt": "Pantalone da abito a righe"
     },
     "shirt": {
-      "label": "Camicie su misura",
-      "sub": "88 € a camicia, minimo 3",
-      "price": "238 € per 3",
+      "label": "Camicia su misura",
+      "sub": "Pagamento unico",
+      "price": "135 €",
       "description": "Colletto, polsino, tessuto e vestibilità scelti con Luc — consegnata come tutto il resto, in 2-3 settimane.",
       "photoAlt": ""
     }
@@ -106,7 +106,7 @@
     "item3Title": "Spalla cucita a mano",
     "item3Body": "La spalla alla milanese è montata a mano dalla nostra sartoria: una finitura che normalmente si trova solo su abiti molto più costosi.",
     "item4Title": "Prezzo trasparente",
-    "item4Body": "445 € tutto incluso: appuntamento, produzione, controllo qualità e consegna, camicia compresa. Nessun costo nascosto.",
+    "item4Body": "645 € tutto incluso: appuntamento, produzione, controllo qualità e consegna. Nessun costo nascosto.",
     "item5Title": "Controllo prima della spedizione",
     "item5Body": "Il tuo capo viene ispezionato prima di essere spedito. Lascia la sartoria solo se è conforme.",
     "item6Title": "Assistenza dopo la consegna",
@@ -117,7 +117,7 @@
     "heading": "Il tuo abito ti aspetta.",
     "configureCta": "Configura il mio abito",
     "learnMoreCta": "Scopri di più",
-    "stat1Value": "445 €",
+    "stat1Value": "645 €",
     "stat1Label": "Tutto incluso",
     "stat2Value": "2–3 sett.",
     "stat2Label": "Tempi di consegna",
@@ -139,7 +139,7 @@
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Abito su misura",
-      "description": "Abito due pezzi su misura con camicia inclusa a 445 €, consegnato in 2-3 settimane. Appuntamento privato con Luc per prendere le misure insieme."
+      "description": "Abito due pezzi su misura a 645 €, consegnato in 2-3 settimane. Appuntamento privato con Luc per prendere le misure insieme."
     },
     "customize": {
       "title": "Configura il tuo capo — SLY Atelier",
@@ -458,7 +458,7 @@
       "types": {
         "suit": {
           "label": "Abito Due Pezzi",
-          "sub": "Giacca + Pantalone + Camicia"
+          "sub": "Giacca + Pantalone"
         },
         "blazer": {
           "label": "Giacca",
@@ -469,8 +469,8 @@
           "sub": "Solo capo inferiore"
         },
         "shirt": {
-          "label": "Camicie su misura",
-          "sub": "Set da 3, pagato in un'unica soluzione"
+          "label": "Camicia su misura",
+          "sub": "Pagamento unico"
         }
       },
       "jacketStyles": {
@@ -890,11 +890,7 @@
       "deposit": "Acconto da pagare",
       "delay": "Tempistiche",
       "delayValue": "2 – 3 settimane",
-      "jacketPocket": "Tasche",
-      "shirtIncluded": "Camicia inclusa",
-      "shirtIncludedValue": "1 camicia — tessuto e vestibilità da definire con Luc durante l'appuntamento",
-      "shirtLot": "Quantità",
-      "shirtLotValue": "Set da 3 camicie — tessuti e varianti da definire con Luc durante l'appuntamento"
+      "jacketPocket": "Tasche"
     },
     "resume": {
       "title": "Riprendere la tua configurazione?",

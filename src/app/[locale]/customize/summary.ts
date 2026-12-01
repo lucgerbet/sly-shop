@@ -81,8 +81,6 @@ export function buildSummaryRows(config: Config, t: Translator): [string, string
   return [
     [t("summaryRows.occasion"), config.occasion ? opt("occasions", config.occasion, "label") : "—"],
     [t("summaryRows.piece"), selectedType ? opt("types", selectedType.id, "label") : "—"],
-    ...(config.type === "suit" ? [[t("summaryRows.shirtIncluded"), t("summaryRows.shirtIncludedValue")]] as [string, string][] : []),
-    ...(isShirt ? [[t("summaryRows.shirtLot"), t("summaryRows.shirtLotValue")]] as [string, string][] : []),
     ...(isShirt ? [] : [[t("summaryRows.colorMotif"), colorSummary]] as [string, string][]),
     ...(isShirt ? [
       [t("summaryRows.fabric"), config.shirtFabric === "custom" ? t("summaryRows.colorCustom") : selectedShirtFabric ? opt("shirtFabrics", selectedShirtFabric.id, "label") : "—"],

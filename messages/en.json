@@ -20,11 +20,11 @@
   "Hero": {
     "eyebrow": "Made-to-measure suits · Online",
     "title": "A suit <em>tailored</em> for you.",
-    "description": "A two-piece suit made to measure for <price>€445</price>, shirt included, half-canvas construction and hand-stitched shoulders, delivered in 2 to 3 weeks. A private appointment with Luc to define your style and take your measurements together.",
+    "description": "A two-piece suit made to measure for <price>€645</price>, half-canvas construction and hand-stitched shoulders, delivered in 2 to 3 weeks. A private appointment with Luc to define your style and take your measurements together.",
     "configureCta": "Configure my suit",
     "howItWorksCta": "How it works",
     "stripPrice": "All-inclusive price",
-    "stripPriceValue": "€445",
+    "stripPriceValue": "€645",
     "stripDelay": "Delivery time",
     "stripDelayValue": "2 – 3 weeks",
     "stripAppointment": "Appointment with Luc",
@@ -38,28 +38,28 @@
     "suit": {
       "label": "Two-Piece Suit",
       "sub": "The complete formula",
-      "price": "From €445",
-      "description": "Matching jacket and trousers plus an included shirt, tailored to your proportions and your style.",
+      "price": "From €645",
+      "description": "Matching jacket and trousers, tailored to your proportions and your style.",
       "photoAlt": "Striped suit"
     },
     "blazer": {
       "label": "Made-to-measure blazer",
       "sub": "Top only",
-      "price": "From €288",
+      "price": "From €475",
       "description": "A blazer alone to pair with a trousers you already own, or wear casual.",
       "photoAlt": "Striped navy blazer"
     },
     "trousers": {
       "label": "Made-to-measure trousers",
       "sub": "Bottom only",
-      "price": "From €188",
+      "price": "From €199",
       "description": "Suit trousers or chinos, cut to your build and your preferences.",
       "photoAlt": "Striped suit trousers"
     },
     "shirt": {
-      "label": "Made-to-measure shirts",
-      "sub": "€88 per shirt, minimum 3",
-      "price": "€238 for 3",
+      "label": "Made-to-measure shirt",
+      "sub": "Paid in full",
+      "price": "€135",
       "description": "Collar, cuff, fabric and fit chosen with Luc — delivered just like the rest, in 2 to 3 weeks.",
       "photoAlt": ""
     }
@@ -106,7 +106,7 @@
     "item3Title": "Hand-stitched shoulders",
     "item3Body": "The Milanese shoulder is hand-set by our atelier: a finish usually only found on far more expensive suits.",
     "item4Title": "Transparent pricing",
-    "item4Body": "€445 all-inclusive: appointment, production, quality control and delivery, shirt included. No hidden fees.",
+    "item4Body": "€645 all-inclusive: appointment, production, quality control and delivery. No hidden fees.",
     "item5Title": "Inspected before shipping",
     "item5Body": "Your piece is inspected before it ships. It only leaves the atelier once it meets our standard.",
     "item6Title": "Support after delivery",
@@ -117,7 +117,7 @@
     "heading": "Your suit is waiting.",
     "configureCta": "Configure my suit",
     "learnMoreCta": "Learn more",
-    "stat1Value": "€445",
+    "stat1Value": "€645",
     "stat1Label": "All-inclusive",
     "stat2Value": "2–3 wks",
     "stat2Label": "Delivery time",
@@ -139,7 +139,7 @@
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Made-to-measure suits",
-      "description": "A two-piece made-to-measure suit with a shirt included, for €445, delivered in 2 to 3 weeks. A private appointment with Luc to take your measurements together."
+      "description": "A two-piece made-to-measure suit for €645, delivered in 2 to 3 weeks. A private appointment with Luc to take your measurements together."
     },
     "customize": {
       "title": "Configure your piece — SLY Atelier",
@@ -458,7 +458,7 @@
       "types": {
         "suit": {
           "label": "Two-Piece Suit",
-          "sub": "Jacket + Trousers + Shirt"
+          "sub": "Jacket + Trousers"
         },
         "blazer": {
           "label": "Blazer",
@@ -469,8 +469,8 @@
           "sub": "Bottom only"
         },
         "shirt": {
-          "label": "Made-to-measure shirts",
-          "sub": "Set of 3, paid in full"
+          "label": "Made-to-measure shirt",
+          "sub": "Paid in full"
         }
       },
       "jacketStyles": {
@@ -890,11 +890,7 @@
       "deposit": "Deposit due",
       "delay": "Lead time",
       "delayValue": "2 – 3 weeks",
-      "jacketPocket": "Pockets",
-      "shirtIncluded": "Included shirt",
-      "shirtIncludedValue": "1 shirt — fabric and fit to be defined with Luc during the appointment",
-      "shirtLot": "Quantity",
-      "shirtLotValue": "Set of 3 shirts — fabrics and variations to be defined with Luc during the appointment"
+      "jacketPocket": "Pockets"
     },
     "resume": {
       "title": "Resume your configuration?",
