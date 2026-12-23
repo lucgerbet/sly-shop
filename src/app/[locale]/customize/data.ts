@@ -20,11 +20,12 @@ export const OCCASIONS = [
   { id: "daily", label: "Quotidien", sub: "Porté très régulièrement.", detail: "Une pièce polyvalente et confortable, taillée pour durer, au fil des jours.", photo: "/photos/occasions/daily.jpg" },
 ];
 
+// Single-product catalogue (2026-12-23): only the two-piece suit, shirt
+// offered, is sold. The ProductType union below still lists the older piece
+// types so previously saved drafts and the (now unreachable) blazer / trousers
+// / shirt-only flows keep compiling, but nothing links to them any more.
 export const TYPES = [
-  { id: "suit", label: "Costume Deux Pièces", sub: "Blazer + Pantalon", price: "645 €" },
-  { id: "blazer", label: "Blazer", sub: "Haut uniquement", price: "475 €" },
-  { id: "trousers", label: "Pantalon", sub: "Bas uniquement", price: "199 €" },
-  { id: "shirt", label: "Chemise sur mesure", sub: "Réglée en une fois", price: "135 €" },
+  { id: "suit", label: "Costume Deux Pièces", sub: "Chemise sur mesure offerte", price: "699 €" },
 ];
 
 // Trouser cuts — the single style choice for both the "suit" trouser section

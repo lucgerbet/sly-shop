@@ -72,27 +72,10 @@ describe("buildSummaryRows", () => {
     expect(rowValue(rows, "Acompte à régler")).toMatch(/^\d+ €$/);
   });
 
-  it("shows shirt-specific rows, no jacket/trouser rows, and a single full-payment row instead of a deposit", () => {
-    const config: Config = {
-      ...emptyConfig,
-      type: "shirt",
-      shirtFabric: "blanc",
-      shirtFit: "classic",
-      shirtCollar: "italien",
-      shirtCuff: "simple",
-      neckSize: "40",
-      sleeveLength: "64",
-    };
-    const rows = buildSummaryRows(config);
-    expect(rowValue(rows, "Tissu")).toBe("Blanc");
-    expect(rowValue(rows, "Coupe")).toBe("Classique");
-    expect(rowValue(rows, "Col")).toBe("Col italien");
-    expect(rowValue(rows, "Poignet")).toBe("Poignet simple");
-    expect(rowValue(rows, "Style de veste")).toBeUndefined();
-    expect(rowValue(rows, "Coupe du pantalon")).toBeUndefined();
-    expect(rowValue(rows, "Couleur / Motif")).toBeUndefined();
-    expect(rowValue(rows, "Mensurations")).toBe("tour de cou 40cm · manches 64cm");
-    expect(rowValue(rows, "Acompte à régler")).toBeUndefined();
-    expect(rowValue(rows, "Montant à régler")).toBe("135 € (payé en une fois)");
+  it("flags the offered shirt on the suit order and shows the single 699 € price with the 150 € deposit", () => {
+    const rows = buildSummaryRows({ ...emptyConfig, type: "suit" });
+    expect(rowValue(rows, "Chemise offerte")).toContain("1 chemise sur mesure");
+    expect(rowValue(rows, "Prix")).toBe("699 €");
+    expect(rowValue(rows, "Acompte à régler")).toBe("150 €");
   });
 });

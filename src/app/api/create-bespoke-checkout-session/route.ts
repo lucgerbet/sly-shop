@@ -4,7 +4,7 @@ import { z } from "zod";
 import { PRICES, DEPOSIT_CENTS } from "@/lib/pricing";
 import { isRateLimited } from "@/lib/rate-limit";
 
-const BESPOKE_TYPES = ["suit", "blazer", "trousers", "shirt"] as const;
+const BESPOKE_TYPES = ["suit"] as const;
 
 const bodySchema = z.object({
   type: z.enum(BESPOKE_TYPES),

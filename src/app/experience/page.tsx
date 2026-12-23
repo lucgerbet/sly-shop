@@ -5,16 +5,14 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { GIFT_PACKS } from "@/lib/pricing";
 
-const PACK_ORDER = ["pack_suit_shirt", "pack_suit_3shirts", "pack_suit_5shirts"] as const;
+const PACK_ORDER = ["pack_suit_shirt"] as const;
 
 const PACK_DESCRIPTIONS: Record<string, string> = {
-  pack_suit_shirt: "Un costume deux pièces et une chemise sur mesure — l'essentiel pour bien commencer.",
-  pack_suit_3shirts: "Un costume et trois chemises — de quoi couvrir toute la semaine.",
-  pack_suit_5shirts: "Un costume et cinq chemises — une garde-robe complète, offerte en une fois.",
+  pack_suit_shirt: "Un costume deux pièces sur mesure et une chemise sur mesure offerte, réglés en une fois.",
 };
 
 const STEPS = [
-  { n: "01", title: "Vous choisissez et vous payez", body: "Sélectionnez un pack et réglez-le en une fois. Aucun rendez-vous n'est réservé à cette étape — c'est un cadeau, pas une commande." },
+  { n: "01", title: "Vous choisissez et vous payez", body: "Réglez le pack en une fois. Aucun rendez-vous n'est réservé à cette étape — c'est un cadeau, pas une commande." },
   { n: "02", title: "Vous recevez une carte cadeau", body: "Une carte personnalisée arrive par email, avec un QR code à faire scanner à la personne que vous gagnez." },
   { n: "03", title: "Le bénéficiaire choisit et réserve", body: "Il ou elle scanne le QR code, choisit son style comme n'importe quel client, puis réserve son rendez-vous vidéo avec Luc — sans rien payer, c'est déjà réglé." },
 ];
@@ -104,10 +102,10 @@ export default function Experience() {
         {/* Packs + form */}
         <section className="py-20 px-6 md:px-10">
           <div className="mx-auto max-w-3xl">
-            <h2 className="font-brand text-3xl md:text-4xl text-ink mb-10 text-center">Choisissez votre pack</h2>
+            <h2 className="font-brand text-3xl md:text-4xl text-ink mb-10 text-center">Votre pack</h2>
 
             <form onSubmit={handleSubmit} className="flex flex-col gap-10">
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 gap-4 max-w-md mx-auto w-full">
                 {PACK_ORDER.map((key) => {
                   const p = GIFT_PACKS[key];
                   const active = selectedPack === key;

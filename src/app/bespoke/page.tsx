@@ -6,14 +6,12 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { PRICES, DEPOSIT_CENTS } from "@/lib/pricing";
 
-const BESPOKE_TYPES = ["suit", "blazer", "trousers", "shirt"] as const;
+// Single-product catalogue: only the suit (shirt offered) is sold.
+const BESPOKE_TYPES = ["suit"] as const;
 type BespokeType = (typeof BESPOKE_TYPES)[number];
 
 const TYPE_DESCRIPTIONS: Record<BespokeType, string> = {
-  suit: "Costume deux pièces — veste et pantalon.",
-  blazer: "Une veste seule, sans pantalon assorti.",
-  trousers: "Un pantalon seul.",
-  shirt: "Une chemise, réglée en une fois.",
+  suit: "Costume deux pièces — veste et pantalon, chemise sur mesure offerte.",
 };
 
 const STEPS = [
@@ -141,7 +139,7 @@ export default function Bespoke() {
             <form onSubmit={handleSubmit} className="flex flex-col gap-10">
               <div>
                 <h3 className="text-[11px] uppercase tracking-[0.2em] text-muted mb-4">Quelle pièce reproduire ?</h3>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 gap-4">
                   {BESPOKE_TYPES.map((t) => {
                     const active = type === t;
                     return (

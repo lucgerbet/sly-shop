@@ -38,8 +38,10 @@ export default function CGV() {
           <section>
             <h2 className="text-ink font-medium mb-2">3. Prix et acompte</h2>
             <p>
-              Les prix sont indiqués en euros, toutes taxes comprises. Le prix du costume deux pièces est de 645 €
-              (575 € sur présentation d&apos;un code promotionnel valide). Pour réserver
+              Les prix sont indiqués en euros, toutes taxes comprises. SLY Atelier ne propose qu&apos;un seul produit : le costume deux pièces
+              sur mesure, avec une chemise sur mesure offerte, au prix de 699 € (575 € sur présentation d&apos;un
+              code promotionnel valide). Le tissu et la coupe de la chemise offerte sont définis lors du
+              rendez-vous vidéo. Pour réserver
               le rendez-vous vidéo, un acompte de 150 € est réglé en ligne. Cet acompte est déduit du prix total de
               la commande. Le solde est réglé après validation des choix et des mesures lors du rendez-vous.
             </p>

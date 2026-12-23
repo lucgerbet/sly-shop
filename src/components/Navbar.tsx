@@ -2,28 +2,12 @@
 import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import NextLink from "next/link";
 import LangSwitcher from "./LangSwitcher";
-import OffersDropdown from "./OffersDropdown";
 
 export default function Navbar() {
   const t = useTranslations("Nav");
-  const tCategories = useTranslations("Categories");
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-
-  // Mirrors OffersDropdown's own list — only needed again here for the
-  // mobile menu's flat layout (no dropdown-in-dropdown on a burger menu).
-  const products = [
-    { label: tCategories("suit.label"), href: "/customize?type=suit" },
-    { label: tCategories("blazer.label"), href: "/customize?type=blazer" },
-    { label: tCategories("trousers.label"), href: "/customize?type=trousers" },
-    { label: tCategories("shirt.label"), href: "/customize?type=shirt" },
-  ];
-  const otherOffers = [
-    { label: "Bespoke — Reproduire une pièce", href: "/bespoke" },
-    { label: "The SLY Experience", href: "/experience" },
-  ];
 
   const links = [
     { label: t("howItWorks"), href: "/#process" },
@@ -47,7 +31,6 @@ export default function Navbar() {
 
         {/* Left: nav links (desktop) */}
         <nav className="hidden lg:flex items-center gap-6 flex-1">
-          <OffersDropdown align="left" />
           {links.map((l) => (
             <Link
               key={l.href}
@@ -94,33 +77,7 @@ export default function Navbar() {
       {/* Mobile menu */}
       {open && (
         <div className="lg:hidden border-t border-border bg-white px-6 py-6 flex flex-col gap-5">
-          <div>
-            <p className="text-[11px] uppercase tracking-[0.2em] text-muted mb-3">{t("offers")}</p>
-            <div className="flex flex-col gap-4">
-              {products.map((p) => (
-                <Link
-                  key={p.href}
-                  href={p.href}
-                  onClick={() => setOpen(false)}
-                  className="text-sm tracking-wide text-ink"
-                >
-                  {p.label}
-                </Link>
-              ))}
-              {otherOffers.map((o) => (
-                <NextLink
-                  key={o.href}
-                  href={o.href}
-                  onClick={() => setOpen(false)}
-                  className="text-sm tracking-wide text-choco"
-                >
-                  {o.label}
-                </NextLink>
-              ))}
-            </div>
-          </div>
-
-          <div className="pt-1 border-t border-border flex flex-col gap-5 pt-5">
+          <div className="flex flex-col gap-5">
             {links.map((l) => (
               <Link
                 key={l.href}

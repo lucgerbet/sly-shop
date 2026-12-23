@@ -46,7 +46,7 @@ export async function POST(req: NextRequest) {
   }
   const { packKey, buyer, beneficiaryName, giftMessage, mailingAddress } = parsed.data;
   const pack = GIFT_PACKS[packKey];
-  if (!pack) {
+  if (!pack || !pack.onSale) {
     return NextResponse.json({ error: "Pack invalide" }, { status: 400 });
   }
 

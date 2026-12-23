@@ -5,7 +5,6 @@ import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
-import OffersDropdown from "@/components/OffersDropdown";
 import {
   OCCASIONS, TYPES, TROUSER_CUTS, JACKET_CUT_TO_TROUSER_CUT, JACKET_STYLES, JACKET_CUTS,
   WAISTBANDS, WAIST_SIZES, PLEATS, HEMS, CLOSURES, LININGS,
@@ -1245,6 +1244,12 @@ function StepPayment({ config, gift }: { config: Config; gift: GiftState }) {
           </div>
         ) : (
           <>
+            {config.type === "suit" && (
+              <div className="flex justify-between px-6 py-4">
+                <span className="text-sm text-muted font-light">{t("shirtOffered")}</span>
+                <span className="text-sm text-muted font-light">{t("shirtOfferedDetail")}</span>
+              </div>
+            )}
             <div className="flex justify-between px-6 py-4">
               <span className="text-sm text-muted font-light">
                 {pieceLabel}, {t("pieceTotalPrice")}{promo && <span className="text-choco"> ({promo.label})</span>}
@@ -1353,13 +1358,11 @@ function CustomizeInner() {
   const types = useLocalizedOptions("types", TYPES);
   const tResume = useTranslations("Configurator.resume");
 
-  // The homepage's piece cards link here as ?type=suit|blazer|trousers|shirt
-  // — honor that instead of asking the client to repeat a choice they just made.
+  // Single-product catalogue: the suit is the only piece, so the type is
+  // always pre-set (and the "which piece?" step skipped) whatever ?type= says
+  // — old links like ?type=blazer still land on the suit flow.
   const searchParams = useSearchParams();
-  const requestedType = searchParams.get("type");
-  const initialType: ProductType =
-    requestedType === "suit" || requestedType === "blazer" || requestedType === "trousers" || requestedType === "shirt"
-      ? requestedType : "";
+  const initialType: ProductType = "suit";
 
   // "SLY Experience" gift redemption — /experience/carte/[code] links here as
   // ?type=suit&giftCode=XXXX. Validated server-side (again, regardless of
@@ -1446,7 +1449,9 @@ function CustomizeInner() {
 
   function resumeDraft() {
     if (draft) {
-      setConfig(draft.config);
+      // A draft saved before the single-product switch may carry another piece
+      // type (blazer/trousers/shirt) whose step list no longer exists.
+      setConfig({ ...draft.config, type: "suit" });
       setStep(draft.step);
       setMaxStepReached(draft.maxStepReached);
     }
@@ -1531,7 +1536,7 @@ function CustomizeInner() {
   }
 
   if (resumeChoice === "pending" && draft) {
-    const draftTypeLabel = types.find((ty) => ty.id === draft.config.type)?.label ?? tResume("pieceFallback");
+    const draftTypeLabel = (types.find((ty) => ty.id === draft.config.type) ?? types[0])?.label ?? tResume("pieceFallback");
     return (
       <div className="min-h-screen flex items-center justify-center px-6">
         <div className="max-w-md text-center">
@@ -1564,7 +1569,6 @@ function CustomizeInner() {
         <div className="mx-auto max-w-6xl px-6 md:px-10 h-[70px] flex items-center justify-between">
           <Link href="/" className="font-brand text-xl tracking-[0.15em] uppercase text-ink">SLY Atelier</Link>
           <div className="flex items-center gap-6">
-            <OffersDropdown align="right" />
             <Link href="/" className="text-xs text-muted hover:text-ink transition-colors">{tUi("quit")}</Link>
           </div>
         </div>
@@ -1632,7 +1636,7 @@ function CustomizeInner() {
 
         {step < totalSteps - 1 && step !== totalSteps - 2 && (
           <div className="mt-12 flex items-center justify-between">
-            <button onClick={() => setStep((s) => Math.max(0, s - 1))} disabled={step === 0}
+            <button onClick={() => setStep((s) => (steps[s - 1]?.key === "type" && config.type ? Math.max(0, s - 2) : Math.max(0, s - 1)))} disabled={step === 0}
               className="text-sm text-muted hover:text-ink transition-colors disabled:opacity-30">{tUi("back")}</button>
             <button
               onClick={() => {
