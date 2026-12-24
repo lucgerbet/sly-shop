@@ -419,16 +419,6 @@
           "label": "Business",
           "sub": "Office, professional meetings.",
           "detail": "A suit that inspires confidence and seriousness in professional daily life."
-        },
-        "casual": {
-          "label": "Casual",
-          "sub": "Outings, smart-casual wear.",
-          "detail": "A freer cut, for a less formal use without losing elegance."
-        },
-        "daily": {
-          "label": "Everyday",
-          "sub": "Worn very regularly.",
-          "detail": "A versatile, comfortable piece, built to last, day after day."
         }
       },
       "types": {

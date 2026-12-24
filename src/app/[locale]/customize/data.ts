@@ -7,17 +7,17 @@
 // order recap/email) rather than driving any downstream recommendation, so
 // it doesn't interact with the jacketCut→trouserCut logic further down.
 // `photo` is an editorial shot meant to help the client project themselves
-// into the occasion (a wedding, an office, a casual outing...) — distinct
+// into the occasion (a wedding, an office...) — distinct
 // from every other option photo in this file, which shows the actual
 // product detail being chosen (a lapel, a lining...). Paths point at files
 // that don't exist yet (public/photos/occasions/ is currently empty) — Luc
 // adds them himself; until then the card just renders without a photo,
 // same as StepSimpleChoice already does for any option with no `photo`.
+// Only two occasions are offered (2026-12-24): casual / everyday were dropped
+// (Luc: only business vs ceremony is worth asking).
 export const OCCASIONS = [
   { id: "ceremony", label: "Cérémonie", sub: "Mariage, gala, grand événement.", detail: "Une allure formelle et intemporelle, pensée pour marquer les grandes occasions.", photo: "/photos/occasions/ceremony.jpg" },
   { id: "business", label: "Business", sub: "Bureau, rendez-vous professionnels.", detail: "Un costume qui inspire confiance et sérieux au quotidien professionnel.", photo: "/photos/occasions/business.jpg" },
-  { id: "casual", label: "Casual", sub: "Sorties, tenue décontractée chic.", detail: "Une coupe plus libre, pour un usage moins formel sans perdre en élégance.", photo: "/photos/occasions/casual.jpg" },
-  { id: "daily", label: "Quotidien", sub: "Porté très régulièrement.", detail: "Une pièce polyvalente et confortable, taillée pour durer, au fil des jours.", photo: "/photos/occasions/daily.jpg" },
 ];
 
 // Single-product catalogue (2026-12-23): only the two-piece suit, shirt

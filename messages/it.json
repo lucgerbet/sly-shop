@@ -419,16 +419,6 @@
           "label": "Business",
           "sub": "Ufficio, appuntamenti professionali.",
           "detail": "Un abito che ispira fiducia e serietà nella vita professionale quotidiana."
-        },
-        "casual": {
-          "label": "Casual",
-          "sub": "Uscite, tenuta casual chic.",
-          "detail": "Un taglio più libero, per un uso meno formale senza perdere in eleganza."
-        },
-        "daily": {
-          "label": "Quotidiano",
-          "sub": "Indossato molto regolarmente.",
-          "detail": "Un capo versatile e comodo, pensato per durare, giorno dopo giorno."
         }
       },
       "types": {

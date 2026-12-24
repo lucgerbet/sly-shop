@@ -1428,7 +1428,10 @@ function CustomizeInner() {
       // after index 3 moved up by one since.
       const { jacketStyle: legacyJacketStyle, ...rest } = draft.config as Config & { jacketStyle?: string };
       const shift = legacyJacketStyle ? 1 : 0;
-      setConfig({ ...rest, type: "suit" });
+      // Casual / everyday occasions no longer exist: a draft holding one of them
+      // goes back to unanswered rather than carrying an id with no label.
+      const occasion = OCCASIONS.some((o) => o.id === rest.occasion) ? rest.occasion : "";
+      setConfig({ ...rest, occasion, type: "suit" });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);
       setMaxStepReached(draft.maxStepReached > 3 ? draft.maxStepReached - shift : draft.maxStepReached);
     }

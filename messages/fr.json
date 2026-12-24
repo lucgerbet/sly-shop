@@ -419,16 +419,6 @@
           "label": "Business",
           "sub": "Bureau, rendez-vous professionnels.",
           "detail": "Un costume qui inspire confiance et sérieux au quotidien professionnel."
-        },
-        "casual": {
-          "label": "Casual",
-          "sub": "Sorties, tenue décontractée chic.",
-          "detail": "Une coupe plus libre, pour un usage moins formel sans perdre en élégance."
-        },
-        "daily": {
-          "label": "Quotidien",
-          "sub": "Porté très régulièrement.",
-          "detail": "Une pièce polyvalente et confortable, taillée pour durer, au fil des jours."
         }
       },
       "types": {
