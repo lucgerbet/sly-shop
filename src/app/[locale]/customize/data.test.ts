@@ -55,6 +55,6 @@ describe("buildSteps", () => {
 
 describe("JACKET_CUT_TO_TROUSER_CUT", () => {
   it("maps every jacket cut to a real trouser cut recommendation", () => {
-    expect(JACKET_CUT_TO_TROUSER_CUT).toEqual({ classic: "classic", slim: "slim", relaxed: "loose" });
+    expect(JACKET_CUT_TO_TROUSER_CUT).toEqual({ classic: "classic", slim: "slim" });
   });
 });

@@ -437,11 +437,6 @@
           "label": "Slim",
           "sub": "Fitted silhouette, modern, sleek",
           "detail": "Closer to the body for a sleeker, more contemporary silhouette."
-        },
-        "relaxed": {
-          "label": "Relaxed",
-          "sub": "Loose cut, casual, contemporary",
-          "detail": "More freedom of movement, a softer, more relaxed drape."
         }
       },
       "closures": {
@@ -471,11 +466,6 @@
           "label": "Half lining",
           "sub": "Lined on the upper half only.",
           "detail": "More breathable than a full lining, while keeping the jacket's structure. Perfect for spring and summer."
-        },
-        "none": {
-          "label": "Unlined",
-          "sub": "Entirely unlined.",
-          "detail": "Ultra-light and breathable. A relaxed, artisanal look. Recommended for summer fabrics like linen or cotton."
         }
       },
       "colorFamilies": {
@@ -559,7 +549,7 @@
         "loose": {
           "label": "Loose",
           "sub": "Full leg, fluid drape.",
-          "detail": "A relaxed, contemporary cut, more freedom of movement. Perfect with a relaxed jacket."
+          "detail": "A relaxed, contemporary cut, more freedom of movement."
         }
       },
       "waistbands": {

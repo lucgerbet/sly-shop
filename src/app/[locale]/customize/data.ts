@@ -33,12 +33,13 @@ export const TYPES = [
 export const TROUSER_CUTS = [
   { id: "classic", label: "Classique", sub: "Jambe droite, tombé net.", detail: "Un pantalon intemporel, ni trop près ni trop ample. S'accorde avec toutes les vestes.", photo: "/photos/trousers/classic.jpg" },
   { id: "slim", label: "Slim", sub: "Ajusté sur toute la jambe.", detail: "Silhouette moderne et épurée, resserrée vers la cheville. Idéal avec une veste ajustée.", photo: "/photos/trousers/slim.jpg" },
-  { id: "loose", label: "Loose", sub: "Jambe ample, tombé fluide.", detail: "Coupe décontractée et contemporaine, plus de liberté de mouvement. Parfait avec une veste relaxed.", photo: "/photos/trousers/loose.jpg" },
+  { id: "loose", label: "Loose", sub: "Jambe ample, tombé fluide.", detail: "Coupe décontractée et contemporaine, plus de liberté de mouvement.", photo: "/photos/trousers/loose.jpg" },
 ];
 
-// The jacket cut (classic/slim/relaxed) is what drives the trouser cut
-// recommendation — a relaxed jacket suggests a looser trouser, not a name match.
-export const JACKET_CUT_TO_TROUSER_CUT: Record<string, string> = { classic: "classic", slim: "slim", relaxed: "loose" };
+// The jacket cut (classic/slim) is what drives the trouser cut
+// recommendation. "Relaxed" was dropped as a jacket cut (2026-12-24), so the
+// loose trouser is no longer recommended for any jacket, only selectable.
+export const JACKET_CUT_TO_TROUSER_CUT: Record<string, string> = { classic: "classic", slim: "slim" };
 
 // No longer a configurator step (dropped 2026-12-24: it lost people more than it
 // helped); kept only because /api/render-preview still reads the reference photos.
@@ -70,7 +71,6 @@ export const JACKET_STYLES = [
 export const JACKET_CUTS = [
   { id: "classic", label: "Classique", sub: "Coupe droite, épaules naturelles, intemporel", detail: "Une coupe intemporelle, confortable, qui ne se démode jamais. Idéale au quotidien." },
   { id: "slim", label: "Slim", sub: "Silhouette ajustée, moderne, épuré", detail: "Plus près du corps pour une silhouette affinée et actuelle." },
-  { id: "relaxed", label: "Relaxed", sub: "Coupe ample, décontractée, contemporaine", detail: "Plus de liberté de mouvement, un tombé plus souple et décontracté." },
 ];
 
 export const WAISTBANDS = [
@@ -159,6 +159,7 @@ export const CLOSURES = [
   },
 ];
 
+// The "no lining" option was dropped (2026-12-24, Luc doesn't want to offer it).
 export const LININGS = [
   {
     id: "full",
@@ -173,13 +174,6 @@ export const LININGS = [
     sub: "Doublée sur la moitié supérieure seulement.",
     detail: "Plus respirante que la doublure complète, tout en gardant la structure de la veste. Parfaite pour le printemps et l'été.",
     photo: "/photos/linings/half.jpg",
-  },
-  {
-    id: "none",
-    label: "Sans doublure",
-    sub: "Entièrement non doublée.",
-    detail: "Ultra-légère et respirante. Look décontracté et artisanal. Recommandée pour les tissus d'été comme le lin ou le coton.",
-    photo: "/photos/linings/none.jpg",
   },
 ];
 

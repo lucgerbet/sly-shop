@@ -242,7 +242,7 @@ function StepJacketCut({ config, set }: { config: Config; set: (k: keyof Config,
       options={jacketCuts}
       value={config.jacketCut}
       onPick={(id) => set("jacketCut", id)}
-      cols={3}
+      cols={2}
     />
   );
 }
@@ -283,14 +283,14 @@ function StepLining({ config, set }: { config: Config; set: (k: keyof Config, v:
     <div>
       <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">{t("title")}</h2>
       <p className="text-sm text-muted mb-10 font-light">{t("subtitle")}</p>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {linings.map((l) => {
           const selected = config.lining === l.id;
           return (
             <button key={l.id} onClick={() => set("lining", l.id)}
               className={`text-left border transition-colors flex flex-col overflow-hidden ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
               <div className="relative w-full aspect-[16/10] bg-offwhite shrink-0">
-                <Image src={l.photo} alt={l.label} fill className="object-cover" sizes="(max-width: 640px) 100vw, 33vw" />
+                <Image src={l.photo} alt={l.label} fill className="object-cover" sizes="(max-width: 640px) 100vw, 50vw" />
               </div>
               <div className="p-6 flex flex-col">
                 <p className={`font-brand text-2xl mb-2 ${selected ? "text-white" : "text-ink"}`}>{l.label}</p>
@@ -1431,7 +1431,11 @@ function CustomizeInner() {
       // Casual / everyday occasions no longer exist: a draft holding one of them
       // goes back to unanswered rather than carrying an id with no label.
       const occasion = OCCASIONS.some((o) => o.id === rest.occasion) ? rest.occasion : "";
-      setConfig({ ...rest, occasion, type: "suit" });
+      // Same for the removed "relaxed" jacket cut.
+      const jacketCut = JACKET_CUTS.some((c) => c.id === rest.jacketCut) ? rest.jacketCut : "";
+      // And the removed "no lining" jacket lining.
+      const lining = LININGS.some((l) => l.id === rest.lining) ? rest.lining : "";
+      setConfig({ ...rest, occasion, jacketCut, lining, type: "suit" });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);
       setMaxStepReached(draft.maxStepReached > 3 ? draft.maxStepReached - shift : draft.maxStepReached);
     }

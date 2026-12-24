@@ -437,11 +437,6 @@
           "label": "Slim",
           "sub": "Silhouette aderente, moderna, essenziale",
           "detail": "Più aderente al corpo per una silhouette più affinata e attuale."
-        },
-        "relaxed": {
-          "label": "Relaxed",
-          "sub": "Taglio ampio, casual, contemporaneo",
-          "detail": "Più libertà di movimento, una caduta più morbida e rilassata."
         }
       },
       "closures": {
@@ -471,11 +466,6 @@
           "label": "Mezza fodera",
           "sub": "Foderata solo nella metà superiore.",
           "detail": "Più traspirante della fodera completa, mantenendo la struttura della giacca. Perfetta per primavera ed estate."
-        },
-        "none": {
-          "label": "Senza fodera",
-          "sub": "Interamente non foderata.",
-          "detail": "Ultra leggera e traspirante. Look casual e artigianale. Consigliata per tessuti estivi come lino o cotone."
         }
       },
       "colorFamilies": {
@@ -559,7 +549,7 @@
         "loose": {
           "label": "Loose",
           "sub": "Gamba ampia, caduta fluida.",
-          "detail": "Taglio casual e contemporaneo, più libertà di movimento. Perfetto con una giacca relaxed."
+          "detail": "Taglio casual e contemporaneo, più libertà di movimento."
         }
       },
       "waistbands": {
