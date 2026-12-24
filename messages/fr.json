@@ -433,10 +433,10 @@
           "sub": "Coupe droite, épaules naturelles, intemporel",
           "detail": "Une coupe intemporelle, confortable, qui ne se démode jamais. Idéale au quotidien."
         },
-        "slim": {
-          "label": "Slim",
-          "sub": "Silhouette ajustée, moderne, épuré",
-          "detail": "Plus près du corps pour une silhouette affinée et actuelle."
+        "relaxed": {
+          "label": "Relaxed",
+          "sub": "Coupe ample, décontractée, contemporaine",
+          "detail": "Plus de liberté de mouvement, un tombé plus souple et décontracté."
         }
       },
       "closures": {
@@ -541,15 +541,10 @@
           "sub": "Jambe droite, tombé net.",
           "detail": "Un pantalon intemporel, ni trop près ni trop ample. S'accorde avec toutes les vestes."
         },
-        "slim": {
-          "label": "Slim",
-          "sub": "Ajusté sur toute la jambe.",
-          "detail": "Silhouette moderne et épurée, resserrée vers la cheville. Idéal avec une veste ajustée."
-        },
         "loose": {
           "label": "Loose",
           "sub": "Jambe ample, tombé fluide.",
-          "detail": "Coupe décontractée et contemporaine, plus de liberté de mouvement."
+          "detail": "Coupe décontractée et contemporaine, plus de liberté de mouvement. Parfait avec une veste relaxed."
         }
       },
       "waistbands": {
@@ -715,11 +710,6 @@
           "label": "Classique",
           "sub": "Coupe droite, confortable.",
           "detail": "Une coupe intemporelle avec de l'aisance sur tout le buste. Le choix le plus polyvalent au quotidien."
-        },
-        "slim": {
-          "label": "Ajustée",
-          "sub": "Silhouette resserrée, moderne.",
-          "detail": "Plus près du corps à la taille et aux bras, pour une allure nette — parfaite portée sous une veste."
         },
         "relaxed": {
           "label": "Décontractée",

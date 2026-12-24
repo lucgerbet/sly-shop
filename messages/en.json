@@ -433,10 +433,10 @@
           "sub": "Straight cut, natural shoulders, timeless",
           "detail": "A timeless, comfortable cut that never goes out of style. Ideal for everyday wear."
         },
-        "slim": {
-          "label": "Slim",
-          "sub": "Fitted silhouette, modern, sleek",
-          "detail": "Closer to the body for a sleeker, more contemporary silhouette."
+        "relaxed": {
+          "label": "Relaxed",
+          "sub": "Loose cut, casual, contemporary",
+          "detail": "More freedom of movement, a softer, more relaxed drape."
         }
       },
       "closures": {
@@ -541,15 +541,10 @@
           "sub": "Straight leg, clean drape.",
           "detail": "A timeless pair of trousers, neither too tight nor too loose. Goes with any jacket."
         },
-        "slim": {
-          "label": "Slim",
-          "sub": "Fitted along the whole leg.",
-          "detail": "A modern, sleek silhouette, tapered towards the ankle. Ideal with a fitted jacket."
-        },
         "loose": {
           "label": "Loose",
           "sub": "Full leg, fluid drape.",
-          "detail": "A relaxed, contemporary cut, more freedom of movement."
+          "detail": "A relaxed, contemporary cut, more freedom of movement. Perfect with a relaxed jacket."
         }
       },
       "waistbands": {
@@ -715,11 +710,6 @@
           "label": "Classic",
           "sub": "Straight cut, comfortable.",
           "detail": "A timeless cut with ease throughout the chest. The most versatile everyday choice."
-        },
-        "slim": {
-          "label": "Fitted",
-          "sub": "Sleeker silhouette, modern.",
-          "detail": "Closer to the body at the waist and arms, for a clean look — perfect worn under a jacket."
         },
         "relaxed": {
           "label": "Relaxed",

@@ -32,14 +32,13 @@ export const TYPES = [
 // and the standalone "trousers" flow, so both use the exact same photos/copy.
 export const TROUSER_CUTS = [
   { id: "classic", label: "Classique", sub: "Jambe droite, tombé net.", detail: "Un pantalon intemporel, ni trop près ni trop ample. S'accorde avec toutes les vestes.", photo: "/photos/trousers/classic.jpg" },
-  { id: "slim", label: "Slim", sub: "Ajusté sur toute la jambe.", detail: "Silhouette moderne et épurée, resserrée vers la cheville. Idéal avec une veste ajustée.", photo: "/photos/trousers/slim.jpg" },
-  { id: "loose", label: "Loose", sub: "Jambe ample, tombé fluide.", detail: "Coupe décontractée et contemporaine, plus de liberté de mouvement.", photo: "/photos/trousers/loose.jpg" },
+  { id: "loose", label: "Loose", sub: "Jambe ample, tombé fluide.", detail: "Coupe décontractée et contemporaine, plus de liberté de mouvement. Parfait avec une veste relaxed.", photo: "/photos/trousers/loose.jpg" },
 ];
 
-// The jacket cut (classic/slim) is what drives the trouser cut
-// recommendation. "Relaxed" was dropped as a jacket cut (2026-12-24), so the
-// loose trouser is no longer recommended for any jacket, only selectable.
-export const JACKET_CUT_TO_TROUSER_CUT: Record<string, string> = { classic: "classic", slim: "slim" };
+// The jacket cut (classic/relaxed) is what drives the trouser cut
+// recommendation — a relaxed jacket suggests a looser trouser, not a name match.
+// Slim was dropped everywhere (2026-12-24, Luc doesn't want a slim fit).
+export const JACKET_CUT_TO_TROUSER_CUT: Record<string, string> = { classic: "classic", relaxed: "loose" };
 
 // No longer a configurator step (dropped 2026-12-24: it lost people more than it
 // helped); kept only because /api/render-preview still reads the reference photos.
@@ -70,7 +69,7 @@ export const JACKET_STYLES = [
 // Overall silhouette/fit of the jacket — independent of lapel style.
 export const JACKET_CUTS = [
   { id: "classic", label: "Classique", sub: "Coupe droite, épaules naturelles, intemporel", detail: "Une coupe intemporelle, confortable, qui ne se démode jamais. Idéale au quotidien." },
-  { id: "slim", label: "Slim", sub: "Silhouette ajustée, moderne, épuré", detail: "Plus près du corps pour une silhouette affinée et actuelle." },
+  { id: "relaxed", label: "Relaxed", sub: "Coupe ample, décontractée, contemporaine", detail: "Plus de liberté de mouvement, un tombé plus souple et décontracté." },
 ];
 
 export const WAISTBANDS = [
@@ -335,7 +334,6 @@ export const SHIRT_FABRICS = [
 
 export const SHIRT_FITS = [
   { id: "classic", label: "Classique", sub: "Coupe droite, confortable.", detail: "Une coupe intemporelle avec de l'aisance sur tout le buste. Le choix le plus polyvalent au quotidien.", photo: "/photos/shirt-fits/classic.jpg" },
-  { id: "slim", label: "Ajustée", sub: "Silhouette resserrée, moderne.", detail: "Plus près du corps à la taille et aux bras, pour une allure nette — parfaite portée sous une veste.", photo: "/photos/shirt-fits/slim.jpg" },
   { id: "relaxed", label: "Décontractée", sub: "Coupe ample, tombé fluide.", detail: "Plus de liberté de mouvement et un tombé plus souple — à l'aise en dehors du bureau.", photo: "/photos/shirt-fits/relaxed.jpg" },
 ];
 

@@ -519,7 +519,7 @@ function StepTrouserCut({ config, set }: { config: Config; set: (k: keyof Config
           {t("recommendationPrefix")} <strong className="font-medium">{jacketCutLabel}</strong>{t("recommendationSuffix")}
         </p>
       )}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {trouserCuts.map((ty) => {
           const isRecommended = hasJacketContext && ty.id === recommendedTrouserId;
           const selected = config.trouserCut === ty.id;
@@ -1435,7 +1435,9 @@ function CustomizeInner() {
       const jacketCut = JACKET_CUTS.some((c) => c.id === rest.jacketCut) ? rest.jacketCut : "";
       // And the removed "no lining" jacket lining.
       const lining = LININGS.some((l) => l.id === rest.lining) ? rest.lining : "";
-      setConfig({ ...rest, occasion, jacketCut, lining, type: "suit" });
+      // And the removed "slim" trouser cut.
+      const trouserCut = TROUSER_CUTS.some((c) => c.id === rest.trouserCut) ? rest.trouserCut : "";
+      setConfig({ ...rest, occasion, jacketCut, lining, trouserCut, type: "suit" });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);
       setMaxStepReached(draft.maxStepReached > 3 ? draft.maxStepReached - shift : draft.maxStepReached);
     }

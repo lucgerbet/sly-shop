@@ -433,10 +433,10 @@
           "sub": "Taglio dritto, spalle naturali, senza tempo",
           "detail": "Un taglio senza tempo, comodo, che non passa mai di moda. Ideale per il quotidiano."
         },
-        "slim": {
-          "label": "Slim",
-          "sub": "Silhouette aderente, moderna, essenziale",
-          "detail": "Più aderente al corpo per una silhouette più affinata e attuale."
+        "relaxed": {
+          "label": "Relaxed",
+          "sub": "Taglio ampio, casual, contemporaneo",
+          "detail": "Più libertà di movimento, una caduta più morbida e rilassata."
         }
       },
       "closures": {
@@ -541,15 +541,10 @@
           "sub": "Gamba dritta, caduta netta.",
           "detail": "Un pantalone senza tempo, né troppo aderente né troppo ampio. Si abbina a tutte le giacche."
         },
-        "slim": {
-          "label": "Slim",
-          "sub": "Aderente su tutta la gamba.",
-          "detail": "Silhouette moderna ed essenziale, stretta verso la caviglia. Ideale con una giacca aderente."
-        },
         "loose": {
           "label": "Loose",
           "sub": "Gamba ampia, caduta fluida.",
-          "detail": "Taglio casual e contemporaneo, più libertà di movimento."
+          "detail": "Taglio casual e contemporaneo, più libertà di movimento. Perfetto con una giacca relaxed."
         }
       },
       "waistbands": {
@@ -715,11 +710,6 @@
           "label": "Classica",
           "sub": "Taglio dritto, comodo.",
           "detail": "Un taglio senza tempo con agio su tutto il busto. La scelta più versatile per il quotidiano."
-        },
-        "slim": {
-          "label": "Slim",
-          "sub": "Silhouette aderente, moderna.",
-          "detail": "Più aderente al corpo in vita e alle braccia, per un look pulito — perfetta indossata sotto una giacca."
         },
         "relaxed": {
           "label": "Rilassata",
