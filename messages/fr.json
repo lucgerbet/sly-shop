@@ -203,11 +203,6 @@
       "title": "Que souhaitez-vous commander ?",
       "subtitle": "Choisissez votre pièce principale."
     },
-    "jacket": {
-      "title": "Style de veste",
-      "subtitle": "Chaque style correspond à une construction différente. Luc vous guidera dans les détails.",
-      "photoAlt": "Veste {label}"
-    },
     "jacketCut": {
       "title": "Coupe de la veste",
       "subtitle": "Indépendamment du style de revers, choisissez la silhouette générale de la veste."
@@ -440,23 +435,6 @@
         "suit": {
           "label": "Costume Deux Pièces",
           "sub": "Chemise sur mesure offerte"
-        }
-      },
-      "jacketStyles": {
-        "roma": {
-          "label": "Notch",
-          "sub": "Construction classique, épaules légères & revers encoché.",
-          "detail": "Structure traditionnelle sans excès, revers encoché. Le costume de cérémonie par excellence."
-        },
-        "milano": {
-          "label": "Milano",
-          "sub": "Construction classique, épaules légères & revers pointu.",
-          "detail": "Même structure traditionnelle que le Notch, mais avec un revers pointu plus affirmé."
-        },
-        "dracula": {
-          "label": "Dracula",
-          "sub": "Épaules structurées & revers en pics.",
-          "detail": "Allure puissante et charismatique. Épaules structurées et revers en pointe qui allongent le torse. Idéale pour les cérémonies de prestige et les soirées."
         }
       },
       "jacketCuts": {
@@ -833,7 +811,6 @@
       "monogram": "Monogramme",
       "monogramNo": "Non",
       "monogramThread": "fil",
-      "jacketStyle": "Style de veste",
       "jacketCut": "Coupe de veste",
       "closure": "Fermeture",
       "jacketButtons": "Boutons veste",

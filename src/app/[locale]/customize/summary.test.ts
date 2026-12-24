@@ -11,7 +11,7 @@ function buildSummaryRows(config: Config) {
 }
 
 const emptyConfig: Config = {
-  occasion: "", type: "", jacketStyle: "", jacketCut: "", closure: "", lining: "",
+  occasion: "", type: "", jacketCut: "", closure: "", lining: "",
   monogram: false, monogramPlacement: "", monogramInitials: "", monogramColor: "",
   colorType: "", colorFamily: "", color: "", pattern: "",
   jacketButtons: "", lapel: "", lapelWidth: "", jacketPocket: "",
@@ -31,7 +31,6 @@ describe("buildSummaryRows", () => {
     const config: Config = {
       ...emptyConfig,
       type: "blazer",
-      jacketStyle: "roma", // raw id — the label is "Notch"
       jacketCut: "classic",
       closure: "two",
       jacketButtons: "marron",
@@ -45,8 +44,7 @@ describe("buildSummaryRows", () => {
     };
     const rows = buildSummaryRows(config);
     expect(rowValue(rows, "Occasion")).toBe("Business");
-    expect(rowValue(rows, "Style de veste")).toBe("Notch");
-    expect(rowValue(rows, "Style de veste")).not.toContain("roma");
+    expect(rowValue(rows, "Style de veste")).toBeUndefined();
     expect(rowValue(rows, "Boutons veste")).toBe("Corne marron");
     expect(rowValue(rows, "Couleur / Motif")).toContain("Bleu");
     expect(rowValue(rows, "Couleur / Motif")).toContain("Navy");

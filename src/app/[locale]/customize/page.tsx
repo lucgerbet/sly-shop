@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import {
-  OCCASIONS, TYPES, TROUSER_CUTS, JACKET_CUT_TO_TROUSER_CUT, JACKET_STYLES, JACKET_CUTS,
+  OCCASIONS, TYPES, TROUSER_CUTS, JACKET_CUT_TO_TROUSER_CUT, JACKET_CUTS,
   WAISTBANDS, WAIST_SIZES, PLEATS, HEMS, CLOSURES, LININGS,
   MONOGRAM_PLACEMENTS, MONOGRAM_COLORS, PATTERNS, BUTTON_MATERIALS,
   LAPELS, LAPEL_WIDTHS, WAISTBAND_WIDTHS, JACKET_POCKETS,
@@ -133,12 +133,12 @@ function StepSimpleChoice({
 // Same French text used for jacketCut, shirtFit, and the standalone-trousers
 // flow's trouserCut step — one shared key. The suit flow's trouserCut step
 // is the one exception (shows "Pantalon" instead of "Coupe"), detected below
-// by checking whether a "jacket" step is present in the same flow.
+// by checking whether a "jacketCut" step is present in the same flow.
 const STEP_KEY_TO_LABEL_KEY: Partial<Record<StepKey, string>> = {
   occasion: "occasion", type: "piece", shirtColor: "tissu", contact: "contact", jacketContact: "contact",
   shirtFit: "coupe", shirtCollar: "col", shirtCuff: "poignet", shirtMonogram: "monogramme",
   sizing: "mensurations", recap: "recap", summary: "coordonnees", payment: "paiement",
-  color: "couleur", jacket: "veste", jacketCut: "coupe", closure: "fermeture",
+  color: "couleur", jacketCut: "coupe", closure: "fermeture",
   jacketButtons: "boutons", lining: "doublure", lapel: "revers", jacketPocket: "poches", monogram: "monogramme",
   trouserCut: "coupe", waistband: "ceinture", trouserButtons: "boutons", pleats: "plis", hem: "ourlet",
 };
@@ -146,7 +146,7 @@ const STEP_KEY_TO_LABEL_KEY: Partial<Record<StepKey, string>> = {
 function StepBar({ steps, current, maxStepReached, onGoTo }: { steps: StepDef[]; current: number; maxStepReached: number; onGoTo: (i: number) => void }) {
   const t = useTranslations("Configurator");
   const total = steps.length;
-  const isSuitFlow = steps.some((s) => s.key === "jacket");
+  const isSuitFlow = steps.some((s) => s.key === "jacketCut");
   const currentStepKey = steps[current]?.key;
   const currentLabelKey = currentStepKey === "trouserCut" && isSuitFlow ? "pantalon" : STEP_KEY_TO_LABEL_KEY[currentStepKey ?? "type"];
   const phases = PHASES
@@ -227,35 +227,6 @@ function StepType({ config, set }: { config: Config; set: (k: keyof Config, v: s
             <p className={`text-lg font-medium ${config.type === ty.id ? "text-white" : "text-cherry"}`}>{ty.price}</p>
           </button>
         ))}
-      </div>
-    </div>
-  );
-}
-
-function StepJacket({ config, set }: { config: Config; set: (k: keyof Config, v: string | boolean) => void }) {
-  const t = useTranslations("Configurator.jacket");
-  const jacketStyles = useLocalizedOptions("jacketStyles", JACKET_STYLES);
-  return (
-    <div>
-      <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">{t("title")}</h2>
-      <p className="text-sm text-muted mb-10 font-light">{t("subtitle")}</p>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        {jacketStyles.map((j) => {
-          const selected = config.jacketStyle === j.id;
-          return (
-            <button key={j.id} onClick={() => set("jacketStyle", j.id)}
-              className={`text-left border transition-colors flex flex-col overflow-hidden ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
-              <div className="relative w-full aspect-[3/4] bg-offwhite shrink-0">
-                <Image src={j.photo} alt={t("photoAlt", { label: j.label })} fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 33vw" />
-              </div>
-              <div className="p-6 flex flex-col">
-                <p className={`font-brand text-2xl mb-2 ${selected ? "text-white" : "text-ink"}`}>{j.label}</p>
-                <p className={`text-sm mb-3 font-light leading-relaxed h-16 shrink-0 ${selected ? "text-white/80" : "text-muted"}`}>{j.sub}</p>
-                <p className={`text-xs font-light leading-relaxed ${selected ? "text-white/60" : "text-muted"}`}>{j.detail}</p>
-              </div>
-            </button>
-          );
-        })}
       </div>
     </div>
   );
@@ -1434,7 +1405,7 @@ function CustomizeInner() {
   }, [step]);
 
   const [config, setConfig] = useState<Config>({
-    occasion: "", type: initialType, jacketStyle: "", jacketCut: "", closure: "", lining: "",
+    occasion: "", type: initialType, jacketCut: "", closure: "", lining: "",
     monogram: false, monogramPlacement: "", monogramInitials: "", monogramColor: "",
     colorType: "", colorFamily: "", color: "", pattern: "",
     jacketButtons: "", lapel: "", lapelWidth: "", jacketPocket: "",
@@ -1451,9 +1422,15 @@ function CustomizeInner() {
     if (draft) {
       // A draft saved before the single-product switch may carry another piece
       // type (blazer/trousers/shirt) whose step list no longer exists.
-      setConfig({ ...draft.config, type: "suit" });
-      setStep(draft.step);
-      setMaxStepReached(draft.maxStepReached);
+      //
+      // Same idea for the removed "jacket style" step (it sat at index 3): a
+      // draft that already answered it carries a jacketStyle, and every step
+      // after index 3 moved up by one since.
+      const { jacketStyle: legacyJacketStyle, ...rest } = draft.config as Config & { jacketStyle?: string };
+      const shift = legacyJacketStyle ? 1 : 0;
+      setConfig({ ...rest, type: "suit" });
+      setStep(draft.step > 3 ? draft.step - shift : draft.step);
+      setMaxStepReached(draft.maxStepReached > 3 ? draft.maxStepReached - shift : draft.maxStepReached);
     }
     setResumeChoice("resume");
   }
@@ -1582,7 +1559,6 @@ function CustomizeInner() {
             options={occasions} value={config.occasion} onPick={(v) => set("occasion", v)} cols={2} />
         )}
         {currentKey === "type" && <StepType config={config} set={set} />}
-        {currentKey === "jacket" && <StepJacket config={config} set={set} />}
         {currentKey === "jacketCut" && <StepJacketCut config={config} set={set} />}
         {currentKey === "closure" && <StepClosure config={config} set={set} />}
         {currentKey === "jacketButtons" && (

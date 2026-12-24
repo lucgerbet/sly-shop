@@ -203,11 +203,6 @@
       "title": "Cosa desideri ordinare?",
       "subtitle": "Scegli il tuo capo principale."
     },
-    "jacket": {
-      "title": "Stile della giacca",
-      "subtitle": "Ogni stile corrisponde a una costruzione diversa. Luc ti guiderà nei dettagli.",
-      "photoAlt": "Giacca {label}"
-    },
     "jacketCut": {
       "title": "Taglio della giacca",
       "subtitle": "Indipendentemente dallo stile del rever, scegli la silhouette generale della giacca."
@@ -440,23 +435,6 @@
         "suit": {
           "label": "Abito Due Pezzi",
           "sub": "Camicia su misura in omaggio"
-        }
-      },
-      "jacketStyles": {
-        "roma": {
-          "label": "Notch",
-          "sub": "Costruzione classica, spalle leggere & rever a lancia.",
-          "detail": "Struttura tradizionale senza eccessi, rever a lancia. L'abito da cerimonia per eccellenza."
-        },
-        "milano": {
-          "label": "Milano",
-          "sub": "Costruzione classica, spalle leggere & rever a punta.",
-          "detail": "Stessa struttura tradizionale del Notch, ma con un rever a punta più marcato."
-        },
-        "dracula": {
-          "label": "Dracula",
-          "sub": "Spalle strutturate & rever a punta pronunciata.",
-          "detail": "Un look potente e carismatico. Spalle strutturate e rever a punta che allungano il busto. Ideale per cerimonie di prestigio e serate eleganti."
         }
       },
       "jacketCuts": {
@@ -833,7 +811,6 @@
       "monogram": "Monogramma",
       "monogramNo": "No",
       "monogramThread": "filo",
-      "jacketStyle": "Stile giacca",
       "jacketCut": "Taglio giacca",
       "closure": "Chiusura",
       "jacketButtons": "Bottoni giacca",

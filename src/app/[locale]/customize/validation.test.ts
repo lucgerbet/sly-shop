@@ -3,7 +3,7 @@ import { isStepValid } from "./validation";
 import type { Config } from "./data";
 
 const emptyConfig: Config = {
-  occasion: "", type: "", jacketStyle: "", jacketCut: "", closure: "", lining: "",
+  occasion: "", type: "", jacketCut: "", closure: "", lining: "",
   monogram: false, monogramPlacement: "", monogramInitials: "", monogramColor: "",
   colorType: "", colorFamily: "", color: "", pattern: "",
   jacketButtons: "", lapel: "", lapelWidth: "", jacketPocket: "",

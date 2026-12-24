@@ -9,7 +9,6 @@ export function isStepValid(key: StepKey, config: Config): boolean {
   switch (key) {
     case "occasion": return !!config.occasion;
     case "type": return !!config.type;
-    case "jacket": return !!config.jacketStyle;
     case "jacketCut": return !!config.jacketCut;
     case "closure": return !!config.closure;
     case "jacketButtons": return !!config.jacketButtons;

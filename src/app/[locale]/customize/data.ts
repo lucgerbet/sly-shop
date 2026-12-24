@@ -40,6 +40,8 @@ export const TROUSER_CUTS = [
 // recommendation — a relaxed jacket suggests a looser trouser, not a name match.
 export const JACKET_CUT_TO_TROUSER_CUT: Record<string, string> = { classic: "classic", slim: "slim", relaxed: "loose" };
 
+// No longer a configurator step (dropped 2026-12-24: it lost people more than it
+// helped); kept only because /api/render-preview still reads the reference photos.
 export const JACKET_STYLES = [
   {
     id: "roma",
@@ -64,7 +66,7 @@ export const JACKET_STYLES = [
   },
 ];
 
-// Overall silhouette/fit of the jacket — independent of lapel style (JACKET_STYLES above).
+// Overall silhouette/fit of the jacket — independent of lapel style.
 export const JACKET_CUTS = [
   { id: "classic", label: "Classique", sub: "Coupe droite, épaules naturelles, intemporel", detail: "Une coupe intemporelle, confortable, qui ne se démode jamais. Idéale au quotidien." },
   { id: "slim", label: "Slim", sub: "Silhouette ajustée, moderne, épuré", detail: "Plus près du corps pour une silhouette affinée et actuelle." },
@@ -366,7 +368,6 @@ export type YesNo = "" | "yes" | "no";
 export type Config = {
   occasion: string;
   type: ProductType;
-  jacketStyle: string;
   jacketCut: string;
   closure: string;
   lining: string;
@@ -422,7 +423,7 @@ export type Config = {
 // for the suit/blazer flow — the same lesson already applied to
 // shirtColor/shirtMonogram instead of reusing color/monogram.
 export type StepKey =
-  | "occasion" | "type" | "jacket" | "jacketCut" | "closure" | "jacketButtons" | "lining" | "lapel" | "jacketPocket" | "monogram"
+  | "occasion" | "type" | "jacketCut" | "closure" | "jacketButtons" | "lining" | "lapel" | "jacketPocket" | "monogram"
   | "color" | "contact" | "jacketContact" | "trouserCut" | "waistband" | "trouserButtons" | "pleats" | "hem"
   | "shirtColor" | "shirtFit" | "shirtCollar" | "shirtCuff" | "shirtMonogram"
   | "sizing" | "recap" | "payment" | "summary";
@@ -440,7 +441,7 @@ export type StepDef = { key: StepKey };
 // or trousers-only paths) is simply skipped by StepBar.
 export const PHASES: { id: string; keys: StepKey[] }[] = [
   { id: "piece", keys: ["occasion", "type", "color", "shirtColor", "contact"] },
-  { id: "veste", keys: ["jacket", "jacketCut", "closure", "jacketButtons", "jacketContact", "lining", "lapel", "jacketPocket", "monogram"] },
+  { id: "veste", keys: ["jacketCut", "closure", "jacketButtons", "jacketContact", "lining", "lapel", "jacketPocket", "monogram"] },
   { id: "pantalon", keys: ["trouserCut", "waistband", "trouserButtons", "pleats", "hem"] },
   { id: "chemise", keys: ["shirtFit", "shirtCollar", "shirtCuff", "shirtMonogram"] },
   { id: "mesures", keys: ["sizing"] },
@@ -468,7 +469,7 @@ export function buildSteps(type: string): StepDef[] {
   // asking for contact details doesn't feel like a toll booth at the door.
   const steps: StepDef[] = [
     { key: "occasion" }, { key: "type" }, { key: "color" },
-    { key: "jacket" }, { key: "jacketCut" }, { key: "closure" }, { key: "jacketButtons" },
+    { key: "jacketCut" }, { key: "closure" }, { key: "jacketButtons" },
     { key: "jacketContact" }, { key: "lining" }, { key: "lapel" }, { key: "jacketPocket" }, { key: "monogram" },
   ];
   // A full two-piece suit also configures its trousers.

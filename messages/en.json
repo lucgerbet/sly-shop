@@ -203,11 +203,6 @@
       "title": "What would you like to order?",
       "subtitle": "Choose your main piece."
     },
-    "jacket": {
-      "title": "Jacket style",
-      "subtitle": "Each style corresponds to a different construction. Luc will guide you through the details.",
-      "photoAlt": "{label} jacket"
-    },
     "jacketCut": {
       "title": "Jacket cut",
       "subtitle": "Independent of the lapel style, choose the jacket's overall silhouette."
@@ -440,23 +435,6 @@
         "suit": {
           "label": "Two-Piece Suit",
           "sub": "Made-to-measure shirt offered"
-        }
-      },
-      "jacketStyles": {
-        "roma": {
-          "label": "Notch",
-          "sub": "Classic construction, light shoulders & notch lapel.",
-          "detail": "Traditional structure without excess, notch lapel. The ceremony suit par excellence."
-        },
-        "milano": {
-          "label": "Milano",
-          "sub": "Classic construction, light shoulders & peak lapel.",
-          "detail": "Same traditional structure as the Notch, but with a bolder peak lapel."
-        },
-        "dracula": {
-          "label": "Dracula",
-          "sub": "Structured shoulders & peaked lapels.",
-          "detail": "A powerful, charismatic look. Structured shoulders and peaked lapels that elongate the torso. Ideal for prestige ceremonies and evening events."
         }
       },
       "jacketCuts": {
@@ -833,7 +811,6 @@
       "monogram": "Monogram",
       "monogramNo": "No",
       "monogramThread": "thread",
-      "jacketStyle": "Jacket style",
       "jacketCut": "Jacket cut",
       "closure": "Closure",
       "jacketButtons": "Jacket buttons",

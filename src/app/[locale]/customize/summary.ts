@@ -1,6 +1,6 @@
 import { PRICES, DEPOSIT_CENTS, getDisplayPriceCents, resolvePromoCode } from "@/lib/pricing";
 import {
-  OCCASIONS, TYPES, JACKET_STYLES, JACKET_CUTS, CLOSURES, LININGS, COLOR_FAMILIES, PATTERNS,
+  OCCASIONS, TYPES, JACKET_CUTS, CLOSURES, LININGS, COLOR_FAMILIES, PATTERNS,
   TROUSER_CUTS, WAISTBANDS, PLEATS, HEMS, BUTTON_MATERIALS, LAPELS, TROUSER_LININGS, JACKET_POCKETS,
   MONOGRAM_PLACEMENTS, MONOGRAM_COLORS,
   SHIRT_FABRICS, SHIRT_FITS, SHIRT_COLLARS, SHIRT_CUFFS, SHIRT_MONOGRAM_PLACEMENTS,
@@ -28,7 +28,6 @@ export function buildSummaryRows(config: Config, t: Translator): [string, string
   const opt = (namespace: string, id: string, field: string) => t(`options.${namespace}.${id}.${field}`);
 
   const selectedType = TYPES.find((ty) => ty.id === config.type);
-  const selectedJacket = JACKET_STYLES.find((j) => j.id === config.jacketStyle);
   const selectedClosure = CLOSURES.find((c) => c.id === config.closure);
   const selectedLining = LININGS.find((l) => l.id === config.lining);
   const selectedColorFamily = COLOR_FAMILIES.find((f) => f.id === config.colorFamily);
@@ -93,7 +92,6 @@ export function buildSummaryRows(config: Config, t: Translator): [string, string
         : monogramNo],
     ] as [string, string][] : []),
     ...(!isTrousers && !isShirt ? [
-      [t("summaryRows.jacketStyle"), selectedJacket ? opt("jacketStyles", selectedJacket.id, "label") : "—"],
       [t("summaryRows.jacketCut"), config.jacketCut ? opt("jacketCuts", config.jacketCut, "label") : "—"],
       [t("summaryRows.closure"), selectedClosure ? opt("closures", selectedClosure.id, "label") : "—"],
       [t("summaryRows.jacketButtons"), selectedJacketButtons ? opt("buttonMaterials", selectedJacketButtons.id, "label") : "—"],
