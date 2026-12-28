@@ -1214,6 +1214,8 @@ function CustomizeInner() {
       const jacketCut = JACKET_CUTS.some((c) => c.id === rest.jacketCut) ? rest.jacketCut : "";
       // And the removed "no lining" jacket lining.
       const lining = LININGS.some((l) => l.id === rest.lining) ? rest.lining : "";
+      // And the removed "1 button" closure.
+      const closure = CLOSURES.some((c) => c.id === rest.closure) ? rest.closure : "";
       // And the removed "slim" trouser cut.
       const trouserCut = TROUSER_CUTS.some((c) => c.id === rest.trouserCut) ? rest.trouserCut : "";
       // And the old lapel widths (8,5 / 9,5 cm): the options are now 10 / 11 / 12 cm.
@@ -1223,7 +1225,7 @@ function CustomizeInner() {
       const colorType = rest.colorType === "pattern" ? "solid" : rest.colorType;
       // Drafts saved before the visit-request model lack the new contact fields.
       setConfig({
-        ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, pattern, colorType, type: "suit",
+        ...rest, occasion, closure, jacketCut, lining, trouserCut, lapelWidth, pattern, colorType, type: "suit",
         phone: rest.phone ?? "", visitPlace: rest.visitPlace ?? "", availability: rest.availability ?? "",
       });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);

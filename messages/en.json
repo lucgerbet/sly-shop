@@ -201,12 +201,9 @@
       "reassureRest": "The lining colour is chosen during the visit, fabrics in hand. Here, you're choosing the construction technique, which determines how structured or soft the jacket will be, and how warm it is to wear."
     },
     "color": {
-      "title": "Colour & pattern",
+      "title": "Colour",
       "subtitle": "A general preference: the exact fabric will be chosen during the visit.",
       "shadeLabel": "Shade of {family}",
-      "finishLabel": "Finish",
-      "solid": "Solid colour",
-      "pattern": "Patterned",
       "textureTag": "· real fabric",
       "customCta": "None of these shades or patterns work for you?",
       "customCtaActive": "✓ We'll discuss it together during the visit.",
@@ -366,20 +363,20 @@
         }
       },
       "closures": {
-        "one": {
-          "label": "1 Button",
-          "sub": "Minimalist and elegant.",
-          "detail": "Elongates the silhouette, highlights the lapel. Ideal for formal occasions or evening events."
-        },
         "two": {
           "label": "2 Buttons",
           "sub": "The classic closure.",
           "detail": "Versatile and modern, suited to any occasion. The most common choice in contemporary tailoring."
         },
         "db4x2": {
-          "label": "Double-breasted",
+          "label": "Double-breasted 4×2",
           "sub": "Double-breasted, bold look.",
           "detail": "Two crossed rows of buttons. Inspires confidence and authority. A bold choice to stand out."
+        },
+        "db6x2": {
+          "label": "Double-breasted 6×2",
+          "sub": "Classic double-breasted, six buttons.",
+          "detail": "Six buttons in two columns, with two that fasten. The grand double-breasted look, more structured and elongated."
         }
       },
       "linings": {

@@ -201,16 +201,13 @@
       "reassureRest": "La couleur de la doublure se choisit lors de la visite, tissus en main. Ici, vous choisissez la technique de construction, qui détermine à quel point la veste sera structurée ou souple, et plus ou moins chaude à porter."
     },
     "color": {
-      "title": "Couleur & motif",
+      "title": "Couleur",
       "subtitle": "Une préférence générale : le tissu exact sera choisi lors de la visite.",
       "shadeLabel": "Teinte de {family}",
-      "finishLabel": "Finition",
-      "solid": "Couleur unie",
-      "pattern": "À motifs",
       "textureTag": "· tissu réel",
-      "customCta": "Aucune de ces teintes ou motifs ne vous convient ?",
+      "customCta": "Aucune de ces teintes ne vous convient ?",
       "customCtaActive": "✓ On en discute ensemble lors de la visite.",
-      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant la visite.",
+      "customDesc": "Décrivez-nous la couleur que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant la visite.",
       "reassureStrong": "Rien n'est figé.",
       "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit lors de la visite, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
     },
@@ -366,20 +363,20 @@
         }
       },
       "closures": {
-        "one": {
-          "label": "1 Bouton",
-          "sub": "Minimaliste et élégant.",
-          "detail": "Allonge la silhouette, met en valeur le revers. Idéal pour les occasions formelles ou les soirées."
-        },
         "two": {
           "label": "2 Boutons",
           "sub": "La fermeture classique.",
           "detail": "Polyvalente et moderne, adaptée à toutes les occasions. Le choix le plus répandu dans la taillerie contemporaine."
         },
         "db4x2": {
-          "label": "Croisé",
+          "label": "Croisé 4×2",
           "sub": "Double boutonnage, allure affirmée.",
           "detail": "Deux rangées de boutons croisées. Inspire confiance et autorité. Un choix audacieux pour se démarquer."
+        },
+        "db6x2": {
+          "label": "Croisé 6×2",
+          "sub": "Double boutonnage classique, six boutons.",
+          "detail": "Trois rangées par côté, dont deux boutons qui ferment. La grande allure du croisé, plus structurée et plus élancée."
         }
       },
       "linings": {

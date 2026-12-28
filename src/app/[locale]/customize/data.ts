@@ -136,13 +136,6 @@ export const HEMS = [
 
 export const CLOSURES = [
   {
-    id: "one",
-    label: "1 Bouton",
-    sub: "Minimaliste et élégant.",
-    detail: "Allonge la silhouette, met en valeur le revers. Idéal pour les occasions formelles ou les soirées.",
-    photo: "/photos/closures/one.jpg",
-  },
-  {
     id: "two",
     label: "2 Boutons",
     sub: "La fermeture classique.",
@@ -151,10 +144,17 @@ export const CLOSURES = [
   },
   {
     id: "db4x2",
-    label: "Croisé",
+    label: "Croisé 4×2",
     sub: "Double boutonnage, allure affirmée.",
     detail: "Deux rangées de boutons croisées. Inspire confiance et autorité. Un choix audacieux pour se démarquer.",
     photo: "/photos/closures/db4x2.jpg",
+  },
+  {
+    id: "db6x2",
+    label: "Croisé 6×2",
+    sub: "Double boutonnage classique, six boutons.",
+    detail: "Trois rangées par côté, dont deux boutons qui ferment. La grande allure du croisé, plus structurée et plus élancée.",
+    photo: "/photos/closures/db4x2.jpg", // TODO: dedicated 6x2 photo
   },
 ];
 
