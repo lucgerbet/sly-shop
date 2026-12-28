@@ -57,13 +57,6 @@ export default function LucSection() {
                 {t("bookCta")}
                 <span>→</span>
               </Link>
-              <Link
-                href="/notre-histoire"
-                className="inline-flex items-center gap-3 text-sm tracking-wide text-muted border-b border-border pb-1 hover:text-choco hover:border-choco transition-colors"
-              >
-                {t("storyCta")}
-                <span>→</span>
-              </Link>
             </div>
           </FadeUp>
         </div>

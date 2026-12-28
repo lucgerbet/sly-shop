@@ -12,7 +12,6 @@ export default function Navbar() {
   const links = [
     { label: t("howItWorks"), href: "/#process" },
     { label: t("ourPromise"), href: "/#promise" },
-    { label: t("ourStory"), href: "/notre-histoire" },
   ];
 
   useEffect(() => {

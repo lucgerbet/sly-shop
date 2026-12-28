@@ -3,7 +3,6 @@
     "costume": "Suit",
     "howItWorks": "How it works",
     "ourPromise": "Our promise",
-    "ourStory": "Our story",
     "offers": "Offers",
     "configureCta": "Configure my suit",
     "menu": "Menu"
@@ -62,7 +61,6 @@
     "paragraph2": "No shop, no waiting line. Just you, Luc, and the suit you need.",
     "paragraph3": "A former high-level athlete and ESCP graduate, Luc lived and worked in six countries before learning cutting and tailoring, in France and then in Shanghai. SLY Atelier was born from that same standard: the craftsmanship of a great atelier, without the address that makes it out of reach.",
     "bookCta": "Book an appointment",
-    "storyCta": "Discover our story",
     "photoAlt": "Luc, SLY Atelier",
     "requirementsEyebrow": "What you'll need for the appointment",
     "req1Title": "Another person",
@@ -105,16 +103,6 @@
     "stat4Value": "1",
     "stat4Label": "Appointment with Luc"
   },
-  "NotreHistoire": {
-    "eyebrow": "Our story",
-    "quote": "The dragon does not roar in the valley. It withdraws into the mountain, and it is the mountain that becomes sacred.",
-    "paragraph1": "SLY comes from 山龙隐 (Shān Lóng Yǐn): the dragon hidden in the mountain. Not absent — silent by choice, visible to those who know where to look.",
-    "paragraph2": "Before cutting a single piece of fabric, Luc learned to measure himself against others for real, in competition, at the highest level. That level never lasts. It took another discipline just as demanding: ESCP, where the rigour changes ground but stays the same.",
-    "paragraph3": "Then six countries. China, Italy, the United Kingdom, France, Australia, Malta — not on holiday, but to live and work there. It was in a small atelier in France, then in Shanghai at Atelier Fusari, a house established at the Ritz-Carlton for over fifteen years, that this standard finally became a craft: cutting and tailoring.",
-    "paragraph4": "This craftsmanship usually stays locked inside one place. A palace, an address, an appointment book reserved for a handful of clients who can travel there.",
-    "paragraph5": "SLY Atelier keeps the craft (the hand-sewn canvas, the shoulder set stitch by stitch, the meticulous measurements) and removes the address. A video call, wherever you are in the world. The same dragon, just easier to find, for those who know where to look.",
-    "cta": "Configure my suit"
-  },
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Made-to-measure suits",
@@ -123,10 +111,6 @@
     "customize": {
       "title": "Configure your suit — SLY Atelier",
       "description": "Configure your made-to-measure suit, shirt offered: style, fabric, buttons, lining. Then book your video call with Luc."
-    },
-    "notreHistoire": {
-      "title": "Our story — SLY Atelier",
-      "description": "SLY comes from 山龙隐 (Shān Lóng Yǐn), the dragon hidden in the mountain. The story of Luc and SLY Atelier, from traditional tailoring to made-to-measure by video call."
     },
     "success": {
       "title": "Payment confirmed — SLY Atelier"
@@ -370,8 +354,7 @@
       "expect1": "Choice of fabric and material",
       "expect2": "Selection of buttons and trims",
       "expect3": "Measurements guided by Luc",
-      "expect4": "Final validation of style and details",
-      "storyLink": "Want to know more about SLY? Discover our story"
+      "expect4": "Final validation of style and details"
     },
     "payment": {
       "eyebrow": "Booking",

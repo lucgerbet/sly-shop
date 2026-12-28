@@ -3,7 +3,6 @@
     "costume": "Costume",
     "howItWorks": "Comment ça marche",
     "ourPromise": "Notre promesse",
-    "ourStory": "Notre histoire",
     "offers": "Offres",
     "configureCta": "Configurer mon costume",
     "menu": "Menu"
@@ -62,7 +61,6 @@
     "paragraph2": "Pas de boutique, pas de file d'attente. Juste vous, Luc, et le costume qu'il vous faut.",
     "paragraph3": "Ancien sportif de haut niveau et diplômé de l'ESCP, Luc a vécu et travaillé dans six pays avant d'apprendre la coupe et l'assemblage, en France puis à Shanghai. SLY Atelier est né de cette exigence : le même savoir-faire qu'un grand atelier, sans l'adresse qui le rend inaccessible.",
     "bookCta": "Prendre rendez-vous",
-    "storyCta": "Découvrir notre histoire",
     "photoAlt": "Luc, SLY Atelier",
     "requirementsEyebrow": "Ce dont vous avez besoin pour le rendez-vous",
     "req1Title": "Une autre personne",
@@ -105,16 +103,6 @@
     "stat4Value": "1",
     "stat4Label": "Rendez-vous avec Luc"
   },
-  "NotreHistoire": {
-    "eyebrow": "Notre histoire",
-    "quote": "Le dragon ne rugit pas dans la vallée. Il se retire dans la montagne, et c'est la montagne qui devient sacrée.",
-    "paragraph1": "SLY vient de 山龙隐 (Shān Lóng Yǐn) : le dragon caché dans la montagne. Pas absent : silencieux par choix, visible pour qui sait où chercher.",
-    "paragraph2": "Avant de couper un tissu, Luc a appris à se mesurer aux autres pour de vrai, en compétition, au plus haut niveau. Ce niveau-là ne dure jamais. Il lui a fallu une autre discipline aussi exigeante : l'ESCP, où la rigueur change de terrain mais reste la même.",
-    "paragraph3": "Puis six pays. Chine, Italie, Royaume-Uni, France, Australie, Malte, pas en vacances, pour y vivre et y travailler. C'est dans un petit atelier en France, puis à Shanghai chez Atelier Fusari, une maison installée au Ritz-Carlton depuis plus de quinze ans, que cette exigence devient enfin un métier : la coupe et l'assemblage.",
-    "paragraph4": "Ce savoir-faire reste d'ordinaire enfermé dans un lieu. Un palace, une adresse, un carnet de rendez-vous réservé à une poignée de clients qui peuvent s'y déplacer.",
-    "paragraph5": "SLY Atelier garde le geste (la toile cousue à la main, l'épaule montée point par point, la prise de mesures minutieuse) et retire l'adresse. Un appel vidéo, où que vous soyez dans le monde. Le même dragon, juste plus facile à trouver, pour qui sait où chercher.",
-    "cta": "Configurer mon costume"
-  },
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Costume sur mesure",
@@ -123,10 +111,6 @@
     "customize": {
       "title": "Configurez votre costume — SLY Atelier",
       "description": "Configurez votre costume sur mesure, chemise offerte : style, tissu, boutons, doublure. Puis réservez votre appel vidéo avec Luc."
-    },
-    "notreHistoire": {
-      "title": "Notre histoire — SLY Atelier",
-      "description": "SLY vient de 山龙隐 (Shān Lóng Yǐn), le dragon caché dans la montagne. L'histoire de Luc et de SLY Atelier, du tailleur traditionnel au sur-mesure par appel vidéo."
     },
     "success": {
       "title": "Paiement confirmé — SLY Atelier"
@@ -370,8 +354,7 @@
       "expect1": "Choix du tissu et de la matière",
       "expect2": "Sélection des boutons et garnitures",
       "expect3": "Prise de mesures guidée par Luc",
-      "expect4": "Validation finale du style et des détails",
-      "storyLink": "Envie d'en savoir plus sur SLY ? Découvrez notre histoire"
+      "expect4": "Validation finale du style et des détails"
     },
     "payment": {
       "eyebrow": "Réservation",

@@ -1056,13 +1056,6 @@ function StepTransition({ config }: { config: Config }) {
           <li>• {t("expect4")}</li>
         </ul>
       </div>
-      <Link
-        href="/notre-histoire"
-        className="inline-flex items-center gap-2 text-sm tracking-wide text-muted border-b border-border pb-1 hover:text-choco hover:border-choco transition-colors"
-      >
-        {t("storyLink")}
-        <span>→</span>
-      </Link>
     </div>
   );
 }

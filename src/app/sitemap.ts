@@ -10,7 +10,7 @@ function localizedPath(locale: string, path: string): string {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const localizedRoutes = ["", "/customize", "/notre-histoire"];
+  const localizedRoutes = ["", "/customize"];
   const legalRoutes = ["/cgv", "/confidentialite", "/mentions-legales"];
 
   const localizedEntries = localizedRoutes.map((route) => ({

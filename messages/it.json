@@ -3,7 +3,6 @@
     "costume": "Abito",
     "howItWorks": "Come funziona",
     "ourPromise": "La nostra promessa",
-    "ourStory": "La nostra storia",
     "offers": "Offerte",
     "configureCta": "Configura il mio abito",
     "menu": "Menu"
@@ -62,7 +61,6 @@
     "paragraph2": "Niente negozio, niente fila d'attesa. Solo tu, Luc, e l'abito che ti serve.",
     "paragraph3": "Ex sportivo di alto livello e laureato all'ESCP, Luc ha vissuto e lavorato in sei paesi prima di imparare il taglio e la sartoria, prima in Francia e poi a Shanghai. SLY Atelier è nato da questa stessa esigenza: la stessa maestria di una grande sartoria, senza l'indirizzo che la rende inaccessibile.",
     "bookCta": "Prenota un appuntamento",
-    "storyCta": "Scopri la nostra storia",
     "photoAlt": "Luc, SLY Atelier",
     "requirementsEyebrow": "Cosa ti serve per l'appuntamento",
     "req1Title": "Un'altra persona",
@@ -105,16 +103,6 @@
     "stat4Value": "1",
     "stat4Label": "Appuntamento con Luc"
   },
-  "NotreHistoire": {
-    "eyebrow": "La nostra storia",
-    "quote": "Il drago non ruggisce nella valle. Si ritira sulla montagna, ed è la montagna a diventare sacra.",
-    "paragraph1": "SLY viene da 山龙隐 (Shān Lóng Yǐn): il drago nascosto sulla montagna. Non assente: silenzioso per scelta, visibile a chi sa dove cercare.",
-    "paragraph2": "Prima di tagliare un tessuto, Luc ha imparato a confrontarsi davvero con gli altri, in gara, ai massimi livelli. Quel livello non dura mai. Gli è servita un'altra disciplina altrettanto esigente: l'ESCP, dove il rigore cambia terreno ma resta lo stesso.",
-    "paragraph3": "Poi sei paesi. Cina, Italia, Regno Unito, Francia, Australia, Malta, non in vacanza, ma per viverci e lavorarci. È in una piccola sartoria in Francia, e poi a Shanghai da Atelier Fusari, una maison presente al Ritz-Carlton da oltre quindici anni, che questa esigenza diventa finalmente un mestiere: il taglio e la sartoria.",
-    "paragraph4": "Questo know-how resta di solito chiuso in un unico luogo. Un palazzo, un indirizzo, un'agenda riservata a una manciata di clienti in grado di spostarsi fin lì.",
-    "paragraph5": "SLY Atelier conserva il gesto (la tela cucita a mano, la spalla montata punto per punto, la presa misure meticolosa) e toglie l'indirizzo. Una videochiamata, ovunque tu sia nel mondo. Lo stesso drago, solo più facile da trovare, per chi sa dove cercare.",
-    "cta": "Configura il mio abito"
-  },
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Abito su misura",
@@ -123,10 +111,6 @@
     "customize": {
       "title": "Configura il tuo abito — SLY Atelier",
       "description": "Configura il tuo abito su misura, camicia in omaggio: stile, tessuto, bottoni, fodera. Poi prenota la tua videochiamata con Luc."
-    },
-    "notreHistoire": {
-      "title": "La nostra storia — SLY Atelier",
-      "description": "SLY viene da 山龙隐 (Shān Lóng Yǐn), il drago nascosto sulla montagna. La storia di Luc e di SLY Atelier, dalla sartoria tradizionale al su misura via videochiamata."
     },
     "success": {
       "title": "Pagamento confermato — SLY Atelier"
@@ -370,8 +354,7 @@
       "expect1": "Scelta del tessuto e del materiale",
       "expect2": "Selezione di bottoni e guarnizioni",
       "expect3": "Presa delle misure guidata da Luc",
-      "expect4": "Convalida finale dello stile e dei dettagli",
-      "storyLink": "Vuoi saperne di più su SLY? Scopri la nostra storia"
+      "expect4": "Convalida finale dello stile e dei dettagli"
     },
     "payment": {
       "eyebrow": "Prenotazione",

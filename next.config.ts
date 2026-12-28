@@ -22,6 +22,15 @@ const csp = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  // "Notre histoire" was removed (2026-12-26): send old links (search results,
+  // shared URLs) to the homepage instead of a 404. Temporary (307) on purpose,
+  // so browsers don't cache it forever if the page ever comes back.
+  async redirects() {
+    return [
+      { source: "/notre-histoire", destination: "/", permanent: false },
+      { source: "/:locale(en|it)/notre-histoire", destination: "/:locale", permanent: false },
+    ];
+  },
   async headers() {
     return [
       {
