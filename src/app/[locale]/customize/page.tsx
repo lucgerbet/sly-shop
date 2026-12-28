@@ -1088,7 +1088,7 @@ function StepPayment({ config, gift }: { config: Config; gift: GiftState }) {
     if (gift) {
       const rows = buildSummaryRows(config, frConfiguratorT);
       if (shirtsIncluded > 0) {
-        rows.push(["SLY Experience", `${shirtsIncluded} chemise${shirtsIncluded > 1 ? "s" : ""} incluse${shirtsIncluded > 1 ? "s" : ""} — tissu et coupe à définir avec Luc pendant le rendez-vous`]);
+        rows.push(["SLY Experience", `${shirtsIncluded} chemise${shirtsIncluded > 1 ? "s" : ""} incluse${shirtsIncluded > 1 ? "s" : ""} — tissu et coupe à définir pendant le rendez-vous`]);
       }
       fetch("/api/redeem-gift-order", {
         method: "POST",
@@ -1142,7 +1142,7 @@ function StepPayment({ config, gift }: { config: Config; gift: GiftState }) {
         <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">Déjà réglé — plus rien à payer</h2>
         <p className="text-sm text-muted mb-8 font-light">
           Votre <strong className="text-ink font-medium">{gift.packLabel}</strong> a été offert et payé intégralement.
-          Il ne vous reste qu&apos;à confirmer pour réserver votre rendez-vous vidéo avec Luc.
+          Il ne vous reste qu&apos;à confirmer pour réserver votre rendez-vous vidéo.
         </p>
 
         <div className="border border-border divide-y divide-border mb-8">
@@ -1155,7 +1155,7 @@ function StepPayment({ config, gift }: { config: Config; gift: GiftState }) {
               <span className="text-sm text-muted font-light">
                 + {shirtsIncluded} chemise{shirtsIncluded > 1 ? "s" : ""} incluse{shirtsIncluded > 1 ? "s" : ""}
               </span>
-              <span className="text-sm text-muted font-light">à définir avec Luc</span>
+              <span className="text-sm text-muted font-light">à définir au rendez-vous</span>
             </div>
           )}
         </div>

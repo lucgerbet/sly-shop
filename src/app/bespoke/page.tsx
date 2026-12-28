@@ -17,7 +17,7 @@ const TYPE_DESCRIPTIONS: Record<BespokeType, string> = {
 const STEPS = [
   { n: "01", title: "Vous envoyez une photo", body: "La pièce que vous adorez et voulez retrouver à l'identique, ou une inspiration trouvée ailleurs (magazine, réseaux, vitrine...)." },
   { n: "02", title: "Vous réservez, même prix qu'en configurateur", body: "Le tarif est exactement celui de la pièce choisie — rien de plus pour la reproduction." },
-  { n: "03", title: "Luc retrouve la pièce avec vous", body: "Pendant l'appel vidéo, photo sous les yeux : tissu, coupe et finitions se calent ensemble, puis prise de mesures." },
+  { n: "03", title: "Nous retrouvons la pièce avec vous", body: "Pendant l'appel vidéo, photo sous les yeux : tissu, coupe et finitions se calent ensemble, puis prise de mesures." },
 ];
 
 type PhotoEntry = { key: string; file: File; url?: string; uploading: boolean; error?: string };
@@ -214,7 +214,7 @@ export default function Bespoke() {
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   rows={3}
-                  placeholder="Où vous l'avez vue, ce que vous aimez dedans, tout détail utile pour Luc…"
+                  placeholder="Où vous l'avez vue, ce que vous aimez dedans, tout détail utile pour nous…"
                   className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/50 outline-none focus:border-choco transition-colors bg-white resize-none"
                 />
               </div>
@@ -260,7 +260,7 @@ export default function Bespoke() {
                   {submitting ? "Redirection vers le paiement…" : stillUploading ? "Envoi des photos…" : `Payer et réserver — ${(chargeCents / 100).toFixed(0)} €`}
                 </button>
                 <p className="text-xs text-muted font-light text-center mt-4">
-                  Paiement sécurisé par carte. Le rendez-vous vidéo avec Luc se réserve juste après.
+                  Paiement sécurisé par carte. Le rendez-vous vidéo se réserve juste après.
                 </p>
               </div>
             </form>

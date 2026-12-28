@@ -103,7 +103,7 @@ function SuccessContent() {
               Paiement de {amount ? (amount / 100).toFixed(2) : "—"} € confirmé
             </h1>
             <p className="text-sm text-muted font-light">
-              Réservez votre appel vidéo avec Luc — photo de référence déjà transmise.
+              Réservez votre appel vidéo — photo de référence déjà transmise.
             </p>
           </div>
           <div className="mb-6 px-5 py-4 bg-offwhite text-sm text-ink font-light leading-relaxed">
@@ -134,7 +134,7 @@ function SuccessContent() {
         </div>
         <h1 className="font-brand text-3xl text-ink mb-4">C&apos;est réservé</h1>
         <p className="text-sm text-muted font-light leading-relaxed mb-8">
-          Votre rendez-vous est confirmé. Luc a votre photo de référence et vous retrouve à l&apos;heure convenue.
+          Votre rendez-vous est confirmé. Nous avons votre photo de référence et vous retrouvons à l&apos;heure convenue.
         </p>
         <Link href="/" className="text-sm text-ink border-b border-ink pb-1 hover:text-choco hover:border-choco transition-colors">
           Retour à l&apos;accueil

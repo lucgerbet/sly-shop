@@ -60,7 +60,7 @@ describe("buildSummaryRows", () => {
   it("marks a custom color choice clearly, without a broken family/shade lookup", () => {
     const config: Config = { ...emptyConfig, type: "blazer", colorType: "custom" };
     const rows = buildSummaryRows(config);
-    expect(rowValue(rows, "Couleur / Motif")).toBe("À définir avec Luc (sur mesure)");
+    expect(rowValue(rows, "Couleur / Motif")).toBe("À définir au rendez-vous (sur mesure)");
   });
 
   it("the displayed deposit always matches the real Stripe charge (pricing.ts), never a hardcoded string", () => {

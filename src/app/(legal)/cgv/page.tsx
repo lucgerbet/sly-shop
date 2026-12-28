@@ -31,7 +31,7 @@ export default function CGV() {
             <p>
               Le client configure les caractéristiques générales de sa pièce via le configurateur en ligne, réserve
               un rendez-vous vidéo, puis règle le montant total de la commande. Le tissu, les boutons et les mesures
-              précises sont déterminés lors du rendez-vous vidéo avec Luc.
+              précises sont déterminés lors du rendez-vous vidéo.
             </p>
           </section>
 
@@ -72,7 +72,7 @@ export default function CGV() {
           <section>
             <h2 className="text-ink font-medium mb-2">6. Délai de livraison</h2>
             <p>
-              Le délai de production et de livraison est de 2 à 3 semaines à compter de la validation des mesures
+              Le délai de production et de livraison est de 4 semaines à compter de la validation des mesures
               lors du rendez-vous vidéo.
             </p>
           </section>

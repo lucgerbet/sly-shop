@@ -8,7 +8,7 @@
     "menu": "Menu"
   },
   "Footer": {
-    "tagline": "Abito su misura · Online · Consegna in 2–3 settimane",
+    "tagline": "Abito su misura · Online · Consegna in 4 settimane",
     "contact": "Contatti",
     "legalNotice": "Note legali",
     "terms": "Condizioni generali di vendita",
@@ -19,14 +19,14 @@
   "Hero": {
     "eyebrow": "Abito su misura · Online",
     "title": "Un abito <em>fatto</em> per te.",
-    "description": "Un abito due pezzi su misura, con camicia su misura in omaggio, a <price>699 €</price>. Costruzione semi-sfoderata e spalla cucita a mano, consegnato in 2-3 settimane. Un appuntamento privato con Luc per definire il tuo stile e prendere le misure insieme.",
+    "description": "Un abito due pezzi su misura, con camicia su misura in omaggio, a <price>699 €</price>. Costruzione semi-sfoderata e spalla cucita a mano, consegnato in 4 settimane.",
     "configureCta": "Configura il mio abito",
     "howItWorksCta": "Come funziona",
     "stripPrice": "Prezzo tutto incluso",
     "stripPriceValue": "699 €",
     "stripDelay": "Tempi di consegna",
-    "stripDelayValue": "2 – 3 settimane",
-    "stripAppointment": "Appuntamento con Luc",
+    "stripDelayValue": "4 settimane",
+    "stripAppointment": "Appuntamento video",
     "stripAppointmentValue": "Incluso",
     "imageAlt": "Abito su misura SLY Atelier"
   },
@@ -47,21 +47,14 @@
     "heading": "Semplice. Guidato. Personale.",
     "step1Title": "Configura online",
     "step1Body": "Scegli il tuo stile e le tue preferenze di colore e vestibilità per il tuo abito. Una camicia su misura è in omaggio.",
-    "step2Title": "Appuntamento con Luc",
+    "step2Title": "Appuntamento video",
     "step2Body": "Una videochiamata privata per perfezionare il tuo stile, confermare le tue scelte e prendere le misure insieme, passo dopo passo.",
     "step3Title": "Produzione su misura",
     "step3Body": "Il tuo capo viene realizzato secondo il tuo progetto validato da artigiani esperti.",
-    "step4Title": "Consegna in 2 – 3 settimane",
-    "step4Body": "Il tuo abito viene controllato prima della spedizione. Luc resta disponibile dopo la consegna per accompagnarti."
+    "step4Title": "Consegna in 4 settimane",
+    "step4Body": "Il tuo abito viene controllato prima della spedizione. Restiamo disponibili dopo la consegna per accompagnarti."
   },
-  "LucSection": {
-    "eyebrow": "Il tuo stilista",
-    "heading": "Un appuntamento con Luc.",
-    "paragraph1": "Ogni abito inizia con una chiamata privata. Luc ti guida nella scelta dello stile, del taglio e dei dettagli, poi prende le tue misure insieme a te in diretta, anche a distanza.",
-    "paragraph2": "Niente negozio, niente fila d'attesa. Solo tu, Luc, e l'abito che ti serve.",
-    "paragraph3": "Ex sportivo di alto livello e laureato all'ESCP, Luc ha vissuto e lavorato in sei paesi prima di imparare il taglio e la sartoria, prima in Francia e poi a Shanghai. SLY Atelier è nato da questa stessa esigenza: la stessa maestria di una grande sartoria, senza l'indirizzo che la rende inaccessibile.",
-    "bookCta": "Prenota un appuntamento",
-    "photoAlt": "Luc, SLY Atelier",
+  "AppointmentPrep": {
     "requirementsEyebrow": "Cosa ti serve per l'appuntamento",
     "req1Title": "Un'altra persona",
     "req1Desc": "Per tenere il metro e annotare le misure mentre tu resti dritto e naturale.",
@@ -87,7 +80,7 @@
     "item5Title": "Controllo prima della spedizione",
     "item5Body": "Il tuo capo viene ispezionato prima di essere spedito. Lascia la sartoria solo se è conforme.",
     "item6Title": "Assistenza dopo la consegna",
-    "item6Body": "Luc resta disponibile dopo la consegna per rispondere alle tue domande e guidarti se necessario."
+    "item6Body": "Restiamo disponibili dopo la consegna per rispondere alle tue domande e guidarti se necessario."
   },
   "CTABanner": {
     "eyebrow": "Pronto a iniziare?",
@@ -96,21 +89,21 @@
     "learnMoreCta": "Scopri di più",
     "stat1Value": "699 €",
     "stat1Label": "Tutto incluso",
-    "stat2Value": "2–3 sett.",
+    "stat2Value": "4 sett.",
     "stat2Label": "Tempi di consegna",
     "stat3Value": "100%",
     "stat3Label": "Su misura",
     "stat4Value": "1",
-    "stat4Label": "Appuntamento con Luc"
+    "stat4Label": "Appuntamento video"
   },
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Abito su misura",
-      "description": "Abito due pezzi su misura con camicia in omaggio, a 699 €, consegnato in 2-3 settimane. Appuntamento privato con Luc per prendere le misure insieme."
+      "description": "Abito due pezzi su misura con camicia in omaggio, a 699 €, consegnato in 4 settimane."
     },
     "customize": {
       "title": "Configura il tuo abito — SLY Atelier",
-      "description": "Configura il tuo abito su misura, camicia in omaggio: stile, tessuto, bottoni, fodera. Poi prenota la tua videochiamata con Luc."
+      "description": "Configura il tuo abito su misura, camicia in omaggio: stile, tessuto, bottoni, fodera. Poi prenota la tua videochiamata."
     },
     "success": {
       "title": "Pagamento confermato — SLY Atelier"
@@ -122,17 +115,17 @@
   "Success": {
     "verifying": "Verifica del pagamento…",
     "notConfirmedTitle": "Pagamento non confermato.",
-    "notConfirmedBody": "Si è verificato un errore o non è stato possibile verificare il pagamento. Contatta Luc se l'importo è stato addebitato.",
+    "notConfirmedBody": "Si è verificato un errore o non è stato possibile verificare il pagamento. Contattaci se l'importo è stato addebitato.",
     "backHome": "← Torna alla home",
     "paidTitle": "Pagamento di {amount} € ricevuto.",
-    "bookingSubtitle": "Ultimo passo: prenota il tuo appuntamento con Luc qui sotto.",
+    "bookingSubtitle": "Ultimo passo: prenota il tuo appuntamento qui sotto.",
     "prepareStrong": "Prima dell'appuntamento, prepara:",
     "prepareRest": "un metro da sarto, un'altra persona che ti aiuti, e un luogo tranquillo con una buona connessione.",
     "widgetFallback": "Il calendario non si visualizza?",
     "widgetFallbackLink": "Prenota direttamente su Calendly →",
     "loading": "Caricamento…",
     "doneTitle": "Ordine confermato.",
-    "doneBody": "Il tuo appuntamento è nell'agenda di Luc. Riceverai un'email di conferma con il link Google Meet. Ricordati di preparare il metro da sarto prima della chiamata.",
+    "doneBody": "Il tuo appuntamento è nella nostra agenda. Riceverai un'email di conferma con il link Google Meet. Ricordati di preparare il metro da sarto prima della chiamata.",
     "referralPrompt": "Conosci qualcuno a cui piacerebbe un abito su misura?",
     "shareCta": "Condividi SLY Atelier →",
     "shareSubject": "Un abito su misura, senza complicazioni",
@@ -204,11 +197,11 @@
       "title": "Fodera della giacca",
       "subtitle": "La fodera influisce sul comfort, la traspirabilità e la finitura interna del capo.",
       "reassureStrong": "Non è una scelta di colore.",
-      "reassureRest": "Il colore della fodera si sceglie con Luc all'appuntamento, tessuti alla mano. Qui scegli la tecnica di costruzione, che determina quanto la giacca sarà strutturata o morbida, e più o meno calda da indossare."
+      "reassureRest": "Il colore della fodera si sceglie all'appuntamento, tessuti alla mano. Qui scegli la tecnica di costruzione, che determina quanto la giacca sarà strutturata o morbida, e più o meno calda da indossare."
     },
     "color": {
       "title": "Colore & motivo",
-      "subtitle": "Una preferenza generale: il tessuto esatto sarà scelto con Luc all'appuntamento.",
+      "subtitle": "Una preferenza generale: il tessuto esatto sarà scelto all'appuntamento.",
       "shadeLabel": "Tonalità di {family}",
       "finishLabel": "Finitura",
       "solid": "Tinta unita",
@@ -216,9 +209,9 @@
       "textureTag": "· tessuto reale",
       "customCta": "Nessuna di queste tonalità o fantasie ti convince?",
       "customCtaActive": "✓ Ne parliamo insieme all'appuntamento.",
-      "customDesc": "Descrivici il colore o il motivo che hai in mente. Luc ti mostrerà i tessuti corrispondenti, alla mano, durante la chiamata.",
+      "customDesc": "Descrivici il colore o il motivo che hai in mente. Ti mostreremo i tessuti corrispondenti, alla mano, durante la chiamata.",
       "reassureStrong": "Niente è definitivo.",
-      "reassureRest": "Qui scegli una direzione: il tessuto esatto (materiale, sfumatura, motivo preciso) si sceglie con Luc all'appuntamento, tessuti alla mano. Se un materiale non ti convince, lo cambiamo, senza costi."
+      "reassureRest": "Qui scegli una direzione: il tessuto esatto (materiale, sfumatura, motivo preciso) si sceglie all'appuntamento, tessuti alla mano. Se un materiale non ti convince, lo cambiamo, senza costi."
     },
     "shirtFit": {
       "title": "Vestibilità della camicia",
@@ -234,12 +227,12 @@
     },
     "shirtColor": {
       "title": "Tessuto & colore",
-      "subtitle": "Una preferenza generale: il tessuto esatto sarà scelto con Luc all'appuntamento.",
+      "subtitle": "Una preferenza generale: il tessuto esatto sarà scelto all'appuntamento.",
       "customCta": "Nessuna di queste tonalità ti convince?",
       "customCtaActive": "✓ Ne parliamo insieme all'appuntamento.",
-      "customDesc": "Descrivici il colore o il motivo che hai in mente. Luc ti mostrerà i tessuti corrispondenti, alla mano, durante la chiamata.",
+      "customDesc": "Descrivici il colore o il motivo che hai in mente. Ti mostreremo i tessuti corrispondenti, alla mano, durante la chiamata.",
       "reassureStrong": "Niente è definitivo.",
-      "reassureRest": "Qui scegli una direzione: il tessuto esatto (materiale, sfumatura, motivo preciso) si sceglie con Luc all'appuntamento, tessuti alla mano. Se un materiale non ti convince, lo cambiamo, senza costi."
+      "reassureRest": "Qui scegli una direzione: il tessuto esatto (materiale, sfumatura, motivo preciso) si sceglie all'appuntamento, tessuti alla mano. Se un materiale non ti convince, lo cambiamo, senza costi."
     },
     "contact": {
       "title": "I tuoi dati",
@@ -288,7 +281,7 @@
     },
     "sizing": {
       "title": "Alcune informazioni",
-      "subtitle": "Perché Luc arrivi all'appuntamento con un'idea della tua corporatura.",
+      "subtitle": "Perché arriviamo all'appuntamento con un'idea della tua corporatura.",
       "neckSize": "Collo *",
       "sleeveLength": "Lunghezza manica *",
       "height": "Altezza *",
@@ -298,21 +291,21 @@
       "tapeMeasureQuestion": "Hai un metro da sarto, o puoi procurartene uno prima dell'appuntamento?",
       "tapeYes": "Sì, ne ho uno",
       "tapeNo": "No, ne ho bisogno",
-      "tapeShipNote": "Luc ti invia un metro da sarto per posta prima dell'appuntamento. Indica il tuo indirizzo di consegna.",
+      "tapeShipNote": "Ti inviamo un metro da sarto per posta prima dell'appuntamento. Indica il tuo indirizzo di consegna.",
       "address": "Indirizzo",
       "addressPlaceholder": "Via Roma 12",
       "city": "Città",
       "cityPlaceholder": "Milano",
       "zip": "CAP",
       "zipPlaceholder": "20121",
-      "confidentialNote": "Queste informazioni restano confidenziali e sono condivise solo con Luc.",
+      "confidentialNote": "Queste informazioni restano confidenziali e sono condivise solo con il nostro team.",
       "reassureStrong": "Nessuna misura definitiva qui.",
-      "reassureRest": "Sono solo dei punti di riferimento. Luc prende e verifica ogni misura con te, in diretta durante la videochiamata (oltre 25 punti, tolleranza inferiore a 1 cm). Nulla viene messo in produzione senza la tua convalida."
+      "reassureRest": "Sono solo dei punti di riferimento. Prendiamo e verifichiamo ogni misura con te, in diretta durante la videochiamata (oltre 25 punti, tolleranza inferiore a 1 cm). Nulla viene messo in produzione senza la tua convalida."
     },
     "summary": {
       "title": "Il tuo riepilogo",
       "nextStepStrong": "Prossimo passo.",
-      "nextStepRest": "Dopo il pagamento dell'acconto, prenoterai il tuo appuntamento con Luc e riceverai un'email di conferma con il link Google Meet.",
+      "nextStepRest": "Dopo il pagamento dell'acconto, prenoterai il tuo appuntamento e riceverai un'email di conferma con il link Google Meet.",
       "detailsTitle": "Ultimi dettagli",
       "message": "Messaggio (facoltativo)",
       "messagePlaceholder": "Occasione speciale, tempistiche desiderate, domande...",
@@ -341,19 +334,19 @@
       "titlePrefix": "Grazie per aver",
       "titleSuffix": "configurato il tuo {piece}.",
       "titleFallback": "abito",
-      "quote": "SLY viene da 山龙隐 (Shān Lóng Yǐn), il drago nascosto sulla montagna. Questo configuratore è solo un primo passo: permette a Luc di capire la tua visione prima di riceverti privatamente.",
+      "quote": "SLY viene da 山龙隐 (Shān Lóng Yǐn), il drago nascosto sulla montagna. Questo configuratore è solo un primo passo: ci permette di capire la tua visione prima di riceverti.",
       "paragraph2Prefix": "È insieme, durante la chiamata privata, che sceglierai il",
       "paragraph2Fabric": "tessuto",
       "paragraph2Mid": "(lana, lino, cotone, cashmere…), i",
       "paragraph2Buttons": "bottoni",
-      "paragraph2Suffix": ", i dettagli di finitura, e Luc prenderà le tue misure in diretta.",
+      "paragraph2Suffix": ", i dettagli di finitura, e prenderemo le tue misure in diretta.",
       "paragraph3Prefix": "Al passo successivo,",
       "paragraph3Strong": "prenota direttamente il tuo appuntamento",
-      "paragraph3Suffix": "nell'agenda di Luc. L'appuntamento è confermato istantaneamente.",
+      "paragraph3Suffix": "nella nostra agenda. L'appuntamento è confermato istantaneamente.",
       "expectTitle": "Cosa ti aspetta all'appuntamento",
       "expect1": "Scelta del tessuto e del materiale",
       "expect2": "Selezione di bottoni e guarnizioni",
-      "expect3": "Presa delle misure guidata da Luc",
+      "expect3": "Presa delle misure guidata in diretta",
       "expect4": "Convalida finale dello stile e dei dettagli"
     },
     "payment": {
@@ -361,9 +354,9 @@
       "depositTitle": "Acconto di prenotazione",
       "paymentTitle": "Pagamento",
       "fullDescStrong": "{price}",
-      "fullDescRest": "viene pagato in un'unica soluzione, ora. L'appuntamento video con Luc per le misure si prenota subito dopo.",
+      "fullDescRest": "viene pagato in un'unica soluzione, ora. L'appuntamento video per le misure si prenota subito dopo.",
       "fullDescPrefix": "Il pagamento di",
-      "depositDescPrefix": "Per prenotare il tuo appuntamento con Luc, è richiesto un",
+      "depositDescPrefix": "Per prenotare il tuo appuntamento video, è richiesto un",
       "depositDescStrong": "acconto di {deposit} €",
       "depositDescMid": "È",
       "depositDescDeducted": "dedotto dal prezzo totale",
@@ -374,16 +367,16 @@
       "pieceTotalPrice": "prezzo totale",
       "depositNowDue": "Acconto da pagare ora",
       "balanceAtAppointment": "Saldo all'appuntamento",
-      "balanceRest": "Il resto, dopo la convalida con Luc",
+      "balanceRest": "Il resto, dopo la convalida all'appuntamento",
       "prepareStrong": "Prima dell'appuntamento, prepara:",
-      "prepareRest": "un metro da sarto (il tuo, o quello che Luc ti invia se non ne hai uno), un'altra persona che ti aiuti a prendere le misure, e un luogo tranquillo con una buona connessione per la videochiamata.",
-      "errorMsg": "Si è verificato un errore durante la preparazione del pagamento. Riprova, o contatta Luc se il problema persiste.",
+      "prepareRest": "un metro da sarto (il tuo, o quello che ti inviamo se non ne hai uno), un'altra persona che ti aiuti a prendere le misure, e un luogo tranquillo con una buona connessione per la videochiamata.",
+      "errorMsg": "Si è verificato un errore durante la preparazione del pagamento. Riprova, o contattaci se il problema persiste.",
       "redirecting": "Reindirizzamento al pagamento sicuro…",
       "payFullCta": "Paga {price} e prenota →",
       "payDepositCta": "Paga l'acconto di {deposit} € e prenota →",
       "pieceFallback": "Capo",
       "shirtOffered": "+ 1 camicia su misura in omaggio",
-      "shirtOfferedDetail": "da definire con Luc"
+      "shirtOfferedDetail": "da definire all'appuntamento"
     },
     "priceBar": {
       "included": "tutto incluso: appuntamento, produzione, consegna",
@@ -756,7 +749,7 @@
       "occasion": "Occasione",
       "piece": "Capo",
       "colorMotif": "Colore / Motivo",
-      "colorCustom": "Da definire con Luc (su misura)",
+      "colorCustom": "Da definire all'appuntamento (su misura)",
       "fabric": "Tessuto",
       "cut": "Taglio",
       "collar": "Colletto",
@@ -788,10 +781,10 @@
       "price": "Prezzo",
       "deposit": "Acconto da pagare",
       "delay": "Tempistiche",
-      "delayValue": "2 – 3 settimane",
+      "delayValue": "4 settimane",
       "jacketPocket": "Tasche",
       "shirtIncluded": "Camicia in omaggio",
-      "shirtIncludedValue": "1 camicia su misura — tessuto e vestibilità da definire con Luc durante l'appuntamento"
+      "shirtIncludedValue": "1 camicia su misura — tessuto e vestibilità da definire durante l'appuntamento"
     },
     "resume": {
       "title": "Riprendere la tua configurazione?",

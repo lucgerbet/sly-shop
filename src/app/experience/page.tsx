@@ -14,7 +14,7 @@ const PACK_DESCRIPTIONS: Record<string, string> = {
 const STEPS = [
   { n: "01", title: "Vous choisissez et vous payez", body: "Réglez le pack en une fois. Aucun rendez-vous n'est réservé à cette étape — c'est un cadeau, pas une commande." },
   { n: "02", title: "Vous recevez une carte cadeau", body: "Une carte personnalisée arrive par email, avec un QR code à faire scanner à la personne que vous gagnez." },
-  { n: "03", title: "Le bénéficiaire choisit et réserve", body: "Il ou elle scanne le QR code, choisit son style comme n'importe quel client, puis réserve son rendez-vous vidéo avec Luc — sans rien payer, c'est déjà réglé." },
+  { n: "03", title: "Le bénéficiaire choisit et réserve", body: "Il ou elle scanne le QR code, choisit son style comme n'importe quel client, puis réserve son rendez-vous vidéo — sans rien payer, c'est déjà réglé." },
 ];
 
 export default function Experience() {
@@ -76,7 +76,7 @@ export default function Experience() {
             <p className="text-[11px] uppercase tracking-[0.35em] text-choco mb-6 font-medium">Carte cadeau</p>
             <h1 className="font-brand text-5xl md:text-6xl text-ink mb-6">The SLY Experience</h1>
             <p className="text-base md:text-lg text-ink/70 leading-relaxed font-light max-w-xl mx-auto">
-              Offrez l&apos;expérience d&apos;une création sur mesure avec Luc. Vous payez maintenant ;
+              Offrez l&apos;expérience d&apos;une création sur mesure. Vous payez maintenant ;
               la personne que vous gâtez choisit son style et réserve son rendez-vous, sans rien
               débourser — le cadeau reste une surprise jusqu&apos;au bout.
             </p>

@@ -8,7 +8,7 @@
     "menu": "Menu"
   },
   "Footer": {
-    "tagline": "Costume sur mesure · En ligne · Livré en 2–3 semaines",
+    "tagline": "Costume sur mesure · En ligne · Livré en 4 semaines",
     "contact": "Contact",
     "legalNotice": "Mentions légales",
     "terms": "CGV",
@@ -19,14 +19,14 @@
   "Hero": {
     "eyebrow": "Costume sur mesure · En ligne",
     "title": "Un costume <em>taillé</em> pour vous.",
-    "description": "Un costume deux pièces sur mesure, chemise sur mesure offerte, à <price>699 €</price>. Construction semi-entoilée et épaule cousue main, livré en 2 à 3 semaines. Rendez-vous privé avec Luc pour définir votre style et prendre vos mesures ensemble.",
+    "description": "Un costume deux pièces sur mesure, chemise sur mesure offerte, à <price>699 €</price>. Construction semi-entoilée et épaule cousue main, livré en 4 semaines.",
     "configureCta": "Configurer mon costume",
     "howItWorksCta": "Comment ça marche",
     "stripPrice": "Prix tout inclus",
     "stripPriceValue": "699 €",
     "stripDelay": "Délai de livraison",
-    "stripDelayValue": "2 – 3 semaines",
-    "stripAppointment": "Rendez-vous avec Luc",
+    "stripDelayValue": "4 semaines",
+    "stripAppointment": "Rendez-vous vidéo",
     "stripAppointmentValue": "Inclus",
     "imageAlt": "Costume sur mesure SLY Atelier"
   },
@@ -47,21 +47,14 @@
     "heading": "Simple. Guidé. Personnel.",
     "step1Title": "Configurez en ligne",
     "step1Body": "Choisissez votre style et vos préférences de couleur et de coupe pour votre costume. Une chemise sur mesure vous est offerte.",
-    "step2Title": "Rendez-vous avec Luc",
+    "step2Title": "Rendez-vous vidéo",
     "step2Body": "Un appel vidéo privé pour affiner votre style, valider vos choix et prendre vos mesures ensemble, étape par étape.",
     "step3Title": "Production sur mesure",
     "step3Body": "Votre pièce est confectionnée selon votre brief validé par des artisans expérimentés.",
-    "step4Title": "Livraison en 2 – 3 semaines",
-    "step4Body": "Votre costume est contrôlé avant expédition. Luc reste disponible après réception pour vous accompagner."
+    "step4Title": "Livraison en 4 semaines",
+    "step4Body": "Votre costume est contrôlé avant expédition. Nous restons disponibles après réception pour vous accompagner."
   },
-  "LucSection": {
-    "eyebrow": "Votre styliste",
-    "heading": "Un rendez-vous avec Luc.",
-    "paragraph1": "Chaque costume commence par un appel privé. Luc vous guide sur le choix du style, de la coupe et des détails, puis prend vos mesures avec vous en direct, même à distance.",
-    "paragraph2": "Pas de boutique, pas de file d'attente. Juste vous, Luc, et le costume qu'il vous faut.",
-    "paragraph3": "Ancien sportif de haut niveau et diplômé de l'ESCP, Luc a vécu et travaillé dans six pays avant d'apprendre la coupe et l'assemblage, en France puis à Shanghai. SLY Atelier est né de cette exigence : le même savoir-faire qu'un grand atelier, sans l'adresse qui le rend inaccessible.",
-    "bookCta": "Prendre rendez-vous",
-    "photoAlt": "Luc, SLY Atelier",
+  "AppointmentPrep": {
     "requirementsEyebrow": "Ce dont vous avez besoin pour le rendez-vous",
     "req1Title": "Une autre personne",
     "req1Desc": "Pour tenir le mètre et noter les mesures pendant que vous restez droit et naturel.",
@@ -87,7 +80,7 @@
     "item5Title": "Contrôle avant expédition",
     "item5Body": "Votre pièce est inspectée avant d'être expédiée. Elle quitte l'atelier uniquement si elle est conforme.",
     "item6Title": "Suivi après livraison",
-    "item6Body": "Luc reste disponible après réception pour répondre à vos questions et vous guider si besoin."
+    "item6Body": "Nous restons disponibles après réception pour répondre à vos questions et vous guider si besoin."
   },
   "CTABanner": {
     "eyebrow": "Prêt à commencer ?",
@@ -96,21 +89,21 @@
     "learnMoreCta": "En savoir plus",
     "stat1Value": "699 €",
     "stat1Label": "Tout inclus",
-    "stat2Value": "2–3 sem.",
+    "stat2Value": "4 sem.",
     "stat2Label": "Délai de livraison",
     "stat3Value": "100%",
     "stat3Label": "Sur mesure",
     "stat4Value": "1",
-    "stat4Label": "Rendez-vous avec Luc"
+    "stat4Label": "Rendez-vous vidéo"
   },
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Costume sur mesure",
-      "description": "Costume deux pièces sur mesure avec chemise offerte, à 699 €, livré en 2 à 3 semaines. Rendez-vous privé avec Luc pour prendre vos mesures ensemble."
+      "description": "Costume deux pièces sur mesure avec chemise offerte, à 699 €, livré en 4 semaines."
     },
     "customize": {
       "title": "Configurez votre costume — SLY Atelier",
-      "description": "Configurez votre costume sur mesure, chemise offerte : style, tissu, boutons, doublure. Puis réservez votre appel vidéo avec Luc."
+      "description": "Configurez votre costume sur mesure, chemise offerte : style, tissu, boutons, doublure. Puis réservez votre appel vidéo."
     },
     "success": {
       "title": "Paiement confirmé — SLY Atelier"
@@ -122,17 +115,17 @@
   "Success": {
     "verifying": "Vérification du paiement…",
     "notConfirmedTitle": "Paiement non confirmé.",
-    "notConfirmedBody": "Une erreur est survenue ou le paiement n'a pas pu être vérifié. Contactez Luc si le montant a été débité.",
+    "notConfirmedBody": "Une erreur est survenue ou le paiement n'a pas pu être vérifié. Contactez-nous si le montant a été débité.",
     "backHome": "← Retour à l'accueil",
     "paidTitle": "Paiement de {amount} € reçu.",
-    "bookingSubtitle": "Dernière étape : réservez votre créneau avec Luc ci-dessous.",
+    "bookingSubtitle": "Dernière étape : réservez votre créneau ci-dessous.",
     "prepareStrong": "Avant le rendez-vous, préparez :",
     "prepareRest": "un mètre ruban de couturière, une autre personne pour vous aider, et un endroit calme avec une bonne connexion.",
     "widgetFallback": "Le calendrier ne s'affiche pas ?",
     "widgetFallbackLink": "Réservez directement sur Calendly →",
     "loading": "Chargement…",
     "doneTitle": "Commande confirmée.",
-    "doneBody": "Votre rendez-vous est dans l'agenda de Luc. Vous recevrez un email de confirmation avec le lien Google Meet. Pensez à préparer votre mètre ruban avant l'appel.",
+    "doneBody": "Votre rendez-vous est dans notre agenda. Vous recevrez un email de confirmation avec le lien Google Meet. Pensez à préparer votre mètre ruban avant l'appel.",
     "referralPrompt": "Vous connaissez quelqu'un qui aimerait un costume sur mesure ?",
     "shareCta": "Partager SLY Atelier →",
     "shareSubject": "Un costume sur mesure, sans les contraintes",
@@ -204,11 +197,11 @@
       "title": "Doublure de la veste",
       "subtitle": "La doublure affecte le confort, la respirabilité et la finition intérieure du vêtement.",
       "reassureStrong": "Ce n'est pas un choix de couleur.",
-      "reassureRest": "La couleur de la doublure se choisit avec Luc au rendez-vous, tissus en main. Ici, vous choisissez la technique de construction, qui détermine à quel point la veste sera structurée ou souple, et plus ou moins chaude à porter."
+      "reassureRest": "La couleur de la doublure se choisit au rendez-vous, tissus en main. Ici, vous choisissez la technique de construction, qui détermine à quel point la veste sera structurée ou souple, et plus ou moins chaude à porter."
     },
     "color": {
       "title": "Couleur & motif",
-      "subtitle": "Une préférence générale : le tissu exact sera choisi avec Luc au rendez-vous.",
+      "subtitle": "Une préférence générale : le tissu exact sera choisi au rendez-vous.",
       "shadeLabel": "Teinte de {family}",
       "finishLabel": "Finition",
       "solid": "Couleur unie",
@@ -216,9 +209,9 @@
       "textureTag": "· tissu réel",
       "customCta": "Aucune de ces teintes ou motifs ne vous convient ?",
       "customCtaActive": "✓ On en discute ensemble au rendez-vous.",
-      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Luc vous montrera les tissus correspondants, tissus en main, pendant l'appel.",
+      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant l'appel.",
       "reassureStrong": "Rien n'est figé.",
-      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit avec Luc au rendez-vous, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
+      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit au rendez-vous, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
     },
     "shirtFit": {
       "title": "Coupe de la chemise",
@@ -234,12 +227,12 @@
     },
     "shirtColor": {
       "title": "Tissu & couleur",
-      "subtitle": "Une préférence générale : le tissu exact sera choisi avec Luc au rendez-vous.",
+      "subtitle": "Une préférence générale : le tissu exact sera choisi au rendez-vous.",
       "customCta": "Aucune de ces teintes ne vous convient ?",
       "customCtaActive": "✓ On en discute ensemble au rendez-vous.",
-      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Luc vous montrera les tissus correspondants, tissus en main, pendant l'appel.",
+      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant l'appel.",
       "reassureStrong": "Rien n'est figé.",
-      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit avec Luc au rendez-vous, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
+      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit au rendez-vous, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
     },
     "contact": {
       "title": "Vos coordonnées",
@@ -288,7 +281,7 @@
     },
     "sizing": {
       "title": "Quelques informations",
-      "subtitle": "Pour que Luc arrive au rendez-vous avec une idée de votre morphologie.",
+      "subtitle": "Pour que nous arrivions au rendez-vous avec une idée de votre morphologie.",
       "neckSize": "Tour de cou *",
       "sleeveLength": "Longueur de manche *",
       "height": "Taille *",
@@ -298,21 +291,21 @@
       "tapeMeasureQuestion": "Avez-vous un mètre ruban de couturière, ou pouvez-vous vous en procurer un avant le rendez-vous ?",
       "tapeYes": "Oui, j'en ai un",
       "tapeNo": "Non, j'en ai besoin",
-      "tapeShipNote": "Luc vous envoie un mètre ruban par la poste avant le rendez-vous. Indiquez votre adresse de livraison.",
+      "tapeShipNote": "Nous vous envoyons un mètre ruban par la poste avant le rendez-vous. Indiquez votre adresse de livraison.",
       "address": "Adresse",
       "addressPlaceholder": "12 rue de la Paix",
       "city": "Ville",
       "cityPlaceholder": "Paris",
       "zip": "Code postal",
       "zipPlaceholder": "75002",
-      "confidentialNote": "Ces informations restent confidentielles et ne sont partagées qu'avec Luc.",
+      "confidentialNote": "Ces informations restent confidentielles et ne sont partagées qu'avec notre équipe.",
       "reassureStrong": "Aucune mesure définitive ici.",
-      "reassureRest": "Ce ne sont que des repères. Luc prend et vérifie chaque mesure avec vous, en direct pendant l'appel vidéo (plus de 25 points, tolérance inférieure à 1 cm). Rien n'est lancé en production sans votre validation."
+      "reassureRest": "Ce ne sont que des repères. Nous prenons et vérifions chaque mesure avec vous, en direct pendant l'appel vidéo (plus de 25 points, tolérance inférieure à 1 cm). Rien n'est lancé en production sans votre validation."
     },
     "summary": {
       "title": "Votre résumé",
       "nextStepStrong": "Prochaine étape.",
-      "nextStepRest": "Après le paiement de l'acompte, vous réserverez votre créneau avec Luc et recevrez un email de confirmation avec le lien Google Meet.",
+      "nextStepRest": "Après le paiement de l'acompte, vous réserverez votre créneau et recevrez un email de confirmation avec le lien Google Meet.",
       "detailsTitle": "Derniers détails",
       "message": "Message (optionnel)",
       "messagePlaceholder": "Occasion spéciale, délai souhaité, questions...",
@@ -333,7 +326,7 @@
       "placement": "Emplacement",
       "initials": "Initiales",
       "initialsMax": "(max 15 caractères)",
-      "initialsPlaceholder": "ex: L.G. ou Luc G.",
+      "initialsPlaceholder": "ex : J.D. ou Jean D.",
       "color": "Couleur du fil"
     },
     "transition": {
@@ -341,19 +334,19 @@
       "titlePrefix": "Merci d'avoir",
       "titleSuffix": "configuré votre {piece}.",
       "titleFallback": "costume",
-      "quote": "SLY vient de 山龙隐 (Shān Lóng Yǐn), le dragon caché dans la montagne. Ce configurateur n'est qu'un premier pas : il permet à Luc de comprendre votre vision avant de vous recevoir en privé.",
-      "paragraph2Prefix": "C'est ensemble, lors de l'appel privé, que vous choisirez le",
+      "quote": "SLY vient de 山龙隐 (Shān Lóng Yǐn), le dragon caché dans la montagne. Ce configurateur n'est qu'un premier pas : il nous permet de comprendre votre vision avant de vous recevoir.",
+      "paragraph2Prefix": "C'est ensemble, lors de l'appel, que vous choisirez le",
       "paragraph2Fabric": "tissu",
       "paragraph2Mid": "(laine, lin, coton, cachemire…), les",
       "paragraph2Buttons": "boutons",
-      "paragraph2Suffix": ", les détails de finition, et que Luc prendra vos mesures en direct.",
+      "paragraph2Suffix": ", les détails de finition, et que nous prendrons vos mesures en direct.",
       "paragraph3Prefix": "À l'étape suivante,",
       "paragraph3Strong": "réservez directement votre créneau",
-      "paragraph3Suffix": "dans l'agenda de Luc. Le rendez-vous est confirmé instantanément.",
+      "paragraph3Suffix": "dans notre agenda. Le rendez-vous est confirmé instantanément.",
       "expectTitle": "Ce qui vous attend au rendez-vous",
       "expect1": "Choix du tissu et de la matière",
       "expect2": "Sélection des boutons et garnitures",
-      "expect3": "Prise de mesures guidée par Luc",
+      "expect3": "Prise de mesures guidée en direct",
       "expect4": "Validation finale du style et des détails"
     },
     "payment": {
@@ -361,9 +354,9 @@
       "depositTitle": "Acompte de réservation",
       "paymentTitle": "Paiement",
       "fullDescStrong": "{price}",
-      "fullDescRest": "se fait en une seule fois, maintenant. Le rendez-vous vidéo avec Luc pour la prise de mesures se réserve juste après.",
+      "fullDescRest": "se fait en une seule fois, maintenant. Le rendez-vous vidéo pour la prise de mesures se réserve juste après.",
       "fullDescPrefix": "Le règlement de",
-      "depositDescPrefix": "Pour réserver votre rendez-vous avec Luc, un",
+      "depositDescPrefix": "Pour réserver votre rendez-vous vidéo, un",
       "depositDescStrong": "acompte de {deposit} €",
       "depositDescMid": "est demandé. Il est",
       "depositDescDeducted": "déduit du prix total",
@@ -374,16 +367,16 @@
       "pieceTotalPrice": "prix total",
       "depositNowDue": "Acompte à régler maintenant",
       "balanceAtAppointment": "Solde au rendez-vous",
-      "balanceRest": "Le reste, après validation avec Luc",
+      "balanceRest": "Le reste, après validation lors du rendez-vous",
       "prepareStrong": "Avant le rendez-vous, préparez :",
-      "prepareRest": "un mètre ruban de couturière (le vôtre, ou celui que Luc vous envoie si vous n'en avez pas), une autre personne pour vous aider à prendre les mesures, et un endroit calme avec une bonne connexion pour l'appel vidéo.",
-      "errorMsg": "Une erreur est survenue pendant la préparation du paiement. Réessayez, ou contactez Luc si le problème persiste.",
+      "prepareRest": "un mètre ruban de couturière (le vôtre, ou celui que nous vous envoyons si vous n'en avez pas), une autre personne pour vous aider à prendre les mesures, et un endroit calme avec une bonne connexion pour l'appel vidéo.",
+      "errorMsg": "Une erreur est survenue pendant la préparation du paiement. Réessayez, ou contactez-nous si le problème persiste.",
       "redirecting": "Redirection vers le paiement sécurisé…",
       "payFullCta": "Payer {price} et réserver →",
       "payDepositCta": "Régler l'acompte de {deposit} € et réserver →",
       "pieceFallback": "Pièce",
       "shirtOffered": "+ 1 chemise sur mesure offerte",
-      "shirtOfferedDetail": "à définir avec Luc"
+      "shirtOfferedDetail": "à définir au rendez-vous"
     },
     "priceBar": {
       "included": "tout inclus : rendez-vous, production, livraison",
@@ -756,7 +749,7 @@
       "occasion": "Occasion",
       "piece": "Pièce",
       "colorMotif": "Couleur / Motif",
-      "colorCustom": "À définir avec Luc (sur mesure)",
+      "colorCustom": "À définir au rendez-vous (sur mesure)",
       "fabric": "Tissu",
       "cut": "Coupe",
       "collar": "Col",
@@ -788,10 +781,10 @@
       "price": "Prix",
       "deposit": "Acompte à régler",
       "delay": "Délai",
-      "delayValue": "2 – 3 semaines",
+      "delayValue": "4 semaines",
       "jacketPocket": "Poches",
       "shirtIncluded": "Chemise offerte",
-      "shirtIncludedValue": "1 chemise sur mesure — tissu et coupe à définir avec Luc pendant le rendez-vous"
+      "shirtIncludedValue": "1 chemise sur mesure — tissu et coupe à définir pendant le rendez-vous"
     },
     "resume": {
       "title": "Reprendre votre configuration ?",

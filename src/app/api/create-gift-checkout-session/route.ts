@@ -64,7 +64,7 @@ export async function POST(req: NextRequest) {
             currency: "eur",
             product_data: {
               name: `SLY Experience — ${pack.label}`,
-              description: "Carte cadeau SLY Atelier, payée en une fois. Le bénéficiaire choisit son style et réserve son rendez-vous avec Luc, sans rien payer de plus.",
+              description: "Carte cadeau SLY Atelier, payée en une fois. Le bénéficiaire choisit son style et réserve son rendez-vous, sans rien payer de plus.",
             },
             unit_amount: pack.amountCents,
           },

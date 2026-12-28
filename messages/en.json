@@ -8,7 +8,7 @@
     "menu": "Menu"
   },
   "Footer": {
-    "tagline": "Made-to-measure suits · Online · Delivered in 2–3 weeks",
+    "tagline": "Made-to-measure suits · Online · Delivered in 4 weeks",
     "contact": "Contact",
     "legalNotice": "Legal notice",
     "terms": "Terms of sale",
@@ -19,14 +19,14 @@
   "Hero": {
     "eyebrow": "Made-to-measure suits · Online",
     "title": "A suit <em>tailored</em> for you.",
-    "description": "A two-piece suit made to measure, with a made-to-measure shirt offered, for <price>€699</price>. Half-canvas construction and hand-stitched shoulders, delivered in 2 to 3 weeks. A private appointment with Luc to define your style and take your measurements together.",
+    "description": "A two-piece suit made to measure, with a made-to-measure shirt offered, for <price>€699</price>. Half-canvas construction and hand-stitched shoulders, delivered in 4 weeks.",
     "configureCta": "Configure my suit",
     "howItWorksCta": "How it works",
     "stripPrice": "All-inclusive price",
     "stripPriceValue": "€699",
     "stripDelay": "Delivery time",
-    "stripDelayValue": "2 – 3 weeks",
-    "stripAppointment": "Appointment with Luc",
+    "stripDelayValue": "4 weeks",
+    "stripAppointment": "Video appointment",
     "stripAppointmentValue": "Included",
     "imageAlt": "Made-to-measure suit by SLY Atelier"
   },
@@ -47,21 +47,14 @@
     "heading": "Simple. Guided. Personal.",
     "step1Title": "Configure online",
     "step1Body": "Choose your style and your colour and fit preferences for your suit. A made-to-measure shirt is offered.",
-    "step2Title": "Appointment with Luc",
+    "step2Title": "Video appointment",
     "step2Body": "A private video call to refine your style, confirm your choices, and take your measurements together, step by step.",
     "step3Title": "Made-to-measure production",
     "step3Body": "Your piece is crafted from your validated brief by experienced artisans.",
-    "step4Title": "Delivery in 2 – 3 weeks",
-    "step4Body": "Your suit is inspected before shipping. Luc remains available after delivery to support you."
+    "step4Title": "Delivery in 4 weeks",
+    "step4Body": "Your suit is inspected before shipping. We remain available after delivery to support you."
   },
-  "LucSection": {
-    "eyebrow": "Your stylist",
-    "heading": "An appointment with Luc.",
-    "paragraph1": "Every suit starts with a private call. Luc guides you through the choice of style, cut and details, then takes your measurements with you live, even remotely.",
-    "paragraph2": "No shop, no waiting line. Just you, Luc, and the suit you need.",
-    "paragraph3": "A former high-level athlete and ESCP graduate, Luc lived and worked in six countries before learning cutting and tailoring, in France and then in Shanghai. SLY Atelier was born from that same standard: the craftsmanship of a great atelier, without the address that makes it out of reach.",
-    "bookCta": "Book an appointment",
-    "photoAlt": "Luc, SLY Atelier",
+  "AppointmentPrep": {
     "requirementsEyebrow": "What you'll need for the appointment",
     "req1Title": "Another person",
     "req1Desc": "To hold the tape and note down the measurements while you stand straight and natural.",
@@ -87,7 +80,7 @@
     "item5Title": "Inspected before shipping",
     "item5Body": "Your piece is inspected before it ships. It only leaves the atelier once it meets our standard.",
     "item6Title": "Support after delivery",
-    "item6Body": "Luc remains available after delivery to answer your questions and guide you if needed."
+    "item6Body": "We remain available after delivery to answer your questions and guide you if needed."
   },
   "CTABanner": {
     "eyebrow": "Ready to start?",
@@ -96,21 +89,21 @@
     "learnMoreCta": "Learn more",
     "stat1Value": "€699",
     "stat1Label": "All-inclusive",
-    "stat2Value": "2–3 wks",
+    "stat2Value": "4 wks",
     "stat2Label": "Delivery time",
     "stat3Value": "100%",
     "stat3Label": "Made to measure",
     "stat4Value": "1",
-    "stat4Label": "Appointment with Luc"
+    "stat4Label": "Video appointment"
   },
   "Metadata": {
     "home": {
       "title": "SLY Atelier — Made-to-measure suits",
-      "description": "A made-to-measure two-piece suit with a shirt offered, for €699, delivered in 2 to 3 weeks. A private appointment with Luc to take your measurements together."
+      "description": "A made-to-measure two-piece suit with a shirt offered, for €699, delivered in 4 weeks."
     },
     "customize": {
       "title": "Configure your suit — SLY Atelier",
-      "description": "Configure your made-to-measure suit, shirt offered: style, fabric, buttons, lining. Then book your video call with Luc."
+      "description": "Configure your made-to-measure suit, shirt offered: style, fabric, buttons, lining. Then book your video call."
     },
     "success": {
       "title": "Payment confirmed — SLY Atelier"
@@ -122,17 +115,17 @@
   "Success": {
     "verifying": "Verifying payment…",
     "notConfirmedTitle": "Payment not confirmed.",
-    "notConfirmedBody": "Something went wrong, or the payment couldn't be verified. Contact Luc if you were charged.",
+    "notConfirmedBody": "Something went wrong, or the payment couldn't be verified. Contact us if you were charged.",
     "backHome": "← Back to home",
     "paidTitle": "Payment of €{amount} received.",
-    "bookingSubtitle": "Last step: book your slot with Luc below.",
+    "bookingSubtitle": "Last step: book your slot below.",
     "prepareStrong": "Before the appointment, get ready:",
     "prepareRest": "a tailor's tape measure, another person to help you, and a quiet space with a good connection.",
     "widgetFallback": "Calendar not showing?",
     "widgetFallbackLink": "Book directly on Calendly →",
     "loading": "Loading…",
     "doneTitle": "Order confirmed.",
-    "doneBody": "Your appointment is on Luc's calendar. You'll receive a confirmation email with the Google Meet link. Remember to get your tape measure ready before the call.",
+    "doneBody": "Your appointment is on our calendar. You'll receive a confirmation email with the Google Meet link. Remember to get your tape measure ready before the call.",
     "referralPrompt": "Know someone who'd love a made-to-measure suit?",
     "shareCta": "Share SLY Atelier →",
     "shareSubject": "A made-to-measure suit, without the hassle",
@@ -204,11 +197,11 @@
       "title": "Jacket lining",
       "subtitle": "The lining affects the garment's comfort, breathability and interior finish.",
       "reassureStrong": "This isn't a colour choice.",
-      "reassureRest": "The lining colour is chosen with Luc at the appointment, fabrics in hand. Here, you're choosing the construction technique, which determines how structured or soft the jacket will be, and how warm it is to wear."
+      "reassureRest": "The lining colour is chosen at the appointment, fabrics in hand. Here, you're choosing the construction technique, which determines how structured or soft the jacket will be, and how warm it is to wear."
     },
     "color": {
       "title": "Colour & pattern",
-      "subtitle": "A general preference: the exact fabric will be chosen with Luc at the appointment.",
+      "subtitle": "A general preference: the exact fabric will be chosen at the appointment.",
       "shadeLabel": "Shade of {family}",
       "finishLabel": "Finish",
       "solid": "Solid colour",
@@ -216,9 +209,9 @@
       "textureTag": "· real fabric",
       "customCta": "None of these shades or patterns work for you?",
       "customCtaActive": "✓ We'll discuss it together at the appointment.",
-      "customDesc": "Describe the colour or pattern you have in mind. Luc will show you matching fabrics, in hand, during the call.",
+      "customDesc": "Describe the colour or pattern you have in mind. We'll show you matching fabrics, in hand, during the call.",
       "reassureStrong": "Nothing is set in stone.",
-      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen with Luc at the appointment, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
+      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen at the appointment, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
     },
     "shirtFit": {
       "title": "Shirt fit",
@@ -234,12 +227,12 @@
     },
     "shirtColor": {
       "title": "Fabric & colour",
-      "subtitle": "A general preference: the exact fabric will be chosen with Luc at the appointment.",
+      "subtitle": "A general preference: the exact fabric will be chosen at the appointment.",
       "customCta": "None of these shades work for you?",
       "customCtaActive": "✓ We'll discuss it together at the appointment.",
-      "customDesc": "Describe the colour or pattern you have in mind. Luc will show you matching fabrics, in hand, during the call.",
+      "customDesc": "Describe the colour or pattern you have in mind. We'll show you matching fabrics, in hand, during the call.",
       "reassureStrong": "Nothing is set in stone.",
-      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen with Luc at the appointment, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
+      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen at the appointment, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
     },
     "contact": {
       "title": "Your details",
@@ -288,7 +281,7 @@
     },
     "sizing": {
       "title": "A few details",
-      "subtitle": "So Luc arrives at the appointment with a sense of your build.",
+      "subtitle": "So we arrive at the appointment with a sense of your build.",
       "neckSize": "Neck size *",
       "sleeveLength": "Sleeve length *",
       "height": "Height *",
@@ -298,21 +291,21 @@
       "tapeMeasureQuestion": "Do you have a tailor's tape measure, or can you get one before the appointment?",
       "tapeYes": "Yes, I have one",
       "tapeNo": "No, I need one",
-      "tapeShipNote": "Luc will mail you a tape measure before the appointment. Enter your delivery address.",
+      "tapeShipNote": "We'll mail you a tape measure before the appointment. Enter your delivery address.",
       "address": "Address",
       "addressPlaceholder": "221B Baker Street",
       "city": "City",
       "cityPlaceholder": "London",
       "zip": "Postal code",
       "zipPlaceholder": "NW1 6XE",
-      "confidentialNote": "This information stays confidential and is only shared with Luc.",
+      "confidentialNote": "This information stays confidential and is only shared with our team.",
       "reassureStrong": "Nothing final here.",
-      "reassureRest": "These are just reference points. Luc takes and checks every measurement with you, live during the video call (25+ points, under 1cm tolerance). Nothing goes into production without your validation."
+      "reassureRest": "These are just reference points. We take and check every measurement with you, live during the video call (25+ points, under 1cm tolerance). Nothing goes into production without your validation."
     },
     "summary": {
       "title": "Your summary",
       "nextStepStrong": "Next step.",
-      "nextStepRest": "After the deposit is paid, you'll book your slot with Luc and receive a confirmation email with the Google Meet link.",
+      "nextStepRest": "After the deposit is paid, you'll book your slot and receive a confirmation email with the Google Meet link.",
       "detailsTitle": "Last details",
       "message": "Message (optional)",
       "messagePlaceholder": "Special occasion, desired timeline, questions...",
@@ -333,7 +326,7 @@
       "placement": "Placement",
       "initials": "Initials",
       "initialsMax": "(15 characters max)",
-      "initialsPlaceholder": "e.g.: J.S. or John S.",
+      "initialsPlaceholder": "e.g.: J.D. or John D.",
       "color": "Thread colour"
     },
     "transition": {
@@ -341,19 +334,19 @@
       "titlePrefix": "Thank you for",
       "titleSuffix": "configuring your {piece}.",
       "titleFallback": "suit",
-      "quote": "SLY comes from 山龙隐 (Shān Lóng Yǐn), the dragon hidden in the mountain. This configurator is only a first step: it lets Luc understand your vision before receiving you privately.",
+      "quote": "SLY comes from 山龙隐 (Shān Lóng Yǐn), the dragon hidden in the mountain. This configurator is only a first step: it lets us understand your vision before welcoming you.",
       "paragraph2Prefix": "It's together, during the private call, that you'll choose the",
       "paragraph2Fabric": "fabric",
       "paragraph2Mid": "(wool, linen, cotton, cashmere…), the",
       "paragraph2Buttons": "buttons",
-      "paragraph2Suffix": ", the finishing details, and Luc will take your measurements live.",
+      "paragraph2Suffix": ", the finishing details, and we'll take your measurements live.",
       "paragraph3Prefix": "At the next step,",
       "paragraph3Strong": "book your slot directly",
-      "paragraph3Suffix": "in Luc's calendar. The appointment is confirmed instantly.",
+      "paragraph3Suffix": "in our calendar. The appointment is confirmed instantly.",
       "expectTitle": "What to expect at the appointment",
       "expect1": "Choice of fabric and material",
       "expect2": "Selection of buttons and trims",
-      "expect3": "Measurements guided by Luc",
+      "expect3": "Live guided measurements",
       "expect4": "Final validation of style and details"
     },
     "payment": {
@@ -361,9 +354,9 @@
       "depositTitle": "Booking deposit",
       "paymentTitle": "Payment",
       "fullDescStrong": "{price}",
-      "fullDescRest": "is paid in one go, now. The video appointment with Luc for measurements is booked right after.",
+      "fullDescRest": "is paid in one go, now. The video appointment for measurements is booked right after.",
       "fullDescPrefix": "The payment of",
-      "depositDescPrefix": "To book your appointment with Luc, a",
+      "depositDescPrefix": "To book your video appointment, a",
       "depositDescStrong": "€{deposit} deposit",
       "depositDescMid": "is required. It's",
       "depositDescDeducted": "deducted from the total price",
@@ -374,16 +367,16 @@
       "pieceTotalPrice": "total price",
       "depositNowDue": "Deposit due now",
       "balanceAtAppointment": "Balance at the appointment",
-      "balanceRest": "The rest, after validation with Luc",
+      "balanceRest": "The rest, after validation at the appointment",
       "prepareStrong": "Before the appointment, get ready:",
-      "prepareRest": "a tailor's tape measure (yours, or the one Luc sends you if you don't have one), another person to help you take measurements, and a quiet space with a good connection for the video call.",
-      "errorMsg": "Something went wrong while preparing the payment. Try again, or contact Luc if the problem persists.",
+      "prepareRest": "a tailor's tape measure (yours, or the one we send you if you don't have one), another person to help you take measurements, and a quiet space with a good connection for the video call.",
+      "errorMsg": "Something went wrong while preparing the payment. Try again, or contact us if the problem persists.",
       "redirecting": "Redirecting to secure payment…",
       "payFullCta": "Pay {price} and book →",
       "payDepositCta": "Pay the €{deposit} deposit and book →",
       "pieceFallback": "Piece",
       "shirtOffered": "+ 1 made-to-measure shirt offered",
-      "shirtOfferedDetail": "to be defined with Luc"
+      "shirtOfferedDetail": "to be defined at the appointment"
     },
     "priceBar": {
       "included": "all-inclusive: appointment, production, delivery",
@@ -756,7 +749,7 @@
       "occasion": "Occasion",
       "piece": "Piece",
       "colorMotif": "Colour / Pattern",
-      "colorCustom": "To be defined with Luc (bespoke)",
+      "colorCustom": "To be defined at the appointment (bespoke)",
       "fabric": "Fabric",
       "cut": "Cut",
       "collar": "Collar",
@@ -788,10 +781,10 @@
       "price": "Price",
       "deposit": "Deposit due",
       "delay": "Lead time",
-      "delayValue": "2 – 3 weeks",
+      "delayValue": "4 weeks",
       "jacketPocket": "Pockets",
       "shirtIncluded": "Shirt offered",
-      "shirtIncludedValue": "1 made-to-measure shirt — fabric and fit to be defined with Luc during the appointment"
+      "shirtIncludedValue": "1 made-to-measure shirt — fabric and fit to be defined during the appointment"
     },
     "resume": {
       "title": "Resume your configuration?",

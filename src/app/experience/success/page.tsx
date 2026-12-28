@@ -51,7 +51,7 @@ function SuccessContent() {
         <p className="text-sm text-muted font-light leading-relaxed mb-8">
           Votre SLY Experience est prête. Une carte cadeau personnalisée, avec son QR code, vient de
           partir par email. Il ne vous reste qu&apos;à la faire scanner à la personne que vous gâtez —
-          elle choisira son style et réservera son rendez-vous avec Luc, sans rien avoir à payer.
+          elle choisira son style et réservera son rendez-vous, sans rien avoir à payer.
         </p>
         <Link href="/" className="text-sm text-ink border-b border-ink pb-1 hover:text-choco hover:border-choco transition-colors">
           Retour à l&apos;accueil

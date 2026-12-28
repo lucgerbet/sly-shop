@@ -59,7 +59,7 @@ export default async function GiftCardPage({ params }: { params: Promise<{ code:
               <p className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2">Votre pack</p>
               <p className="font-brand text-2xl text-ink mb-4">{card.packLabel}</p>
               <p className="text-sm text-muted font-light leading-relaxed">
-                Choisissez votre style et réservez votre rendez-vous vidéo avec Luc — tout est déjà réglé,
+                Choisissez votre style et réservez votre rendez-vous vidéo — tout est déjà réglé,
                 il ne vous reste plus rien à payer.
               </p>
             </div>
