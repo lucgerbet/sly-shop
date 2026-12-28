@@ -426,7 +426,7 @@ export const PHASES: { id: string; keys: StepKey[] }[] = [
   { id: "veste", keys: ["jacketCut", "closure", "jacketButtons", "jacketContact", "lining", "lapel", "jacketPocket", "monogram"] },
   { id: "pantalon", keys: ["trouserCut", "waistband", "trouserButtons", "pleats", "hem"] },
   { id: "chemise", keys: ["shirtFit", "shirtCollar", "shirtCuff", "shirtMonogram"] },
-  { id: "reservation", keys: ["recap", "summary", "visit"] },
+  { id: "reservation", keys: ["recap", "visit"] },
 ];
 
 export function buildSteps(type: string): StepDef[] {
@@ -434,14 +434,14 @@ export function buildSteps(type: string): StepDef[] {
     return [
       { key: "occasion" }, { key: "type" }, { key: "shirtColor" }, { key: "contact" },
       { key: "shirtFit" }, { key: "shirtCollar" }, { key: "shirtCuff" }, { key: "shirtMonogram" },
-      { key: "recap" }, { key: "summary" }, { key: "visit" },
+      { key: "recap" }, { key: "visit" },
     ];
   }
   if (type === "trousers") {
     return [
       { key: "occasion" }, { key: "type" }, { key: "color" }, { key: "contact" },
       { key: "trouserCut" }, { key: "waistband" }, { key: "trouserButtons" }, { key: "pleats" }, { key: "hem" },
-      { key: "recap" }, { key: "summary" }, { key: "visit" },
+      { key: "recap" }, { key: "visit" },
     ];
   }
   // Email capture sits right before "lining" here (not right after "color"
@@ -460,6 +460,6 @@ export function buildSteps(type: string): StepDef[] {
     steps.push({ key: "pleats" });
     steps.push({ key: "hem" });
   }
-  steps.push({ key: "recap" }, { key: "summary" }, { key: "visit" });
+  steps.push({ key: "recap" }, { key: "visit" });
   return steps;
 }

@@ -796,71 +796,6 @@ function StepHem({ config, set }: { config: Config; set: (k: keyof Config, v: st
   );
 }
 
-function StepSummary({ config, set, onSubmit }: { config: Config; set: (k: keyof Config, v: string | boolean) => void; onSubmit: () => void }) {
-  const t = useTranslations("Configurator");
-  const tSummary = useTranslations("Configurator.summary");
-  const types = useLocalizedOptions("types", TYPES);
-  const summaryRows = buildSummaryRows(config, t);
-  const promo = resolvePromoCode(config.type, config.promoCode);
-  const promoEnteredButInvalid = config.promoCode.trim() !== "" && !promo;
-
-  return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-      <div>
-        <h2 className="font-brand text-3xl md:text-4xl text-ink mb-8">{tSummary("title")}</h2>
-        <div className="border border-border divide-y divide-border mb-8">
-          {summaryRows.map(([label, value]) => (
-            <div key={label} className="flex justify-between px-6 py-4">
-              <span className="text-sm text-muted font-light">{label}</span>
-              <span className="text-sm text-ink font-medium">{value}</span>
-            </div>
-          ))}
-        </div>
-        <div className="bg-offwhite p-5 text-sm text-muted font-light leading-relaxed">
-          <strong className="text-ink font-medium">{tSummary("nextStepStrong")}</strong> {tSummary("nextStepRest")}
-        </div>
-      </div>
-      <div>
-        <h2 className="font-brand text-3xl md:text-4xl text-ink mb-8">{tSummary("detailsTitle")}</h2>
-        <form onSubmit={(e) => { e.preventDefault(); onSubmit(); }} className="flex flex-col gap-5">
-          <div>
-            <label htmlFor="message" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{tSummary("message")}</label>
-            <textarea id="message" rows={3} value={config.message} onChange={(e) => set("message", e.target.value)} placeholder={tSummary("messagePlaceholder")}
-              className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white resize-none"/>
-          </div>
-          <div>
-            <label htmlFor="referredBy" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{tSummary("referredBy")}</label>
-            <input id="referredBy" value={config.referredBy} onChange={(e) => set("referredBy", e.target.value)} placeholder={tSummary("referredByPlaceholder")}
-              className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white"/>
-          </div>
-          <div>
-            <label htmlFor="promoCode" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{tSummary("promoCode")}</label>
-            <input id="promoCode" value={config.promoCode} onChange={(e) => set("promoCode", e.target.value)} placeholder={tSummary("promoCodePlaceholder")}
-              className={`w-full border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none transition-colors bg-white uppercase ${
-                promo ? "border-choco" : promoEnteredButInvalid ? "border-red-300" : "border-border focus:border-choco"
-              }`}/>
-            {promo && (
-              <p className="text-xs text-choco mt-2">
-                {tSummary("promoApplied", {
-                  label: promo.label,
-                  price: `${(promo.priceCents / 100).toFixed(0)} €`,
-                  originalPrice: types.find((ty) => ty.id === config.type)?.price ?? "",
-                })}
-              </p>
-            )}
-            {promoEnteredButInvalid && (
-              <p className="text-xs text-muted mt-2">{tSummary("promoInvalid")}</p>
-            )}
-          </div>
-          <button type="submit" className="mt-2 px-8 py-4 bg-choco text-white text-sm tracking-wide hover:bg-ink transition-colors">
-            {tSummary("submitCta")}
-          </button>
-        </form>
-      </div>
-    </div>
-  );
-}
-
 function StepMonogram({
   config, set, setConfig, placements, subtitle,
 }: {
@@ -991,9 +926,11 @@ function StepVisit({ config, set, gift }: { config: Config; set: (k: keyof Confi
   const types = useLocalizedOptions("types", TYPES);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const selectedType = types.find((ty) => ty.id === config.type);
+  const tAll = useTranslations("Configurator");
+  const tSummary = useTranslations("Configurator.summary");
+  const summaryRows = buildSummaryRows(config, tAll);
   const promo = resolvePromoCode(config.type, config.promoCode);
-  const displayPrice = `${(getDisplayPriceCents(config.type, config.promoCode) / 100).toFixed(0)} €`;
+  const promoEnteredButInvalid = config.promoCode.trim() !== "" && !promo;
   const valid = isStepValid("visit", config);
   const inputCls = "w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white";
   const labelCls = "text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block";
@@ -1040,20 +977,22 @@ function StepVisit({ config, set, gift }: { config: Config; set: (k: keyof Confi
       <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">{t("title")}</h2>
       <p className="text-sm text-muted mb-8 font-light">{t("subtitle")}</p>
 
-      <div className="border border-border divide-y divide-border mb-8">
-        <div className="flex justify-between px-6 py-4 bg-offwhite">
-          <span className="text-sm text-ink font-medium">
-            {selectedType?.label}{promo && <span className="text-choco"> ({promo.label})</span>}
-          </span>
-          <span className="text-sm text-ink font-medium">
-            {promo && <span className="text-muted line-through mr-2">{selectedType?.price}</span>}
-            {gift ? t("giftPaid") : displayPrice}
-          </span>
-        </div>
-        <div className="flex justify-between px-6 py-4">
+      {/* Full recap of the configuration, merged in from the former "summary" step */}
+      <h3 className="font-brand text-2xl text-ink mb-4">{tSummary("title")}</h3>
+      <div className="border border-border divide-y divide-border mb-4">
+        {summaryRows.map(([label, value]) => (
+          <div key={label} className="flex justify-between gap-6 px-6 py-4">
+            <span className="text-sm text-muted font-light">{label}</span>
+            <span className="text-sm text-ink font-medium text-right">{value}</span>
+          </div>
+        ))}
+        <div className="flex justify-between gap-6 px-6 py-4 bg-offwhite">
           <span className="text-sm text-muted font-light">{t("payAtVisit")}</span>
-          <span className="text-sm text-muted font-light">{t("payAtVisitDetail")}</span>
+          <span className="text-sm text-ink font-medium text-right">{gift ? t("giftPaid") : t("payAtVisitDetail")}</span>
         </div>
+      </div>
+      <div className="bg-offwhite p-5 text-sm text-muted font-light leading-relaxed mb-10">
+        <strong className="text-ink font-medium">{tSummary("nextStepStrong")}</strong> {tSummary("nextStepRest")}
       </div>
 
       <form onSubmit={handleSubmit} className="flex flex-col gap-6">
@@ -1105,6 +1044,33 @@ function StepVisit({ config, set, gift }: { config: Config; set: (k: keyof Confi
           <label htmlFor="availability" className={labelCls}>{t("availability")}</label>
           <textarea id="availability" rows={3} value={config.availability} onChange={(e) => set("availability", e.target.value)}
             placeholder={t("availabilityPlaceholder")} className={`${inputCls} resize-none`} />
+        </div>
+
+        <div>
+          <label htmlFor="message" className={labelCls}>{tSummary("message")}</label>
+          <textarea id="message" rows={3} value={config.message} onChange={(e) => set("message", e.target.value)}
+            placeholder={tSummary("messagePlaceholder")} className={`${inputCls} resize-none`} />
+        </div>
+        <div>
+          <label htmlFor="referredBy" className={labelCls}>{tSummary("referredBy")}</label>
+          <input id="referredBy" value={config.referredBy} onChange={(e) => set("referredBy", e.target.value)}
+            placeholder={tSummary("referredByPlaceholder")} className={inputCls} />
+        </div>
+        <div>
+          <label htmlFor="promoCode" className={labelCls}>{tSummary("promoCode")}</label>
+          <input id="promoCode" value={config.promoCode} onChange={(e) => set("promoCode", e.target.value)}
+            placeholder={tSummary("promoCodePlaceholder")}
+            className={`${inputCls} uppercase ${promo ? "border-choco" : promoEnteredButInvalid ? "border-red-300" : ""}`} />
+          {promo && (
+            <p className="text-xs text-choco mt-2">
+              {tSummary("promoApplied", {
+                label: promo.label,
+                price: `${(promo.priceCents / 100).toFixed(0)} €`,
+                originalPrice: types.find((ty) => ty.id === config.type)?.price ?? "",
+              })}
+            </p>
+          )}
+          {promoEnteredButInvalid && <p className="text-xs text-muted mt-2">{tSummary("promoInvalid")}</p>}
         </div>
 
         {error && (
@@ -1481,15 +1447,7 @@ function CustomizeInner() {
         )}
         {currentKey === "recap" && <StepTransition config={config} />}
         {currentKey === "visit" && <StepVisit config={config} set={set} gift={gift} />}
-        {currentKey === "summary" && (
-          <StepSummary
-            config={config}
-            set={set}
-            onSubmit={() => goNext(step)}
-          />
-        )}
-
-        {step < totalSteps - 1 && step !== totalSteps - 2 && (
+        {step < totalSteps - 1 && (
           <div className="mt-12 flex items-center justify-between">
             <button onClick={() => setStep((s) => (steps[s - 1]?.key === "type" && config.type ? Math.max(0, s - 2) : Math.max(0, s - 1)))} disabled={step === 0}
               className="text-sm text-muted hover:text-ink transition-colors disabled:opacity-30">{tUi("back")}</button>
