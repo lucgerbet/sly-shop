@@ -36,7 +36,7 @@ describe("buildSummaryRows", () => {
       jacketButtons: "marron",
       lining: "full",
       lapel: "notch",
-      lapelWidth: "9,5",
+      lapelWidth: "11",
       colorType: "solid",
       colorFamily: "bleu",
       color: "navy",

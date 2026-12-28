@@ -299,14 +299,14 @@ export const BUTTON_MATERIALS = [
 ];
 
 export const LAPELS = [
-  { id: "notch", label: "Revers encoché", sub: "Notch, le revers classique.", detail: "La forme la plus polyvalente, avec une encoche nette entre le col et le revers. S'accorde à toutes les occasions.", photo: "/photos/lapels/notch-95.jpg", widthLabel: "9,5 cm" },
+  { id: "notch", label: "Revers encoché", sub: "Notch, le revers classique.", detail: "La forme la plus polyvalente, avec une encoche nette entre le col et le revers. S'accorde à toutes les occasions.", photo: "/photos/lapels/notch-95.jpg", widthLabel: "10 cm" },
   { id: "peak", label: "Revers en pointe", sub: "Peak, allure affirmée.", detail: "Un revers qui pointe vers le haut, plus formel et affirmé. Associé traditionnellement aux vestes croisées et aux tenues de cérémonie.", photo: "/photos/lapels/peak-11.jpg", widthLabel: "11 cm" },
 ];
 
 export const LAPEL_WIDTHS = [
-  { id: "8,5", label: "8,5 cm", sub: "Fin et discret : un revers low-profile, à l'épure très contemporaine, pour une silhouette resserrée." },
-  { id: "9,5", label: "9,5 cm", sub: "Notre recommandation : assez de présence pour donner du caractère à la veste, sans jamais tomber dans l'excès." },
-  { id: "11", label: "11 cm", sub: "Large et affirmé : le revers du power suit, pour une allure imposante qui capte immédiatement le regard." },
+  { id: "10", label: "10 cm", sub: "Fin et discret : un revers à l'épure très contemporaine, pour une silhouette resserrée." },
+  { id: "11", label: "11 cm", sub: "Notre recommandation : assez de présence pour donner du caractère à la veste, sans jamais tomber dans l'excès." },
+  { id: "12", label: "12 cm", sub: "Large et affirmé : le revers du power suit, pour une allure imposante qui capte immédiatement le regard." },
 ];
 
 export const WAISTBAND_WIDTHS = ["3,5 cm", "4 cm", "5 cm"];

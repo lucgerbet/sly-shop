@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/customize/success", "/en/customize/success", "/it/customize/success", "/api/"],
+        disallow: ["/customize/success", "/en/customize/success", "/api/"],
       },
     ],
     sitemap: "https://www.sly-atelier.com/sitemap.xml",

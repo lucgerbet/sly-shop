@@ -27,8 +27,11 @@ const nextConfig: NextConfig = {
   // so browsers don't cache it forever if the page ever comes back.
   async redirects() {
     return [
+      // Italian was removed (2026-12-28): old /it URLs go to the French page.
+      { source: "/it", destination: "/", permanent: false },
+      { source: "/it/:path*", destination: "/:path*", permanent: false },
       { source: "/notre-histoire", destination: "/", permanent: false },
-      { source: "/:locale(en|it)/notre-histoire", destination: "/:locale", permanent: false },
+      { source: "/en/notre-histoire", destination: "/en", permanent: false },
     ];
   },
   async headers() {

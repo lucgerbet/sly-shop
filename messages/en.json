@@ -609,16 +609,16 @@
         }
       },
       "lapelWidths": {
-        "8,5": {
-          "label": "8.5 cm",
-          "sub": "Slim and discreet: a low-profile lapel, very contemporary in its restraint, for a sleeker silhouette."
-        },
-        "9,5": {
-          "label": "9.5 cm",
-          "sub": "Our recommendation: enough presence to give the jacket character, without ever tipping into excess."
+        "10": {
+          "label": "10 cm",
+          "sub": "Slim and discreet: a lapel very contemporary in its restraint, for a sleeker silhouette."
         },
         "11": {
           "label": "11 cm",
+          "sub": "Our recommendation: enough presence to give the jacket character, without ever tipping into excess."
+        },
+        "12": {
+          "label": "12 cm",
           "sub": "Wide and bold: the power-suit lapel, for a commanding look that immediately draws the eye."
         }
       },

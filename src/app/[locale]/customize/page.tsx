@@ -1430,7 +1430,9 @@ function CustomizeInner() {
       const lining = LININGS.some((l) => l.id === rest.lining) ? rest.lining : "";
       // And the removed "slim" trouser cut.
       const trouserCut = TROUSER_CUTS.some((c) => c.id === rest.trouserCut) ? rest.trouserCut : "";
-      setConfig({ ...rest, occasion, jacketCut, lining, trouserCut, type: "suit" });
+      // And the old lapel widths (8,5 / 9,5 cm): the options are now 10 / 11 / 12 cm.
+      const lapelWidth = LAPEL_WIDTHS.some((w) => w.id === rest.lapelWidth) ? rest.lapelWidth : "";
+      setConfig({ ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, type: "suit" });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);
       setMaxStepReached(draft.maxStepReached > 3 ? draft.maxStepReached - shift : draft.maxStepReached);
     }

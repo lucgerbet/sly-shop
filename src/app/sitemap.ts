@@ -4,7 +4,7 @@ import { routing } from "@/i18n/routing";
 const BASE_URL = "https://www.sly-atelier.com";
 
 // French is unprefixed (default locale, "as-needed" prefix strategy);
-// English and Italian live under /en and /it.
+// English lives under /en.
 function localizedPath(locale: string, path: string): string {
   return locale === routing.defaultLocale ? path || "/" : `/${locale}${path}`;
 }

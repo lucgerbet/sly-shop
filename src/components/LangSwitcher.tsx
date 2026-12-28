@@ -8,7 +8,6 @@ import { routing } from "@/i18n/routing";
 const LOCALE_LABELS: Record<string, string> = {
   fr: "FR",
   en: "EN",
-  it: "IT",
 };
 
 // Legal pages (/cgv, /confidentialite, /mentions-legales), the "SLY

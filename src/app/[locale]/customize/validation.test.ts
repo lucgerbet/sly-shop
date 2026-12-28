@@ -96,7 +96,7 @@ describe("isStepValid — simple required-field steps", () => {
 
   it("lapel needs both the style and a width", () => {
     expect(isStepValid("lapel", { ...emptyConfig, lapel: "notch" })).toBe(false);
-    expect(isStepValid("lapel", { ...emptyConfig, lapel: "notch", lapelWidth: "9,5" })).toBe(true);
+    expect(isStepValid("lapel", { ...emptyConfig, lapel: "notch", lapelWidth: "11" })).toBe(true);
   });
 
   it("jacketPocket needs a style picked", () => {

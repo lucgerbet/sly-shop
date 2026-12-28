@@ -609,16 +609,16 @@
         }
       },
       "lapelWidths": {
-        "8,5": {
-          "label": "8,5 cm",
-          "sub": "Fin et discret : un revers low-profile, à l'épure très contemporaine, pour une silhouette resserrée."
-        },
-        "9,5": {
-          "label": "9,5 cm",
-          "sub": "Notre recommandation : assez de présence pour donner du caractère à la veste, sans jamais tomber dans l'excès."
+        "10": {
+          "label": "10 cm",
+          "sub": "Fin et discret : un revers à l'épure très contemporaine, pour une silhouette resserrée."
         },
         "11": {
           "label": "11 cm",
+          "sub": "Notre recommandation : assez de présence pour donner du caractère à la veste, sans jamais tomber dans l'excès."
+        },
+        "12": {
+          "label": "12 cm",
           "sub": "Large et affirmé : le revers du power suit, pour une allure imposante qui capte immédiatement le regard."
         }
       },

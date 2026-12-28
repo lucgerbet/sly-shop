@@ -6,7 +6,7 @@ import { COLOR_FAMILIES } from "./data";
 // data.ts stays the single source of truth for French text plus all
 // technical fields (photo, hex, swatchHex, widthLabel, price). For French
 // (the default locale) these hooks just return the base arrays untouched —
-// no translation lookup, no duplicate data read. For English/Italian, each
+// no translation lookup, no duplicate data read. For English, each
 // item's label/sub/detail is overridden from messages/{locale}.json under
 // Configurator.options.<namespace>.<id>, keeping data.ts free of per-locale
 // branching.
