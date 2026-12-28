@@ -8,7 +8,7 @@ import { Link } from "@/i18n/navigation";
 import {
   OCCASIONS, TYPES, TROUSER_CUTS, JACKET_CUT_TO_TROUSER_CUT, JACKET_CUTS,
   WAISTBANDS, WAIST_SIZES, PLEATS, HEMS, CLOSURES, LININGS,
-  MONOGRAM_PLACEMENTS, MONOGRAM_COLORS, PATTERNS, BUTTON_MATERIALS,
+  MONOGRAM_PLACEMENTS, MONOGRAM_COLORS, BUTTON_MATERIALS,
   LAPELS, LAPEL_WIDTHS, WAISTBAND_WIDTHS, JACKET_POCKETS,
   SHIRT_FABRICS, SHIRT_FITS, SHIRT_COLLARS, SHIRT_CUFFS, SHIRT_MONOGRAM_PLACEMENTS,
   PHASES, buildSteps,
@@ -307,7 +307,6 @@ function StepLining({ config, set }: { config: Config; set: (k: keyof Config, v:
 function StepColor({ config, setConfig }: { config: Config; setConfig: React.Dispatch<React.SetStateAction<Config>> }) {
   const t = useTranslations("Configurator.color");
   const colorFamilies = useLocalizedColorFamilies();
-  const patterns = useLocalizedOptions("patterns", PATTERNS);
   const selectedFamily = colorFamilies.find((f) => f.id === config.colorFamily);
   const isCustom = config.colorType === "custom";
 
@@ -315,13 +314,8 @@ function StepColor({ config, setConfig }: { config: Config; setConfig: React.Dis
     setConfig((prev) => ({ ...prev, colorFamily: familyId, color: "", colorType: "", pattern: "" }));
   }
   function pickShade(shadeId: string) {
-    setConfig((prev) => ({ ...prev, color: shadeId }));
-  }
-  function pickColorType(type: "solid" | "pattern") {
-    setConfig((prev) => ({ ...prev, colorType: type, pattern: type === "solid" ? "" : prev.pattern }));
-  }
-  function pickPattern(patternId: string) {
-    setConfig((prev) => ({ ...prev, pattern: patternId }));
+    // No solid/pattern choice anymore: any picked fabric is a plain one.
+    setConfig((prev) => ({ ...prev, color: shadeId, colorType: "solid", pattern: "" }));
   }
   function pickCustom() {
     setConfig((prev) => ({ ...prev, colorFamily: "", color: "", pattern: "", colorType: "custom" }));
@@ -343,6 +337,13 @@ function StepColor({ config, setConfig }: { config: Config; setConfig: React.Dis
                 {!isCustom && config.colorFamily === f.id && <div className="w-2 h-2 rounded-full bg-choco" />}
               </div>
               <p className="text-sm text-ink font-medium">{f.label}</p>
+            </div>
+            {/* Every fabric offered in this family, as small dots */}
+            <div className="flex flex-wrap gap-1.5 mt-3">
+              {f.shades.map((s) => (
+                <span key={s.id} title={s.label} className="w-4 h-4 rounded-full border border-black/10 bg-cover bg-center"
+                  style={s.texture ? { backgroundImage: `url(${s.texture})` } : { background: s.hex }} />
+              ))}
             </div>
           </button>
         ))}
@@ -367,35 +368,6 @@ function StepColor({ config, setConfig }: { config: Config; setConfig: React.Dis
               </button>
             ))}
           </div>
-        </div>
-      )}
-
-      {/* Solid vs Pattern, once a shade is picked */}
-      {!isCustom && selectedFamily && config.color && (
-        <div className="mt-10">
-          <label className="text-[11px] uppercase tracking-[0.2em] text-muted mb-3 block">{t("finishLabel")}</label>
-          <div className="flex gap-4">
-            {([{ id: "solid", label: t("solid") }, { id: "pattern", label: t("pattern") }] as const).map((opt) => (
-              <button key={opt.id} onClick={() => pickColorType(opt.id)}
-                className={`flex-1 py-4 px-6 border text-sm transition-colors ${config.colorType === opt.id ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink text-ink"}`}>
-                {opt.label}
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* Pattern type, once "À motifs" is chosen */}
-      {!isCustom && config.colorType === "pattern" && (
-        <div className="flex flex-col gap-4 mt-6">
-          {patterns.map((p) => (
-            <button key={p.id} onClick={() => pickPattern(p.id)}
-              className={`text-left p-7 border transition-colors ${config.pattern === p.id ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
-              <p className={`font-brand text-2xl mb-1 ${config.pattern === p.id ? "text-white" : "text-ink"}`}>{p.label}</p>
-              <p className={`text-sm font-medium mb-2 ${config.pattern === p.id ? "text-white/80" : "text-muted"}`}>{p.sub}</p>
-              <p className={`text-sm font-light leading-relaxed ${config.pattern === p.id ? "text-white/70" : "text-muted"}`}>{p.detail}</p>
-            </button>
-          ))}
         </div>
       )}
 
@@ -1246,11 +1218,12 @@ function CustomizeInner() {
       const trouserCut = TROUSER_CUTS.some((c) => c.id === rest.trouserCut) ? rest.trouserCut : "";
       // And the old lapel widths (8,5 / 9,5 cm): the options are now 10 / 11 / 12 cm.
       const lapelWidth = LAPEL_WIDTHS.some((w) => w.id === rest.lapelWidth) ? rest.lapelWidth : "";
-      // And the removed "checks" pattern.
-      const pattern = !rest.pattern || PATTERNS.some((p) => p.id === rest.pattern) ? rest.pattern : "";
+      // Patterns are gone: a draft with a patterned fabric becomes a plain one.
+      const pattern = "";
+      const colorType = rest.colorType === "pattern" ? "solid" : rest.colorType;
       // Drafts saved before the visit-request model lack the new contact fields.
       setConfig({
-        ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, pattern, type: "suit",
+        ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, pattern, colorType, type: "suit",
         phone: rest.phone ?? "", visitPlace: rest.visitPlace ?? "", availability: rest.availability ?? "",
       });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);
