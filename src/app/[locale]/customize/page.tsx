@@ -18,7 +18,7 @@ import { buildSummaryRows } from "./summary";
 import { frConfiguratorT } from "./frTranslator";
 import { isStepValid } from "./validation";
 import { useLocalizedOptions, useLocalizedColorFamilies, useLocalizedMonogramColors } from "./useLocalizedOptions";
-import { PRICES, DEPOSIT_CENTS, DEPOSIT_REFUNDABLE_CENTS, getDisplayPriceCents, resolvePromoCode, GIFT_PACKS } from "@/lib/pricing";
+import { getDisplayPriceCents, resolvePromoCode } from "@/lib/pricing";
 
 // Set once a valid ?giftCode= is confirmed against the CRM — see the
 // giftCode effect in CustomizeInner. null means either no code in the URL,
@@ -34,10 +34,9 @@ function PriceBar({ config, currentKey, gift }: { config: Config; currentKey: St
   const t = useTranslations("Configurator.priceBar");
   const types = useLocalizedOptions("types", TYPES);
   const selectedType = types.find((ty) => ty.id === config.type);
-  if (!selectedType || currentKey === "payment" || currentKey === "summary") return null;
+  if (!selectedType || currentKey === "visit" || currentKey === "summary") return null;
   const promo = resolvePromoCode(config.type, config.promoCode);
   const displayPrice = `${(getDisplayPriceCents(config.type, config.promoCode) / 100).toFixed(0)} €`;
-  const isFullPayment = PRICES[config.type]?.paymentMode === "full";
 
   if (gift) {
     return (
@@ -64,11 +63,7 @@ function PriceBar({ config, currentKey, gift }: { config: Config; currentKey: St
             {promo ? promo.label : t("included")}
           </span>
         </div>
-        {isFullPayment ? (
-          <span className="text-xs text-muted font-light shrink-0">{t("fullPaymentPrefix")} <strong className="text-ink font-medium">{t("fullPaymentStrong")}</strong></span>
-        ) : (
-          <span className="text-xs text-muted font-light shrink-0">{t("depositPrefix")} <strong className="text-ink font-medium">{(DEPOSIT_CENTS / 100).toFixed(0)} €</strong></span>
-        )}
+        <span className="text-xs text-muted font-light shrink-0">{t("payAtVisit")}</span>
       </div>
     </div>
   );
@@ -137,7 +132,7 @@ function StepSimpleChoice({
 const STEP_KEY_TO_LABEL_KEY: Partial<Record<StepKey, string>> = {
   occasion: "occasion", type: "piece", shirtColor: "tissu", contact: "contact", jacketContact: "contact",
   shirtFit: "coupe", shirtCollar: "col", shirtCuff: "poignet", shirtMonogram: "monogramme",
-  sizing: "mensurations", recap: "recap", summary: "coordonnees", payment: "paiement",
+  recap: "recap", summary: "coordonnees", visit: "visite",
   color: "couleur", jacketCut: "coupe", closure: "fermeture",
   jacketButtons: "boutons", lining: "doublure", lapel: "revers", jacketPocket: "poches", monogram: "monogramme",
   trouserCut: "coupe", waistband: "ceinture", trouserButtons: "boutons", pleats: "plis", hem: "ourlet",
@@ -750,132 +745,6 @@ function StepHem({ config, set }: { config: Config; set: (k: keyof Config, v: st
   );
 }
 
-function StepSizing({ config, set }: { config: Config; set: (k: keyof Config, v: string | boolean) => void }) {
-  const t = useTranslations("Configurator.sizing");
-  const sizes = ["44", "46", "48", "50", "52", "54", "56+"];
-  const isShirt = config.type === "shirt";
-  return (
-    <div className="max-w-xl">
-      <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">{t("title")}</h2>
-      <p className="text-sm text-muted mb-10 font-light">{t("subtitle")}</p>
-
-      <div className="flex flex-col gap-8">
-        {isShirt ? (
-          <div className="grid grid-cols-2 gap-5">
-            <div>
-              <label htmlFor="neckSize" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{t("neckSize")}</label>
-              <div className="relative">
-                <input id="neckSize" required type="number" min="28" max="55" value={config.neckSize} onChange={(e) => set("neckSize", e.target.value)}
-                  placeholder="40"
-                  className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white pr-12"/>
-                <span className="absolute right-4 top-1/2 -translate-y-1/2 text-sm text-muted">cm</span>
-              </div>
-            </div>
-            <div>
-              <label htmlFor="sleeveLength" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{t("sleeveLength")}</label>
-              <div className="relative">
-                <input id="sleeveLength" required type="number" min="50" max="80" value={config.sleeveLength} onChange={(e) => set("sleeveLength", e.target.value)}
-                  placeholder="64"
-                  className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white pr-12"/>
-                <span className="absolute right-4 top-1/2 -translate-y-1/2 text-sm text-muted">cm</span>
-              </div>
-            </div>
-          </div>
-        ) : (
-          <div className="grid grid-cols-2 gap-5">
-            <div>
-              <label htmlFor="height" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{t("height")}</label>
-              <div className="relative">
-                <input id="height" required type="number" min="140" max="220" value={config.height} onChange={(e) => set("height", e.target.value)}
-                  placeholder="180"
-                  className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white pr-12"/>
-                <span className="absolute right-4 top-1/2 -translate-y-1/2 text-sm text-muted">cm</span>
-              </div>
-            </div>
-            <div>
-              <label htmlFor="weight" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{t("weight")}</label>
-              <div className="relative">
-                <input id="weight" required type="number" min="40" max="200" value={config.weight} onChange={(e) => set("weight", e.target.value)}
-                  placeholder="75"
-                  className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white pr-12"/>
-                <span className="absolute right-4 top-1/2 -translate-y-1/2 text-sm text-muted">kg</span>
-              </div>
-            </div>
-          </div>
-        )}
-
-        {!isShirt && config.type !== "trousers" && (
-          <div>
-            <label className="text-[11px] uppercase tracking-[0.2em] text-muted mb-3 block">{t("jacketSizeLabel")}</label>
-            <div className="grid grid-cols-4 sm:grid-cols-7 gap-2">
-              {sizes.map((s) => (
-                <button key={s} onClick={() => set("jacketSize", s)}
-                  className={`py-3 text-sm border transition-colors ${config.jacketSize === s ? "border-choco bg-choco text-white" : "border-border hover:border-ink text-ink"}`}>
-                  {s}
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
-
-        {!isShirt && config.type !== "blazer" && (
-          <div>
-            <label className="text-[11px] uppercase tracking-[0.2em] text-muted mb-3 block">{t("waistSizeLabel")}</label>
-            <div className="grid grid-cols-4 sm:grid-cols-7 gap-2">
-              {WAIST_SIZES.map((s) => (
-                <button key={s} onClick={() => set("waistSize", s)}
-                  className={`py-3 text-sm border transition-colors ${config.waistSize === s ? "border-choco bg-choco text-white" : "border-border hover:border-ink text-ink"}`}>
-                  {s}
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
-
-        <div>
-          <label className="text-[11px] uppercase tracking-[0.2em] text-muted mb-3 block">{t("tapeMeasureQuestion")}</label>
-          <div className="flex gap-4 mb-4">
-            {[{ v: "yes", label: t("tapeYes") }, { v: "no", label: t("tapeNo") }].map(({ v, label }) => (
-              <button key={v} onClick={() => set("hasTapeMeasure", v)}
-                className={`flex-1 py-4 px-5 border text-sm transition-colors ${config.hasTapeMeasure === v ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink text-ink"}`}>
-                {label}
-              </button>
-            ))}
-          </div>
-          {config.hasTapeMeasure === "no" && (
-            <div className="flex flex-col gap-4 mt-2">
-              <p className="text-xs text-muted font-light">{t("tapeShipNote")}</p>
-              <div>
-                <label htmlFor="shippingAddress" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{t("address")}</label>
-                <input id="shippingAddress" value={config.shippingAddress} onChange={(e) => set("shippingAddress", e.target.value)} placeholder={t("addressPlaceholder")}
-                  className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white"/>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <label htmlFor="shippingCity" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{t("city")}</label>
-                  <input id="shippingCity" value={config.shippingCity} onChange={(e) => set("shippingCity", e.target.value)} placeholder={t("cityPlaceholder")}
-                    className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white"/>
-                </div>
-                <div>
-                  <label htmlFor="shippingZip" className="text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block">{t("zip")}</label>
-                  <input id="shippingZip" value={config.shippingZip} onChange={(e) => set("shippingZip", e.target.value)} placeholder={t("zipPlaceholder")}
-                    className="w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white"/>
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
-
-        <p className="text-xs text-muted font-light">{t("confidentialNote")}</p>
-
-        <Reassure>
-          <strong className="font-medium">{t("reassureStrong")}</strong> {t("reassureRest")}
-        </Reassure>
-      </div>
-    </div>
-  );
-}
-
 function StepSummary({ config, set, onSubmit }: { config: Config; set: (k: keyof Config, v: string | boolean) => void; onSubmit: () => void }) {
   const t = useTranslations("Configurator");
   const tSummary = useTranslations("Configurator.summary");
@@ -1060,74 +929,53 @@ function StepTransition({ config }: { config: Config }) {
   );
 }
 
-function StepPayment({ config, gift }: { config: Config; gift: GiftState }) {
-  const t = useTranslations("Configurator.payment");
-  const tConfigurator = useTranslations("Configurator");
+const VISIT_PLACES = ["home", "office"] as const;
+
+// The last step: a visit request instead of an online payment. Nothing is
+// charged here — the client leaves a phone number, where we should come and
+// when suits them, and we call back to fix the date. The price is settled at
+// the visit itself.
+function StepVisit({ config, set, gift }: { config: Config; set: (k: keyof Config, v: string | boolean) => void; gift: GiftState }) {
+  const t = useTranslations("Configurator.visit");
   const types = useLocalizedOptions("types", TYPES);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const selectedType = types.find((ty) => ty.id === config.type);
   const promo = resolvePromoCode(config.type, config.promoCode);
   const displayPrice = `${(getDisplayPriceCents(config.type, config.promoCode) / 100).toFixed(0)} €`;
-  const isFullPayment = PRICES[config.type]?.paymentMode === "full";
-  const depositEuros = (DEPOSIT_CENTS / 100).toFixed(0);
-  const refundableEuros = (DEPOSIT_REFUNDABLE_CENTS / 100).toFixed(0);
-  const nonRefundableEuros = ((DEPOSIT_CENTS - DEPOSIT_REFUNDABLE_CENTS) / 100).toFixed(0);
-  const pieceLabel = selectedType?.label ?? t("pieceFallback");
-  const shirtsIncluded = gift ? GIFT_PACKS[gift.packKey]?.shirtsIncluded ?? 0 : 0;
+  const valid = isStepValid("visit", config);
+  const inputCls = "w-full border border-border px-4 py-3 text-sm text-ink placeholder:text-muted/40 outline-none focus:border-choco transition-colors bg-white";
+  const labelCls = "text-[11px] uppercase tracking-[0.2em] text-muted mb-2 block";
 
-  function handlePay() {
+  function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    if (!valid || loading) return;
     setLoading(true);
     setError(null);
     localStorage.setItem("sly_config", JSON.stringify(config));
-
-    // Gift redemption: nothing to charge, the pack was already paid for at
-    // purchase time on /experience. This single call both creates the paid
-    // order and marks the gift code used (see sly-crm's POST
-    // /api/gift-cards/:code/redeem) — no Stripe involved at all.
-    if (gift) {
-      const rows = buildSummaryRows(config, frConfiguratorT);
-      if (shirtsIncluded > 0) {
-        rows.push(["SLY Experience", `${shirtsIncluded} chemise${shirtsIncluded > 1 ? "s" : ""} incluse${shirtsIncluded > 1 ? "s" : ""} — tissu et coupe à définir pendant le rendez-vous`]);
-      }
-      fetch("/api/redeem-gift-order", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          giftCode: gift.code,
-          customer: { firstName: config.firstName, lastName: config.lastName, email: config.email },
-          config,
-          configSummary: rows,
-        }),
-      })
-        .then(async (r) => {
-          const data = await r.json();
-          if (!r.ok || !data.orderId) throw new Error("redeem_failed");
-          window.location.href = `/customize/success?gift=1&orderId=${encodeURIComponent(data.orderId)}`;
-        })
-        .catch(() => {
-          setError(t("errorMsg"));
-          setLoading(false);
-        });
-      return;
-    }
-
-    fetch("/api/create-checkout-session", {
+    fetch("/api/visit-request", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         type: config.type,
-        customer: { firstName: config.firstName, lastName: config.lastName, email: config.email, referredBy: config.referredBy || undefined },
-        config,
-        // Always French — this is what the CRM/Luc sees, see frTranslator.ts.
+        customer: {
+          firstName: config.firstName, lastName: config.lastName, email: config.email, phone: config.phone,
+          referredBy: config.referredBy || undefined,
+        },
+        visit: {
+          place: config.visitPlace, address: config.shippingAddress, zip: config.shippingZip, city: config.shippingCity,
+          availability: config.availability || undefined,
+        },
+        message: config.message || undefined,
+        promoCode: config.promoCode || undefined,
+        giftCode: gift?.code,
+        // Always French — this is what the CRM and our notification email read, see frTranslator.ts.
         configSummary: buildSummaryRows(config, frConfiguratorT),
       }),
     })
-      .then(async (r) => {
-        if (!r.ok) throw new Error("payment_session_failed");
-        const { url } = await r.json();
-        if (!url) throw new Error("payment_session_failed");
-        window.location.href = url;
+      .then((r) => {
+        if (!r.ok) throw new Error("visit_request_failed");
+        window.location.href = "/customize/success?visit=1";
       })
       .catch(() => {
         setError(t("errorMsg"));
@@ -1135,125 +983,91 @@ function StepPayment({ config, gift }: { config: Config; gift: GiftState }) {
       });
   }
 
-  if (gift) {
-    return (
-      <div className="max-w-2xl">
-        <p className="text-[11px] uppercase tracking-[0.3em] text-cherry font-medium mb-4">SLY Experience</p>
-        <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">Déjà réglé — plus rien à payer</h2>
-        <p className="text-sm text-muted mb-8 font-light">
-          Votre <strong className="text-ink font-medium">{gift.packLabel}</strong> a été offert et payé intégralement.
-          Il ne vous reste qu&apos;à confirmer pour réserver votre rendez-vous vidéo.
-        </p>
+  return (
+    <div className="max-w-2xl">
+      <p className="text-[11px] uppercase tracking-[0.3em] text-cherry font-medium mb-4">{t("eyebrow")}</p>
+      <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">{t("title")}</h2>
+      <p className="text-sm text-muted mb-8 font-light">{t("subtitle")}</p>
 
-        <div className="border border-border divide-y divide-border mb-8">
-          <div className="flex justify-between px-6 py-4 bg-offwhite">
-            <span className="text-sm text-ink font-medium">{pieceLabel} — {gift.packLabel}</span>
-            <span className="text-sm text-choco font-medium">Réglé</span>
+      <div className="border border-border divide-y divide-border mb-8">
+        <div className="flex justify-between px-6 py-4 bg-offwhite">
+          <span className="text-sm text-ink font-medium">
+            {selectedType?.label}{promo && <span className="text-choco"> ({promo.label})</span>}
+          </span>
+          <span className="text-sm text-ink font-medium">
+            {promo && <span className="text-muted line-through mr-2">{selectedType?.price}</span>}
+            {gift ? t("giftPaid") : displayPrice}
+          </span>
+        </div>
+        <div className="flex justify-between px-6 py-4">
+          <span className="text-sm text-muted font-light">{t("payAtVisit")}</span>
+          <span className="text-sm text-muted font-light">{t("payAtVisitDetail")}</span>
+        </div>
+      </div>
+
+      <form onSubmit={handleSubmit} className="flex flex-col gap-6">
+        <div>
+          <label htmlFor="phone" className={labelCls}>{t("phone")}</label>
+          <input id="phone" required type="tel" autoComplete="tel" value={config.phone} onChange={(e) => set("phone", e.target.value)}
+            placeholder={t("phonePlaceholder")} className={inputCls} />
+        </div>
+
+        <div>
+          <span className={labelCls}>{t("place")}</span>
+          <div className="grid grid-cols-2 gap-4">
+            {VISIT_PLACES.map((p) => {
+              const selected = config.visitPlace === p;
+              return (
+                <button type="button" key={p} onClick={() => set("visitPlace", p)}
+                  className={`text-left p-5 border transition-colors ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
+                  <p className={`font-brand text-xl mb-1 ${selected ? "text-white" : "text-ink"}`}>{t(`places.${p}.label`)}</p>
+                  <p className={`text-xs font-light ${selected ? "text-white/80" : "text-muted"}`}>{t(`places.${p}.sub`)}</p>
+                </button>
+              );
+            })}
           </div>
-          {shirtsIncluded > 0 && (
-            <div className="flex justify-between px-6 py-4">
-              <span className="text-sm text-muted font-light">
-                + {shirtsIncluded} chemise{shirtsIncluded > 1 ? "s" : ""} incluse{shirtsIncluded > 1 ? "s" : ""}
-              </span>
-              <span className="text-sm text-muted font-light">à définir au rendez-vous</span>
-            </div>
-          )}
+        </div>
+
+        <div>
+          <label htmlFor="visitAddress" className={labelCls}>{t("address")}</label>
+          <input id="visitAddress" required autoComplete="street-address" value={config.shippingAddress} onChange={(e) => set("shippingAddress", e.target.value)}
+            placeholder={t("addressPlaceholder")} className={inputCls} />
+        </div>
+        <div className="grid grid-cols-3 gap-4">
+          <div>
+            <label htmlFor="visitZip" className={labelCls}>{t("zip")}</label>
+            <input id="visitZip" required autoComplete="postal-code" value={config.shippingZip} onChange={(e) => set("shippingZip", e.target.value)}
+              placeholder="34000" className={inputCls} />
+          </div>
+          <div className="col-span-2">
+            <label htmlFor="visitCity" className={labelCls}>{t("city")}</label>
+            <input id="visitCity" required autoComplete="address-level2" value={config.shippingCity} onChange={(e) => set("shippingCity", e.target.value)}
+              placeholder="Montpellier" className={inputCls} />
+          </div>
+        </div>
+
+        <div className="px-5 py-4 bg-offwhite text-sm text-ink font-light leading-relaxed">
+          <strong className="font-medium">{t("zoneStrong")}</strong> {t("zoneRest")}
+        </div>
+
+        <div>
+          <label htmlFor="availability" className={labelCls}>{t("availability")}</label>
+          <textarea id="availability" rows={3} value={config.availability} onChange={(e) => set("availability", e.target.value)}
+            placeholder={t("availabilityPlaceholder")} className={`${inputCls} resize-none`} />
         </div>
 
         {error && (
-          <div className="mb-6 px-5 py-4 bg-red-50 border border-red-200 text-sm text-red-800 font-light leading-relaxed">
+          <div className="px-5 py-4 bg-red-50 border border-red-200 text-sm text-red-800 font-light leading-relaxed">
             {error}
           </div>
         )}
 
-        <button
-          onClick={handlePay}
-          disabled={loading}
-          className="px-8 py-4 bg-choco text-white text-sm tracking-wide hover:bg-ink transition-colors disabled:opacity-50"
-        >
-          {loading ? t("redirecting") : "Confirmer et réserver mon rendez-vous →"}
+        <button type="submit" disabled={!valid || loading}
+          className="px-8 py-4 bg-choco text-white text-sm tracking-wide hover:bg-ink transition-colors disabled:opacity-40 disabled:cursor-not-allowed">
+          {loading ? t("sending") : t("submitCta")}
         </button>
-      </div>
-    );
-  }
-
-  return (
-    <div className="max-w-2xl">
-      <p className="text-[11px] uppercase tracking-[0.3em] text-cherry font-medium mb-4">{t("eyebrow")}</p>
-      <h2 className="font-brand text-3xl md:text-4xl text-ink mb-2">
-        {isFullPayment ? t("paymentTitle") : t("depositTitle")}
-      </h2>
-      <p className="text-sm text-muted mb-8 font-light">
-        {isFullPayment ? (
-          <>
-            {t("fullDescPrefix")} <strong className="text-ink font-medium">{displayPrice}</strong> {t("fullDescRest")}
-          </>
-        ) : (
-          <>
-            {t("depositDescPrefix")} <strong className="text-ink font-medium">{t("depositDescStrong", { deposit: depositEuros })}</strong> {t("depositDescMid")} <strong className="text-ink font-medium">{t("depositDescDeducted")}</strong> {t("depositDescMid2")} <strong className="text-ink font-medium">{t("depositDescRefund", { refundable: refundableEuros })}</strong> {t("depositDescSuffix", { nonRefundable: nonRefundableEuros })}
-          </>
-        )}
-      </p>
-
-      <div className="border border-border divide-y divide-border mb-8">
-        {isFullPayment ? (
-          <div className="flex justify-between px-6 py-4 bg-offwhite">
-            <span className="text-sm text-ink font-medium">
-              {pieceLabel}, {t("pieceNowDue")}{promo && <span className="text-choco"> ({promo.label})</span>}
-            </span>
-            <span className="text-sm text-ink font-medium">
-              {promo && <span className="text-muted line-through mr-2">{selectedType?.price}</span>}
-              {displayPrice}
-            </span>
-          </div>
-        ) : (
-          <>
-            {config.type === "suit" && (
-              <div className="flex justify-between px-6 py-4">
-                <span className="text-sm text-muted font-light">{t("shirtOffered")}</span>
-                <span className="text-sm text-muted font-light">{t("shirtOfferedDetail")}</span>
-              </div>
-            )}
-            <div className="flex justify-between px-6 py-4">
-              <span className="text-sm text-muted font-light">
-                {pieceLabel}, {t("pieceTotalPrice")}{promo && <span className="text-choco"> ({promo.label})</span>}
-              </span>
-              <span className="text-sm text-ink font-medium">
-                {promo && <span className="text-muted line-through mr-2">{selectedType?.price}</span>}
-                {displayPrice}
-              </span>
-            </div>
-            <div className="flex justify-between px-6 py-4 bg-offwhite">
-              <span className="text-sm text-ink font-medium">{t("depositNowDue")}</span>
-              <span className="text-sm text-ink font-medium">{depositEuros} €</span>
-            </div>
-            <div className="flex justify-between px-6 py-4">
-              <span className="text-sm text-muted font-light">{t("balanceAtAppointment")}</span>
-              <span className="text-sm text-muted font-light">{t("balanceRest")}</span>
-            </div>
-          </>
-        )}
-      </div>
-
-      <div className="mb-8 px-5 py-4 bg-offwhite text-sm text-ink font-light leading-relaxed">
-        <strong className="font-medium">{t("prepareStrong")}</strong> {t("prepareRest")}
-      </div>
-
-      {error && (
-        <div className="mb-6 px-5 py-4 bg-red-50 border border-red-200 text-sm text-red-800 font-light leading-relaxed">
-          {error}
-        </div>
-      )}
-
-      <button
-        onClick={handlePay}
-        disabled={loading}
-        className="px-8 py-4 bg-choco text-white text-sm tracking-wide hover:bg-ink transition-colors disabled:opacity-50"
-      >
-        {loading
-          ? t("redirecting")
-          : isFullPayment ? t("payFullCta", { price: displayPrice }) : t("payDepositCta", { deposit: depositEuros })}
-      </button>
+        <p className="text-xs text-muted font-light">{t("noPaymentNote")}</p>
+      </form>
     </div>
   );
 }
@@ -1408,7 +1222,7 @@ function CustomizeInner() {
     shirtFabric: "", shirtFit: "", shirtCollar: "", shirtCuff: "",
     height: "", weight: "", jacketSize: "", waistSize: "", neckSize: "", sleeveLength: "",
     hasTapeMeasure: "", shippingAddress: "", shippingCity: "", shippingZip: "",
-    firstName: "", lastName: "", email: "", message: "", referredBy: "", promoCode: "",
+    firstName: "", lastName: "", email: "", phone: "", visitPlace: "", availability: "", message: "", referredBy: "", promoCode: "",
   });
 
   function resumeDraft() {
@@ -1432,7 +1246,11 @@ function CustomizeInner() {
       const trouserCut = TROUSER_CUTS.some((c) => c.id === rest.trouserCut) ? rest.trouserCut : "";
       // And the old lapel widths (8,5 / 9,5 cm): the options are now 10 / 11 / 12 cm.
       const lapelWidth = LAPEL_WIDTHS.some((w) => w.id === rest.lapelWidth) ? rest.lapelWidth : "";
-      setConfig({ ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, type: "suit" });
+      // Drafts saved before the visit-request model lack the new contact fields.
+      setConfig({
+        ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, type: "suit",
+        phone: rest.phone ?? "", visitPlace: rest.visitPlace ?? "", availability: rest.availability ?? "",
+      });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);
       setMaxStepReached(draft.maxStepReached > 3 ? draft.maxStepReached - shift : draft.maxStepReached);
     }
@@ -1603,9 +1421,8 @@ function CustomizeInner() {
             subtitle={t("monogram.shirtSubtitle")}
           />
         )}
-        {currentKey === "sizing" && <StepSizing config={config} set={set} />}
         {currentKey === "recap" && <StepTransition config={config} />}
-        {currentKey === "payment" && <StepPayment config={config} gift={gift} />}
+        {currentKey === "visit" && <StepVisit config={config} set={set} gift={gift} />}
         {currentKey === "summary" && (
           <StepSummary
             config={config}

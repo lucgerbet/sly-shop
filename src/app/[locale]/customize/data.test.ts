@@ -6,7 +6,7 @@ describe("buildSteps", () => {
     const keys = buildSteps("trousers").map((s) => s.key);
     expect(keys).toEqual([
       "occasion", "type", "color", "contact", "trouserCut", "waistband", "trouserButtons", "pleats", "hem",
-      "sizing", "recap", "summary", "payment",
+      "recap", "summary", "visit",
     ]);
   });
 
@@ -17,7 +17,7 @@ describe("buildSteps", () => {
     expect(keys).not.toContain("pleats");
     expect(keys).toEqual([
       "occasion", "type", "color", "jacketCut", "closure", "jacketButtons", "jacketContact", "lining", "lapel", "jacketPocket", "monogram",
-      "sizing", "recap", "summary", "payment",
+      "recap", "summary", "visit",
     ]);
   });
 
@@ -30,7 +30,7 @@ describe("buildSteps", () => {
     expect(keys).toEqual([
       "occasion", "type", "color", "jacketCut", "closure", "jacketButtons", "jacketContact", "lining", "lapel", "jacketPocket", "monogram",
       "trouserCut", "waistband", "trouserButtons", "pleats", "hem",
-      "sizing", "recap", "summary", "payment",
+      "recap", "summary", "visit",
     ]);
   });
 
@@ -38,7 +38,7 @@ describe("buildSteps", () => {
     const keys = buildSteps("shirt").map((s) => s.key);
     expect(keys).toEqual([
       "occasion", "type", "shirtColor", "contact", "shirtFit", "shirtCollar", "shirtCuff", "shirtMonogram",
-      "sizing", "recap", "summary", "payment",
+      "recap", "summary", "visit",
     ]);
     expect(keys).not.toContain("jacketCut");
     expect(keys).not.toContain("trouserCut");

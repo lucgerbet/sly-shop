@@ -11,7 +11,7 @@ const emptyConfig: Config = {
   shirtFabric: "", shirtFit: "", shirtCollar: "", shirtCuff: "",
   height: "", weight: "", jacketSize: "", waistSize: "", neckSize: "", sleeveLength: "",
   hasTapeMeasure: "", shippingAddress: "", shippingCity: "", shippingZip: "",
-  firstName: "", lastName: "", email: "", message: "", referredBy: "", promoCode: "",
+  firstName: "", lastName: "", email: "", phone: "", visitPlace: "", availability: "", message: "", referredBy: "", promoCode: "",
 };
 
 describe("isStepValid — occasion step", () => {
@@ -70,21 +70,15 @@ describe("isStepValid — shirt steps", () => {
   });
 });
 
-describe("isStepValid — sizing step", () => {
-  it("requires height, weight, and a tape-measure answer", () => {
-    expect(isStepValid("sizing", emptyConfig)).toBe(false);
-    expect(isStepValid("sizing", { ...emptyConfig, height: "180", weight: "75", hasTapeMeasure: "yes" })).toBe(true);
-  });
+describe("isStepValid — visit step", () => {
+  const ok = { ...emptyConfig, phone: "06 12 34 56 78", visitPlace: "home", shippingAddress: "12 rue de la Loge", shippingZip: "34000", shippingCity: "Montpellier" };
 
-  it("requires neck size and sleeve length instead, for a shirt", () => {
-    expect(isStepValid("sizing", { ...emptyConfig, type: "shirt", height: "180", weight: "75", hasTapeMeasure: "yes" })).toBe(false);
-    expect(isStepValid("sizing", { ...emptyConfig, type: "shirt", neckSize: "40", sleeveLength: "64", hasTapeMeasure: "yes" })).toBe(true);
-  });
-
-  it("requires a shipping address only when the client needs a tape measure sent", () => {
-    const base = { ...emptyConfig, height: "180", weight: "75", hasTapeMeasure: "no" as const };
-    expect(isStepValid("sizing", base)).toBe(false);
-    expect(isStepValid("sizing", { ...base, shippingAddress: "12 rue de la Paix", shippingCity: "Paris", shippingZip: "75002" })).toBe(true);
+  it("needs a phone, a place type and a full address", () => {
+    expect(isStepValid("visit", emptyConfig)).toBe(false);
+    expect(isStepValid("visit", ok)).toBe(true);
+    expect(isStepValid("visit", { ...ok, phone: "12" })).toBe(false);
+    expect(isStepValid("visit", { ...ok, visitPlace: "" })).toBe(false);
+    expect(isStepValid("visit", { ...ok, shippingCity: "" })).toBe(false);
   });
 });
 
@@ -104,9 +98,8 @@ describe("isStepValid — simple required-field steps", () => {
     expect(isStepValid("jacketPocket", { ...emptyConfig, jacketPocket: "flap" })).toBe(true);
   });
 
-  it("recap/payment steps have nothing to fill in — always valid", () => {
+  it("recap step have nothing to fill in — always valid", () => {
     expect(isStepValid("recap", emptyConfig)).toBe(true);
-    expect(isStepValid("payment", emptyConfig)).toBe(true);
   });
 });
 

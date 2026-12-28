@@ -8,7 +8,7 @@
     "menu": "Menu"
   },
   "Footer": {
-    "tagline": "Costume sur mesure · En ligne · Livré en 4 semaines",
+    "tagline": "Costume sur mesure · À domicile ou au bureau · Livré en 4 semaines",
     "contact": "Contact",
     "legalNotice": "Mentions légales",
     "terms": "CGV",
@@ -17,17 +17,17 @@
     "copyright": "© {year} SLY Atelier"
   },
   "Hero": {
-    "eyebrow": "Costume sur mesure · En ligne",
+    "eyebrow": "Costume sur mesure · On se déplace chez vous",
     "title": "Un costume <em>taillé</em> pour vous.",
-    "description": "Un costume deux pièces sur mesure, chemise sur mesure offerte, à <price>699 €</price>. Construction semi-entoilée et épaule cousue main, livré en 4 semaines.",
+    "description": "Un costume deux pièces sur mesure, chemise sur mesure offerte, à <price>699 €</price>. Construction semi-entoilée et épaule cousue main, livré en 4 semaines. Nous nous déplaçons chez vous ou à votre bureau, à Montpellier, Nîmes et alentours.",
     "configureCta": "Configurer mon costume",
     "howItWorksCta": "Comment ça marche",
     "stripPrice": "Prix tout inclus",
     "stripPriceValue": "699 €",
     "stripDelay": "Délai de livraison",
     "stripDelayValue": "4 semaines",
-    "stripAppointment": "Rendez-vous vidéo",
-    "stripAppointmentValue": "Inclus",
+    "stripAppointment": "Visite",
+    "stripAppointmentValue": "Chez vous ou au bureau",
     "imageAlt": "Costume sur mesure SLY Atelier"
   },
   "Categories": {
@@ -46,37 +46,37 @@
     "eyebrow": "Processus",
     "heading": "Simple. Guidé. Personnel.",
     "step1Title": "Configurez en ligne",
-    "step1Body": "Choisissez votre style et vos préférences de couleur et de coupe pour votre costume. Une chemise sur mesure vous est offerte.",
-    "step2Title": "Rendez-vous vidéo",
-    "step2Body": "Un appel vidéo privé pour affiner votre style, valider vos choix et prendre vos mesures ensemble, étape par étape.",
+    "step1Body": "Choisissez votre style et vos préférences de couleur et de coupe pour votre costume, puis demandez notre visite. Une chemise sur mesure vous est offerte.",
+    "step2Title": "Nous venons à vous",
+    "step2Body": "Nous nous déplaçons chez vous ou à votre bureau, à Montpellier, Nîmes et dans un rayon d'environ 45 minutes autour de Montpellier : choix des tissus, prise de mesures et validation du style, étape par étape.",
     "step3Title": "Production sur mesure",
     "step3Body": "Votre pièce est confectionnée selon votre brief validé par des artisans expérimentés.",
     "step4Title": "Livraison en 4 semaines",
     "step4Body": "Votre costume est contrôlé avant expédition. Nous restons disponibles après réception pour vous accompagner."
   },
   "AppointmentPrep": {
-    "requirementsEyebrow": "Ce dont vous avez besoin pour le rendez-vous",
-    "req1Title": "Une autre personne",
-    "req1Desc": "Pour tenir le mètre et noter les mesures pendant que vous restez droit et naturel.",
-    "req2Title": "Un mètre ruban",
-    "req2Desc": "Souple, de couturière. Disponible en pharmacie ou en mercerie pour moins de 2 €.",
-    "req3Title": "1 heure devant vous",
-    "req3Desc": "Le rendez-vous dure 45 min en moyenne. Prévoir un peu de marge pour ne pas être pressé.",
-    "req4Title": "Un endroit calme",
-    "req4Desc": "Connexion stable, bonne lumière. Une pièce sans bruit de fond pour qu'on puisse bien communiquer."
+    "requirementsEyebrow": "Comment se passe la visite",
+    "req1Title": "Chez vous ou au bureau",
+    "req1Desc": "Nous nous déplaçons à l'adresse de votre choix : Montpellier, Nîmes et dans un rayon d'environ 45 minutes autour de Montpellier.",
+    "req2Title": "Environ 1 heure",
+    "req2Desc": "Choix des tissus, prise de mesures et validation du style, sans vous presser.",
+    "req3Title": "Rien à préparer",
+    "req3Desc": "Nous apportons les échantillons de tissus, les boutons et le mètre ruban.",
+    "req4Title": "Une pièce lumineuse",
+    "req4Desc": "Idéalement avec de la lumière naturelle, pour bien juger les couleurs des tissus."
   },
   "Promise": {
     "eyebrow": "Notre promesse",
-    "heading": "Commander sur mesure en ligne, en toute confiance.",
-    "subheading": "Un acompte de 150 € réserve votre rendez-vous vidéo — rien n'est lancé en production sans votre validation finale, tissu et mesures en main.",
+    "heading": "Un costume sur mesure, directement chez vous.",
+    "subheading": "Aucun paiement en ligne : vous réglez lors de notre visite, une fois le style et les mesures validés. Rien n'est lancé en production sans votre validation finale, tissu et mesures en main.",
     "item1Title": "Sur mesure réel",
-    "item1Body": "Chaque pièce est produite selon vos mesures exactes, validées lors du rendez-vous. Pas de taille standard.",
+    "item1Body": "Chaque pièce est produite selon vos mesures exactes, prises lors de la visite. Pas de taille standard.",
     "item2Title": "Construction semi-entoilée",
-    "item2Body": "Une toile interne en crin, cousue et non thermocollée comme chez la plupart des concurrents en ligne. Plus de tenue, plus de durabilité dans le temps.",
+    "item2Body": "Une toile interne en crin, cousue et non thermocollée comme chez la plupart des costumes de prêt-à-porter. Plus de tenue, plus de durabilité dans le temps.",
     "item3Title": "Épaule cousue main",
     "item3Body": "L'épaule milanaise est montée à la main par notre atelier : une finition que l'on retrouve normalement sur des costumes bien plus chers.",
     "item4Title": "Prix transparent",
-    "item4Body": "699 € tout inclus, chemise offerte : rendez-vous, production, contrôle qualité et livraison. Aucun frais caché.",
+    "item4Body": "699 € tout inclus, chemise offerte : déplacement, production, contrôle qualité et livraison. Aucun frais caché.",
     "item5Title": "Contrôle avant expédition",
     "item5Body": "Votre pièce est inspectée avant d'être expédiée. Elle quitte l'atelier uniquement si elle est conforme.",
     "item6Title": "Suivi après livraison",
@@ -94,7 +94,7 @@
     "stat3Value": "100%",
     "stat3Label": "Sur mesure",
     "stat4Value": "1",
-    "stat4Label": "Rendez-vous vidéo"
+    "stat4Label": "Visite à domicile"
   },
   "Metadata": {
     "home": {
@@ -103,10 +103,10 @@
     },
     "customize": {
       "title": "Configurez votre costume — SLY Atelier",
-      "description": "Configurez votre costume sur mesure, chemise offerte : style, tissu, boutons, doublure. Puis réservez votre appel vidéo."
+      "description": "Configurez votre costume sur mesure, chemise offerte : style, tissu, boutons, doublure. Puis demandez notre visite chez vous ou à votre bureau."
     },
     "success": {
-      "title": "Paiement confirmé — SLY Atelier"
+      "title": "Demande reçue — SLY Atelier"
     }
   },
   "LangSwitcher": {
@@ -129,7 +129,10 @@
     "referralPrompt": "Vous connaissez quelqu'un qui aimerait un costume sur mesure ?",
     "shareCta": "Partager SLY Atelier →",
     "shareSubject": "Un costume sur mesure, sans les contraintes",
-    "shareBody": "Je viens de commander mon costume sur mesure chez SLY Atelier — tout se fait en ligne, avec un appel vidéo pour définir le style et prendre les mesures ensemble.\n\nhttps://www.sly-atelier.com"
+    "shareBody": "Je viens de configurer mon costume sur mesure chez SLY Atelier — ils se déplacent chez moi pour choisir les tissus et prendre les mesures.\n\nhttps://www.sly-atelier.com",
+    "visitTitle": "Demande reçue.",
+    "visitBody": "Merci ! Nous avons bien reçu votre configuration et votre demande de visite.",
+    "visitNext": "Nous vous rappelons très vite pour fixer ensemble la date, chez vous ou à votre bureau. Rien n'est à payer en ligne : le règlement se fait lors de la visite."
   },
   "Configurator": {
     "ui": {
@@ -144,8 +147,7 @@
       "veste": "Veste",
       "pantalon": "Pantalon",
       "chemise": "Chemise",
-      "mesures": "Mesures",
-      "reservation": "Réservation"
+      "reservation": "Visite"
     },
     "stepLabels": {
       "occasion": "Occasion",
@@ -156,10 +158,8 @@
       "col": "Col",
       "poignet": "Poignet",
       "monogramme": "Monogramme",
-      "mensurations": "Mensurations",
       "recap": "Récap",
       "coordonnees": "Coordonnées",
-      "paiement": "Paiement",
       "couleur": "Couleur",
       "veste": "Veste",
       "fermeture": "Fermeture",
@@ -170,11 +170,12 @@
       "ceinture": "Ceinture",
       "plis": "Plis",
       "ourlet": "Ourlet",
-      "poches": "Poches"
+      "poches": "Poches",
+      "visite": "Visite"
     },
     "occasion": {
       "title": "Pour quelle occasion ?",
-      "subtitle": "Cela nous aide à orienter nos conseils de style au rendez-vous."
+      "subtitle": "Cela nous aide à orienter nos conseils de style lors de la visite."
     },
     "type": {
       "title": "Que souhaitez-vous commander ?",
@@ -197,21 +198,21 @@
       "title": "Doublure de la veste",
       "subtitle": "La doublure affecte le confort, la respirabilité et la finition intérieure du vêtement.",
       "reassureStrong": "Ce n'est pas un choix de couleur.",
-      "reassureRest": "La couleur de la doublure se choisit au rendez-vous, tissus en main. Ici, vous choisissez la technique de construction, qui détermine à quel point la veste sera structurée ou souple, et plus ou moins chaude à porter."
+      "reassureRest": "La couleur de la doublure se choisit lors de la visite, tissus en main. Ici, vous choisissez la technique de construction, qui détermine à quel point la veste sera structurée ou souple, et plus ou moins chaude à porter."
     },
     "color": {
       "title": "Couleur & motif",
-      "subtitle": "Une préférence générale : le tissu exact sera choisi au rendez-vous.",
+      "subtitle": "Une préférence générale : le tissu exact sera choisi lors de la visite.",
       "shadeLabel": "Teinte de {family}",
       "finishLabel": "Finition",
       "solid": "Couleur unie",
       "pattern": "À motifs",
       "textureTag": "· tissu réel",
       "customCta": "Aucune de ces teintes ou motifs ne vous convient ?",
-      "customCtaActive": "✓ On en discute ensemble au rendez-vous.",
-      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant l'appel.",
+      "customCtaActive": "✓ On en discute ensemble lors de la visite.",
+      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant la visite.",
       "reassureStrong": "Rien n'est figé.",
-      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit au rendez-vous, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
+      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit lors de la visite, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
     },
     "shirtFit": {
       "title": "Coupe de la chemise",
@@ -227,12 +228,12 @@
     },
     "shirtColor": {
       "title": "Tissu & couleur",
-      "subtitle": "Une préférence générale : le tissu exact sera choisi au rendez-vous.",
+      "subtitle": "Une préférence générale : le tissu exact sera choisi lors de la visite.",
       "customCta": "Aucune de ces teintes ne vous convient ?",
-      "customCtaActive": "✓ On en discute ensemble au rendez-vous.",
-      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant l'appel.",
+      "customCtaActive": "✓ On en discute ensemble lors de la visite.",
+      "customDesc": "Décrivez-nous la couleur ou le motif que vous avez en tête. Nous vous montrerons les tissus correspondants, tissus en main, pendant la visite.",
       "reassureStrong": "Rien n'est figé.",
-      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit au rendez-vous, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
+      "reassureRest": "Vous choisissez ici une direction : le tissu exact (matière, nuance, motif précis) se choisit lors de la visite, tissus en main. Si une matière ne vous convainc pas, on en change, sans frais."
     },
     "contact": {
       "title": "Vos coordonnées",
@@ -279,33 +280,10 @@
       "subtitle": "La finition du bas de jambe change l'allure et le tombé du pantalon.",
       "photoAlt": "Bas du pantalon, {label}"
     },
-    "sizing": {
-      "title": "Quelques informations",
-      "subtitle": "Pour que nous arrivions au rendez-vous avec une idée de votre morphologie.",
-      "neckSize": "Tour de cou *",
-      "sleeveLength": "Longueur de manche *",
-      "height": "Taille *",
-      "weight": "Poids *",
-      "jacketSizeLabel": "Taille de veste habituelle (retail)",
-      "waistSizeLabel": "Tour de taille habituel (retail)",
-      "tapeMeasureQuestion": "Avez-vous un mètre ruban de couturière, ou pouvez-vous vous en procurer un avant le rendez-vous ?",
-      "tapeYes": "Oui, j'en ai un",
-      "tapeNo": "Non, j'en ai besoin",
-      "tapeShipNote": "Nous vous envoyons un mètre ruban par la poste avant le rendez-vous. Indiquez votre adresse de livraison.",
-      "address": "Adresse",
-      "addressPlaceholder": "12 rue de la Paix",
-      "city": "Ville",
-      "cityPlaceholder": "Paris",
-      "zip": "Code postal",
-      "zipPlaceholder": "75002",
-      "confidentialNote": "Ces informations restent confidentielles et ne sont partagées qu'avec notre équipe.",
-      "reassureStrong": "Aucune mesure définitive ici.",
-      "reassureRest": "Ce ne sont que des repères. Nous prenons et vérifions chaque mesure avec vous, en direct pendant l'appel vidéo (plus de 25 points, tolérance inférieure à 1 cm). Rien n'est lancé en production sans votre validation."
-    },
     "summary": {
       "title": "Votre résumé",
       "nextStepStrong": "Prochaine étape.",
-      "nextStepRest": "Après le paiement de l'acompte, vous réserverez votre créneau et recevrez un email de confirmation avec le lien Google Meet.",
+      "nextStepRest": "Il vous reste à nous dire où et quand venir vous voir. Nous vous rappelons ensuite pour fixer la date. Aucun paiement en ligne.",
       "detailsTitle": "Derniers détails",
       "message": "Message (optionnel)",
       "messagePlaceholder": "Occasion spéciale, délai souhaité, questions...",
@@ -315,7 +293,7 @@
       "promoCodePlaceholder": "ex : SLY ATELIER",
       "promoApplied": "✓ {label} appliqué — {price} au lieu de {originalPrice}.",
       "promoInvalid": "Ce code n'est pas valide pour cette pièce.",
-      "submitCta": "Continuer vers le paiement"
+      "submitCta": "Continuer →"
     },
     "monogram": {
       "title": "Monogramme",
@@ -334,55 +312,27 @@
       "titlePrefix": "Merci d'avoir",
       "titleSuffix": "configuré votre {piece}.",
       "titleFallback": "costume",
-      "quote": "SLY vient de 山龙隐 (Shān Lóng Yǐn), le dragon caché dans la montagne. Ce configurateur n'est qu'un premier pas : il nous permet de comprendre votre vision avant de vous recevoir.",
-      "paragraph2Prefix": "C'est ensemble, lors de l'appel, que vous choisirez le",
+      "quote": "SLY vient de 山龙隐 (Shān Lóng Yǐn), le dragon caché dans la montagne. Ce configurateur n'est qu'un premier pas : il nous permet de comprendre votre vision avant de venir vous voir.",
+      "paragraph2Prefix": "C'est ensemble, lors de notre visite, que vous choisirez le",
       "paragraph2Fabric": "tissu",
       "paragraph2Mid": "(laine, lin, coton, cachemire…), les",
       "paragraph2Buttons": "boutons",
-      "paragraph2Suffix": ", les détails de finition, et que nous prendrons vos mesures en direct.",
+      "paragraph2Suffix": ", les détails de finition, et que nous prendrons vos mesures.",
       "paragraph3Prefix": "À l'étape suivante,",
-      "paragraph3Strong": "réservez directement votre créneau",
-      "paragraph3Suffix": "dans notre agenda. Le rendez-vous est confirmé instantanément.",
-      "expectTitle": "Ce qui vous attend au rendez-vous",
+      "paragraph3Strong": "indiquez-nous où et quand",
+      "paragraph3Suffix": "venir vous voir, chez vous ou à votre bureau. Nous vous rappelons pour fixer la date.",
+      "expectTitle": "Ce qui vous attend lors de la visite",
       "expect1": "Choix du tissu et de la matière",
       "expect2": "Sélection des boutons et garnitures",
-      "expect3": "Prise de mesures guidée en direct",
+      "expect3": "Prise de mesures sur place",
       "expect4": "Validation finale du style et des détails"
     },
-    "payment": {
-      "eyebrow": "Réservation",
-      "depositTitle": "Acompte de réservation",
-      "paymentTitle": "Paiement",
-      "fullDescStrong": "{price}",
-      "fullDescRest": "se fait en une seule fois, maintenant. Le rendez-vous vidéo pour la prise de mesures se réserve juste après.",
-      "fullDescPrefix": "Le règlement de",
-      "depositDescPrefix": "Pour réserver votre rendez-vous vidéo, un",
-      "depositDescStrong": "acompte de {deposit} €",
-      "depositDescMid": "est demandé. Il est",
-      "depositDescDeducted": "déduit du prix total",
-      "depositDescMid2": "de votre commande. Si vous décidez de ne pas finaliser après le rendez-vous,",
-      "depositDescRefund": "{refundable} € vous sont remboursés",
-      "depositDescSuffix": "(les {nonRefundable} € restants couvrent le temps de consultation).",
-      "pieceNowDue": "à régler maintenant",
-      "pieceTotalPrice": "prix total",
-      "depositNowDue": "Acompte à régler maintenant",
-      "balanceAtAppointment": "Solde au rendez-vous",
-      "balanceRest": "Le reste, après validation lors du rendez-vous",
-      "prepareStrong": "Avant le rendez-vous, préparez :",
-      "prepareRest": "un mètre ruban de couturière (le vôtre, ou celui que nous vous envoyons si vous n'en avez pas), une autre personne pour vous aider à prendre les mesures, et un endroit calme avec une bonne connexion pour l'appel vidéo.",
-      "errorMsg": "Une erreur est survenue pendant la préparation du paiement. Réessayez, ou contactez-nous si le problème persiste.",
-      "redirecting": "Redirection vers le paiement sécurisé…",
-      "payFullCta": "Payer {price} et réserver →",
-      "payDepositCta": "Régler l'acompte de {deposit} € et réserver →",
-      "pieceFallback": "Pièce",
-      "shirtOffered": "+ 1 chemise sur mesure offerte",
-      "shirtOfferedDetail": "à définir au rendez-vous"
-    },
     "priceBar": {
-      "included": "tout inclus : rendez-vous, production, livraison",
+      "included": "tout inclus : déplacement, production, livraison",
       "fullPaymentPrefix": "Réglé en",
       "fullPaymentStrong": "une fois",
-      "depositPrefix": "Acompte :"
+      "depositPrefix": "Acompte :",
+      "payAtVisit": "Réglé lors de la visite"
     },
     "options": {
       "occasions": {
@@ -749,7 +699,7 @@
       "occasion": "Occasion",
       "piece": "Pièce",
       "colorMotif": "Couleur / Motif",
-      "colorCustom": "À définir au rendez-vous (sur mesure)",
+      "colorCustom": "À définir lors de la visite (sur mesure)",
       "fabric": "Tissu",
       "cut": "Coupe",
       "collar": "Col",
@@ -768,7 +718,6 @@
       "pleats": "Plis",
       "hem": "Bas du pantalon",
       "trouserLining": "Doublure pantalon",
-      "measurements": "Mensurations",
       "neckSize": "tour de cou",
       "sleeveLength": "manches",
       "jacketSize": "veste",
@@ -784,7 +733,7 @@
       "delayValue": "4 semaines",
       "jacketPocket": "Poches",
       "shirtIncluded": "Chemise offerte",
-      "shirtIncludedValue": "1 chemise sur mesure — tissu et coupe à définir pendant le rendez-vous"
+      "shirtIncludedValue": "1 chemise sur mesure — tissu et coupe à définir pendant la visite"
     },
     "resume": {
       "title": "Reprendre votre configuration ?",
@@ -796,6 +745,39 @@
     "jacketPocket": {
       "title": "Poches de la veste",
       "subtitle": "Le style des poches change le rendu global de la veste."
+    },
+    "visit": {
+      "eyebrow": "Visite",
+      "title": "Où et quand venir vous voir ?",
+      "subtitle": "Nous nous déplaçons chez vous ou à votre bureau. Laissez-nous vos coordonnées et vos disponibilités : nous vous rappelons pour fixer la date.",
+      "payAtVisit": "Règlement",
+      "payAtVisitDetail": "Lors de la visite, aucun paiement en ligne",
+      "giftPaid": "Réglé",
+      "phone": "Téléphone",
+      "phonePlaceholder": "06 12 34 56 78",
+      "place": "Lieu de la visite",
+      "places": {
+        "home": {
+          "label": "Chez vous",
+          "sub": "À votre domicile"
+        },
+        "office": {
+          "label": "Au bureau",
+          "sub": "Sur votre lieu de travail"
+        }
+      },
+      "address": "Adresse",
+      "addressPlaceholder": "Numéro et rue",
+      "zip": "Code postal",
+      "city": "Ville",
+      "zoneStrong": "Où nous nous déplaçons.",
+      "zoneRest": "Montpellier, Nîmes et dans un rayon d'environ 45 minutes autour de Montpellier. Hors de cette zone, indiquez-le dans vos disponibilités : nous verrons ce qui est possible.",
+      "availability": "Vos disponibilités (optionnel)",
+      "availabilityPlaceholder": "Ex : en semaine après 18 h, le samedi matin…",
+      "submitCta": "Envoyer ma demande de visite →",
+      "sending": "Envoi…",
+      "noPaymentNote": "Aucun paiement n'est demandé maintenant. Nous vous rappelons pour fixer la date.",
+      "errorMsg": "Une erreur est survenue pendant l'envoi. Réessayez, ou contactez-nous si le problème persiste."
     }
   }
 }

@@ -22,18 +22,18 @@ export default function Confidentialite() {
             <h2 className="text-ink font-medium mb-2">Données collectées</h2>
             <p>
               Dès que vous renseignez votre nom et votre email dans le configurateur — même sans finaliser de
-              commande — SLY Atelier les enregistre pour pouvoir reprendre l&apos;échange si besoin. En cas de
-              commande, sont en plus collectés : mensurations approximatives (taille, poids, taille de veste retail),
-              préférences de configuration (coupe, style, couleur), et le cas échéant une adresse postale si
-              l&apos;envoi d&apos;un mètre ruban est nécessaire. Les paiements sont traités directement par Stripe.
-              SLY Atelier ne reçoit ni ne stocke aucune donnée bancaire.
+              commande — SLY Atelier les enregistre pour pouvoir reprendre l&apos;échange si besoin. Lorsque vous demandez une visite, sont en plus collectés : votre numéro de téléphone, l&apos;adresse
+              (domicile ou bureau) où nous nous déplaçons, vos disponibilités et vos préférences de configuration
+              (coupe, style, couleur). Les mesures sont prises lors de la visite. Aucun paiement n&apos;est collecté en
+              ligne pour une commande de costume ; les éventuels paiements en ligne (cartes cadeaux) sont traités
+              directement par Stripe, et SLY Atelier ne reçoit ni ne stocke aucune donnée bancaire.
             </p>
           </section>
 
           <section>
             <h2 className="text-ink font-medium mb-2">Finalité</h2>
             <p>
-              Ces données sont utilisées exclusivement pour préparer le rendez-vous vidéo, produire la pièce
+              Ces données sont utilisées exclusivement pour préparer la visite, produire la pièce
               commandée et assurer la livraison. Elles ne sont jamais vendues, ni transmises à des tiers à des fins
               commerciales ou publicitaires. Elles ne circulent qu&apos;entre les prestataires listés ci-dessous,
               nécessaires au fonctionnement du service.

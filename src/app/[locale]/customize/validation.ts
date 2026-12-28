@@ -36,13 +36,11 @@ export function isStepValid(key: StepKey, config: Config): boolean {
     case "shirtCollar": return !!config.shirtCollar;
     case "shirtCuff": return !!config.shirtCuff;
     case "shirtMonogram": return !config.monogram || (!!config.monogramPlacement && !!config.monogramInitials && !!config.monogramColor);
-    case "sizing": {
-      const hasTape = !!config.hasTapeMeasure
-        && (config.hasTapeMeasure === "yes" || (!!config.shippingAddress && !!config.shippingCity && !!config.shippingZip));
-      return config.type === "shirt"
-        ? !!config.neckSize && !!config.sleeveLength && hasTape
-        : !!config.height && !!config.weight && hasTape;
-    }
-    default: return true; // summary, recap, payment
+    // The visit request: where and how to reach the client. The phone is what
+    // we call back on to fix the date, so it has to look like a real number.
+    case "visit":
+      return config.phone.replace(/\D/g, "").length >= 8
+        && !!config.visitPlace && !!config.shippingAddress && !!config.shippingZip && !!config.shippingCity;
+    default: return true; // summary, recap
   }
 }

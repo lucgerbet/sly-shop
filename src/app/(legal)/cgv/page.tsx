@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Conditions générales de vente — SLY Atelier",
-  description: "Conditions générales de vente de SLY Atelier : acompte, délais de production, livraison et droit de rétractation pour les pièces sur mesure.",
+  description: "Conditions générales de vente de SLY Atelier : visite à domicile ou au bureau, paiement, délais de production, livraison et droit de rétractation pour les pièces sur mesure.",
 };
 
 export default function CGV() {
@@ -22,28 +22,29 @@ export default function CGV() {
             <h2 className="text-ink font-medium mb-2">1. Objet</h2>
             <p>
               Les présentes conditions générales de vente régissent les commandes de pièces vestimentaires sur
-              mesure (costumes, blazers, pantalons) passées sur le site SLY Atelier auprès de Luc Gerbet.
+              mesure (costumes, blazers, pantalons) passées auprès de SLY Atelier (Luc Gerbet, entreprise individuelle).
             </p>
           </section>
 
           <section>
             <h2 className="text-ink font-medium mb-2">2. Processus de commande</h2>
             <p>
-              Le client configure les caractéristiques générales de sa pièce via le configurateur en ligne, réserve
-              un rendez-vous vidéo, puis règle le montant total de la commande. Le tissu, les boutons et les mesures
-              précises sont déterminés lors du rendez-vous vidéo.
+              Le client configure les caractéristiques générales de sa pièce via le configurateur en ligne, puis
+              demande une visite. SLY Atelier le rappelle pour fixer la date et se déplace à son domicile ou à son
+              bureau, à Montpellier, Nîmes et dans un rayon d&apos;environ 45 minutes autour de Montpellier. Le tissu,
+              les boutons et les mesures précises sont déterminés lors de la visite. La commande est ferme une fois
+              le devis validé par le client lors de la visite.
             </p>
           </section>
 
           <section>
-            <h2 className="text-ink font-medium mb-2">3. Prix et acompte</h2>
+            <h2 className="text-ink font-medium mb-2">3. Prix et paiement</h2>
             <p>
               Les prix sont indiqués en euros, toutes taxes comprises. SLY Atelier ne propose qu&apos;un seul produit : le costume deux pièces
               sur mesure, avec une chemise sur mesure offerte, au prix de 699 € (575 € sur présentation d&apos;un
-              code promotionnel valide). Le tissu et la coupe de la chemise offerte sont définis lors du
-              rendez-vous vidéo. Pour réserver
-              le rendez-vous vidéo, un acompte de 150 € est réglé en ligne. Cet acompte est déduit du prix total de
-              la commande. Le solde est réglé après validation des choix et des mesures lors du rendez-vous.
+              code promotionnel valide). Le tissu et la coupe de la chemise offerte sont définis lors de la
+              visite. Aucun paiement n&apos;est demandé en ligne : le prix est réglé lors de la visite, après
+              validation des choix et des mesures.
             </p>
           </section>
 
@@ -59,11 +60,10 @@ export default function CGV() {
           </section>
 
           <section>
-            <h2 className="text-ink font-medium mb-2">5. Acompte et remboursement</h2>
+            <h2 className="text-ink font-medium mb-2">5. Annulation et remboursement</h2>
             <p>
-              Si, après le rendez-vous vidéo, le client décide de ne pas finaliser sa commande, 75 € de l&apos;acompte
-              de 150 € lui sont remboursés ; les 75 € restants sont conservés au titre du temps de consultation. Si
-              SLY Atelier se trouve dans l&apos;impossibilité d&apos;honorer une commande déjà finalisée (annulation
+              La visite et le devis sont gratuits et sans engagement : si, à l&apos;issue de la visite, le client décide
+              de ne pas passer commande, rien n&apos;est dû. Si SLY Atelier se trouve dans l&apos;impossibilité d&apos;honorer une commande déjà finalisée (annulation
               par l&apos;atelier, impossibilité de produire une pièce conforme), le client est intégralement remboursé
               des sommes versées.
             </p>
@@ -73,7 +73,7 @@ export default function CGV() {
             <h2 className="text-ink font-medium mb-2">6. Délai de livraison</h2>
             <p>
               Le délai de production et de livraison est de 4 semaines à compter de la validation des mesures
-              lors du rendez-vous vidéo.
+              lors de la visite.
             </p>
           </section>
 

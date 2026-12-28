@@ -1,4 +1,4 @@
-import { PRICES, DEPOSIT_CENTS, getDisplayPriceCents, resolvePromoCode } from "@/lib/pricing";
+import { getDisplayPriceCents, resolvePromoCode } from "@/lib/pricing";
 import {
   OCCASIONS, TYPES, JACKET_CUTS, CLOSURES, LININGS, COLOR_FAMILIES, PATTERNS,
   TROUSER_CUTS, WAISTBANDS, PLEATS, HEMS, BUTTON_MATERIALS, LAPELS, TROUSER_LININGS, JACKET_POCKETS,
@@ -61,19 +61,6 @@ export function buildSummaryRows(config: Config, t: Translator): [string, string
   const selectedMonogramPlacement = MONOGRAM_PLACEMENTS.find((p) => p.id === config.monogramPlacement);
   const selectedMonogramColor = MONOGRAM_COLORS.find((c) => c.id === config.monogramColor);
 
-  const measurements = isShirt
-    ? [
-        config.neckSize ? `${t("summaryRows.neckSize")} ${config.neckSize}cm` : null,
-        config.sleeveLength ? `${t("summaryRows.sleeveLength")} ${config.sleeveLength}cm` : null,
-      ].filter(Boolean).join(" · ") || "—"
-    : [
-        config.height ? `${config.height}cm` : null,
-        config.weight ? `${config.weight}kg` : null,
-        !isTrousers && config.jacketSize ? `${t("summaryRows.jacketSize")} ${config.jacketSize}` : null,
-        hasTrousers && config.waistSize ? `${t("summaryRows.waistSize")} ${config.waistSize}` : null,
-      ].filter(Boolean).join(" · ") || "—";
-
-  const paymentMode = PRICES[config.type]?.paymentMode ?? "deposit";
   const monogramNo = t("summaryRows.monogramNo");
   const monogramThread = t("summaryRows.monogramThread");
 
@@ -112,20 +99,11 @@ export function buildSummaryRows(config: Config, t: Translator): [string, string
       [t("summaryRows.hem"), selectedHem ? opt("hems", selectedHem.id, "label") : "—"],
       [t("summaryRows.trouserLining"), selectedTrouserLining ? opt("trouserLinings", selectedTrouserLining.id, "label") : "—"],
     ] as [string, string][] : []),
-    [t("summaryRows.measurements"), measurements],
-    [t("summaryRows.tapeMeasure"), config.hasTapeMeasure === "no"
-      ? `${t("summaryRows.tapeMeasureShip")} · ${config.shippingAddress}, ${config.shippingZip} ${config.shippingCity}`
-      : t("summaryRows.tapeMeasureReady")],
-    ...(paymentMode === "full" ? [
-      [t("summaryRows.amountFull"), `${(getDisplayPriceCents(config.type, config.promoCode) / 100).toFixed(0)} € ${t("summaryRows.amountFullSuffix")}`],
-    ] as [string, string][] : [
-      (() => {
-        const promo = resolvePromoCode(config.type, config.promoCode);
-        const price = `${(getDisplayPriceCents(config.type, config.promoCode) / 100).toFixed(0)} €`;
-        return promo ? [t("summaryRows.price"), `${price} (${promo.label} — code ${promo.code})`] : [t("summaryRows.price"), selectedType?.price ?? "—"];
-      })() as [string, string],
-      [t("summaryRows.deposit"), `${(DEPOSIT_CENTS / 100).toFixed(0)} €`],
-    ] as [string, string][]),
+    (() => {
+      const promo = resolvePromoCode(config.type, config.promoCode);
+      const price = `${(getDisplayPriceCents(config.type, config.promoCode) / 100).toFixed(0)} €`;
+      return promo ? [t("summaryRows.price"), `${price} (${promo.label} — code ${promo.code})`] : [t("summaryRows.price"), selectedType?.price ?? "—"];
+    })() as [string, string],
     [t("summaryRows.delay"), t("summaryRows.delayValue")],
   ];
 }

@@ -8,7 +8,7 @@
     "menu": "Menu"
   },
   "Footer": {
-    "tagline": "Made-to-measure suits · Online · Delivered in 4 weeks",
+    "tagline": "Made-to-measure suits · At home or at the office · Delivered in 4 weeks",
     "contact": "Contact",
     "legalNotice": "Legal notice",
     "terms": "Terms of sale",
@@ -17,17 +17,17 @@
     "copyright": "© {year} SLY Atelier"
   },
   "Hero": {
-    "eyebrow": "Made-to-measure suits · Online",
+    "eyebrow": "Made-to-measure suits · We come to you",
     "title": "A suit <em>tailored</em> for you.",
-    "description": "A two-piece suit made to measure, with a made-to-measure shirt offered, for <price>€699</price>. Half-canvas construction and hand-stitched shoulders, delivered in 4 weeks.",
+    "description": "A two-piece suit made to measure, with a made-to-measure shirt offered, for <price>€699</price>. Half-canvas construction and hand-stitched shoulders, delivered in 4 weeks. We come to your home or office, in Montpellier, Nîmes and around.",
     "configureCta": "Configure my suit",
     "howItWorksCta": "How it works",
     "stripPrice": "All-inclusive price",
     "stripPriceValue": "€699",
     "stripDelay": "Delivery time",
     "stripDelayValue": "4 weeks",
-    "stripAppointment": "Video appointment",
-    "stripAppointmentValue": "Included",
+    "stripAppointment": "Visit",
+    "stripAppointmentValue": "At home or at the office",
     "imageAlt": "Made-to-measure suit by SLY Atelier"
   },
   "Categories": {
@@ -46,37 +46,37 @@
     "eyebrow": "Process",
     "heading": "Simple. Guided. Personal.",
     "step1Title": "Configure online",
-    "step1Body": "Choose your style and your colour and fit preferences for your suit. A made-to-measure shirt is offered.",
-    "step2Title": "Video appointment",
-    "step2Body": "A private video call to refine your style, confirm your choices, and take your measurements together, step by step.",
+    "step1Body": "Choose your style and your colour and fit preferences for your suit, then request our visit. A made-to-measure shirt is offered.",
+    "step2Title": "We come to you",
+    "step2Body": "We travel to your home or office, in Montpellier, Nîmes and within about 45 minutes of Montpellier: fabric selection, measurements and style validation, step by step.",
     "step3Title": "Made-to-measure production",
     "step3Body": "Your piece is crafted from your validated brief by experienced artisans.",
     "step4Title": "Delivery in 4 weeks",
     "step4Body": "Your suit is inspected before shipping. We remain available after delivery to support you."
   },
   "AppointmentPrep": {
-    "requirementsEyebrow": "What you'll need for the appointment",
-    "req1Title": "Another person",
-    "req1Desc": "To hold the tape and note down the measurements while you stand straight and natural.",
-    "req2Title": "A tape measure",
-    "req2Desc": "A soft, tailor's tape measure. Available at a pharmacy or haberdashery for under €2.",
-    "req3Title": "1 hour to spare",
-    "req3Desc": "The appointment lasts 45 minutes on average. Leave yourself a little margin so you're not rushed.",
-    "req4Title": "A quiet space",
-    "req4Desc": "Stable connection, good light. A room without background noise so we can communicate clearly."
+    "requirementsEyebrow": "How the visit works",
+    "req1Title": "At home or at the office",
+    "req1Desc": "We come to the address of your choice: Montpellier, Nîmes and within about 45 minutes of Montpellier.",
+    "req2Title": "About 1 hour",
+    "req2Desc": "Fabric selection, measurements and style validation, without rushing you.",
+    "req3Title": "Nothing to prepare",
+    "req3Desc": "We bring the fabric swatches, the buttons and the tape measure.",
+    "req4Title": "A bright room",
+    "req4Desc": "Ideally with natural light, to judge the fabric colours properly."
   },
   "Promise": {
     "eyebrow": "Our promise",
-    "heading": "Ordering made-to-measure online, with total confidence.",
-    "subheading": "A €150 deposit reserves your video appointment — nothing goes into production without your final validation, fabric and measurements in hand.",
+    "heading": "A made-to-measure suit, right at your place.",
+    "subheading": "No online payment: you pay during our visit, once the style and measurements are confirmed. Nothing goes into production without your final validation, fabric and measurements in hand.",
     "item1Title": "Genuinely made to measure",
-    "item1Body": "Every piece is produced to your exact measurements, confirmed during the appointment. No standard sizing.",
+    "item1Body": "Every piece is produced to your exact measurements, taken during the visit. No standard sizing.",
     "item2Title": "Half-canvas construction",
-    "item2Body": "An internal horsehair canvas, sewn rather than fused as with most online competitors. More structure, more durability over time.",
+    "item2Body": "An internal horsehair canvas, sewn rather than fused as with most ready-to-wear suits. More structure, more durability over time.",
     "item3Title": "Hand-stitched shoulders",
     "item3Body": "The Milanese shoulder is hand-set by our atelier: a finish usually only found on far more expensive suits.",
     "item4Title": "Transparent pricing",
-    "item4Body": "€699 all-inclusive, shirt offered: appointment, production, quality control and delivery. No hidden fees.",
+    "item4Body": "€699 all-inclusive, shirt offered: travel, production, quality control and delivery. No hidden fees.",
     "item5Title": "Inspected before shipping",
     "item5Body": "Your piece is inspected before it ships. It only leaves the atelier once it meets our standard.",
     "item6Title": "Support after delivery",
@@ -94,7 +94,7 @@
     "stat3Value": "100%",
     "stat3Label": "Made to measure",
     "stat4Value": "1",
-    "stat4Label": "Video appointment"
+    "stat4Label": "Home visit"
   },
   "Metadata": {
     "home": {
@@ -103,10 +103,10 @@
     },
     "customize": {
       "title": "Configure your suit — SLY Atelier",
-      "description": "Configure your made-to-measure suit, shirt offered: style, fabric, buttons, lining. Then book your video call."
+      "description": "Configure your made-to-measure suit, shirt offered: style, fabric, buttons, lining. Then request our visit at your home or office."
     },
     "success": {
-      "title": "Payment confirmed — SLY Atelier"
+      "title": "Request received — SLY Atelier"
     }
   },
   "LangSwitcher": {
@@ -129,7 +129,10 @@
     "referralPrompt": "Know someone who'd love a made-to-measure suit?",
     "shareCta": "Share SLY Atelier →",
     "shareSubject": "A made-to-measure suit, without the hassle",
-    "shareBody": "I just ordered my made-to-measure suit from SLY Atelier — it's all done online, with a video call to define the style and take measurements together.\n\nhttps://www.sly-atelier.com"
+    "shareBody": "I just configured my made-to-measure suit with SLY Atelier — they come to my place to choose the fabrics and take the measurements.\n\nhttps://www.sly-atelier.com",
+    "visitTitle": "Request received.",
+    "visitBody": "Thank you! We've received your configuration and your visit request.",
+    "visitNext": "We'll call you back shortly to set the date together, at your home or office. Nothing to pay online: payment is made during the visit."
   },
   "Configurator": {
     "ui": {
@@ -144,8 +147,7 @@
       "veste": "Jacket",
       "pantalon": "Trousers",
       "chemise": "Shirt",
-      "mesures": "Measurements",
-      "reservation": "Booking"
+      "reservation": "Visit"
     },
     "stepLabels": {
       "occasion": "Occasion",
@@ -156,10 +158,8 @@
       "col": "Collar",
       "poignet": "Cuff",
       "monogramme": "Monogram",
-      "mensurations": "Measurements",
       "recap": "Recap",
       "coordonnees": "Details",
-      "paiement": "Payment",
       "couleur": "Colour",
       "veste": "Jacket",
       "fermeture": "Closure",
@@ -170,11 +170,12 @@
       "ceinture": "Waistband",
       "plis": "Pleats",
       "ourlet": "Hem",
-      "poches": "Pockets"
+      "poches": "Pockets",
+      "visite": "Visit"
     },
     "occasion": {
       "title": "For which occasion?",
-      "subtitle": "This helps us tailor our style advice at the appointment."
+      "subtitle": "This helps us tailor our style advice during the visit."
     },
     "type": {
       "title": "What would you like to order?",
@@ -197,21 +198,21 @@
       "title": "Jacket lining",
       "subtitle": "The lining affects the garment's comfort, breathability and interior finish.",
       "reassureStrong": "This isn't a colour choice.",
-      "reassureRest": "The lining colour is chosen at the appointment, fabrics in hand. Here, you're choosing the construction technique, which determines how structured or soft the jacket will be, and how warm it is to wear."
+      "reassureRest": "The lining colour is chosen during the visit, fabrics in hand. Here, you're choosing the construction technique, which determines how structured or soft the jacket will be, and how warm it is to wear."
     },
     "color": {
       "title": "Colour & pattern",
-      "subtitle": "A general preference: the exact fabric will be chosen at the appointment.",
+      "subtitle": "A general preference: the exact fabric will be chosen during the visit.",
       "shadeLabel": "Shade of {family}",
       "finishLabel": "Finish",
       "solid": "Solid colour",
       "pattern": "Patterned",
       "textureTag": "· real fabric",
       "customCta": "None of these shades or patterns work for you?",
-      "customCtaActive": "✓ We'll discuss it together at the appointment.",
-      "customDesc": "Describe the colour or pattern you have in mind. We'll show you matching fabrics, in hand, during the call.",
+      "customCtaActive": "✓ We'll discuss it together during the visit.",
+      "customDesc": "Describe the colour or pattern you have in mind. We'll show you matching fabrics, in hand, during the visit.",
       "reassureStrong": "Nothing is set in stone.",
-      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen at the appointment, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
+      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen during the visit, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
     },
     "shirtFit": {
       "title": "Shirt fit",
@@ -227,12 +228,12 @@
     },
     "shirtColor": {
       "title": "Fabric & colour",
-      "subtitle": "A general preference: the exact fabric will be chosen at the appointment.",
+      "subtitle": "A general preference: the exact fabric will be chosen during the visit.",
       "customCta": "None of these shades work for you?",
-      "customCtaActive": "✓ We'll discuss it together at the appointment.",
-      "customDesc": "Describe the colour or pattern you have in mind. We'll show you matching fabrics, in hand, during the call.",
+      "customCtaActive": "✓ We'll discuss it together during the visit.",
+      "customDesc": "Describe the colour or pattern you have in mind. We'll show you matching fabrics, in hand, during the visit.",
       "reassureStrong": "Nothing is set in stone.",
-      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen at the appointment, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
+      "reassureRest": "Here you're choosing a direction: the exact fabric (material, shade, precise pattern) is chosen during the visit, fabrics in hand. If a material doesn't convince you, we change it, at no cost."
     },
     "contact": {
       "title": "Your details",
@@ -279,33 +280,10 @@
       "subtitle": "The leg-opening finish changes the trousers' look and drape.",
       "photoAlt": "Hem, {label}"
     },
-    "sizing": {
-      "title": "A few details",
-      "subtitle": "So we arrive at the appointment with a sense of your build.",
-      "neckSize": "Neck size *",
-      "sleeveLength": "Sleeve length *",
-      "height": "Height *",
-      "weight": "Weight *",
-      "jacketSizeLabel": "Usual jacket size (retail)",
-      "waistSizeLabel": "Usual waist size (retail)",
-      "tapeMeasureQuestion": "Do you have a tailor's tape measure, or can you get one before the appointment?",
-      "tapeYes": "Yes, I have one",
-      "tapeNo": "No, I need one",
-      "tapeShipNote": "We'll mail you a tape measure before the appointment. Enter your delivery address.",
-      "address": "Address",
-      "addressPlaceholder": "221B Baker Street",
-      "city": "City",
-      "cityPlaceholder": "London",
-      "zip": "Postal code",
-      "zipPlaceholder": "NW1 6XE",
-      "confidentialNote": "This information stays confidential and is only shared with our team.",
-      "reassureStrong": "Nothing final here.",
-      "reassureRest": "These are just reference points. We take and check every measurement with you, live during the video call (25+ points, under 1cm tolerance). Nothing goes into production without your validation."
-    },
     "summary": {
       "title": "Your summary",
       "nextStepStrong": "Next step.",
-      "nextStepRest": "After the deposit is paid, you'll book your slot and receive a confirmation email with the Google Meet link.",
+      "nextStepRest": "All that's left is to tell us where and when to visit you. We'll then call you to set the date. No online payment.",
       "detailsTitle": "Last details",
       "message": "Message (optional)",
       "messagePlaceholder": "Special occasion, desired timeline, questions...",
@@ -315,7 +293,7 @@
       "promoCodePlaceholder": "e.g.: SLY ATELIER",
       "promoApplied": "✓ {label} applied — {price} instead of {originalPrice}.",
       "promoInvalid": "This code isn't valid for this piece.",
-      "submitCta": "Continue to payment"
+      "submitCta": "Continue →"
     },
     "monogram": {
       "title": "Monogram",
@@ -330,59 +308,31 @@
       "color": "Thread colour"
     },
     "transition": {
-      "eyebrow": "First step complete",
+      "eyebrow": "First step completed",
       "titlePrefix": "Thank you for",
       "titleSuffix": "configuring your {piece}.",
       "titleFallback": "suit",
-      "quote": "SLY comes from 山龙隐 (Shān Lóng Yǐn), the dragon hidden in the mountain. This configurator is only a first step: it lets us understand your vision before welcoming you.",
-      "paragraph2Prefix": "It's together, during the private call, that you'll choose the",
+      "quote": "SLY comes from 山龙隐 (Shān Lóng Yǐn), the dragon hidden in the mountain. This configurator is only a first step: it lets us understand your vision before we come to see you.",
+      "paragraph2Prefix": "It's together, during our visit, that you'll choose the",
       "paragraph2Fabric": "fabric",
       "paragraph2Mid": "(wool, linen, cotton, cashmere…), the",
       "paragraph2Buttons": "buttons",
-      "paragraph2Suffix": ", the finishing details, and we'll take your measurements live.",
-      "paragraph3Prefix": "At the next step,",
-      "paragraph3Strong": "book your slot directly",
-      "paragraph3Suffix": "in our calendar. The appointment is confirmed instantly.",
-      "expectTitle": "What to expect at the appointment",
+      "paragraph2Suffix": ", the finishing details, and that we'll take your measurements.",
+      "paragraph3Prefix": "In the next step,",
+      "paragraph3Strong": "tell us where and when",
+      "paragraph3Suffix": "to visit you, at home or at the office. We'll call you to set the date.",
+      "expectTitle": "What to expect during the visit",
       "expect1": "Choice of fabric and material",
       "expect2": "Selection of buttons and trims",
-      "expect3": "Live guided measurements",
+      "expect3": "Measurements taken on the spot",
       "expect4": "Final validation of style and details"
     },
-    "payment": {
-      "eyebrow": "Booking",
-      "depositTitle": "Booking deposit",
-      "paymentTitle": "Payment",
-      "fullDescStrong": "{price}",
-      "fullDescRest": "is paid in one go, now. The video appointment for measurements is booked right after.",
-      "fullDescPrefix": "The payment of",
-      "depositDescPrefix": "To book your video appointment, a",
-      "depositDescStrong": "€{deposit} deposit",
-      "depositDescMid": "is required. It's",
-      "depositDescDeducted": "deducted from the total price",
-      "depositDescMid2": "of your order. If you decide not to finalise after the appointment,",
-      "depositDescRefund": "€{refundable} is refunded to you",
-      "depositDescSuffix": "(the remaining €{nonRefundable} cover the consultation time).",
-      "pieceNowDue": "due now",
-      "pieceTotalPrice": "total price",
-      "depositNowDue": "Deposit due now",
-      "balanceAtAppointment": "Balance at the appointment",
-      "balanceRest": "The rest, after validation at the appointment",
-      "prepareStrong": "Before the appointment, get ready:",
-      "prepareRest": "a tailor's tape measure (yours, or the one we send you if you don't have one), another person to help you take measurements, and a quiet space with a good connection for the video call.",
-      "errorMsg": "Something went wrong while preparing the payment. Try again, or contact us if the problem persists.",
-      "redirecting": "Redirecting to secure payment…",
-      "payFullCta": "Pay {price} and book →",
-      "payDepositCta": "Pay the €{deposit} deposit and book →",
-      "pieceFallback": "Piece",
-      "shirtOffered": "+ 1 made-to-measure shirt offered",
-      "shirtOfferedDetail": "to be defined at the appointment"
-    },
     "priceBar": {
-      "included": "all-inclusive: appointment, production, delivery",
+      "included": "all-inclusive: travel, production, delivery",
       "fullPaymentPrefix": "Paid in",
       "fullPaymentStrong": "one go",
-      "depositPrefix": "Deposit:"
+      "depositPrefix": "Deposit:",
+      "payAtVisit": "Paid during the visit"
     },
     "options": {
       "occasions": {
@@ -749,7 +699,7 @@
       "occasion": "Occasion",
       "piece": "Piece",
       "colorMotif": "Colour / Pattern",
-      "colorCustom": "To be defined at the appointment (bespoke)",
+      "colorCustom": "To be defined during the visit (bespoke)",
       "fabric": "Fabric",
       "cut": "Cut",
       "collar": "Collar",
@@ -768,7 +718,6 @@
       "pleats": "Pleats",
       "hem": "Hem",
       "trouserLining": "Trouser lining",
-      "measurements": "Measurements",
       "neckSize": "neck",
       "sleeveLength": "sleeve",
       "jacketSize": "jacket",
@@ -784,7 +733,7 @@
       "delayValue": "4 weeks",
       "jacketPocket": "Pockets",
       "shirtIncluded": "Shirt offered",
-      "shirtIncludedValue": "1 made-to-measure shirt — fabric and fit to be defined during the appointment"
+      "shirtIncludedValue": "1 made-to-measure shirt — fabric and fit to be defined during the visit"
     },
     "resume": {
       "title": "Resume your configuration?",
@@ -796,6 +745,39 @@
     "jacketPocket": {
       "title": "Jacket pockets",
       "subtitle": "The pocket style changes the overall look of the jacket."
+    },
+    "visit": {
+      "eyebrow": "Visit",
+      "title": "Where and when should we visit you?",
+      "subtitle": "We travel to your home or office. Leave us your details and availability: we'll call you back to set the date.",
+      "payAtVisit": "Payment",
+      "payAtVisitDetail": "During the visit, no online payment",
+      "giftPaid": "Paid",
+      "phone": "Phone",
+      "phonePlaceholder": "06 12 34 56 78",
+      "place": "Visit location",
+      "places": {
+        "home": {
+          "label": "At home",
+          "sub": "At your home address"
+        },
+        "office": {
+          "label": "At the office",
+          "sub": "At your workplace"
+        }
+      },
+      "address": "Address",
+      "addressPlaceholder": "Street number and name",
+      "zip": "Postcode",
+      "city": "City",
+      "zoneStrong": "Where we travel.",
+      "zoneRest": "Montpellier, Nîmes and within about 45 minutes of Montpellier. If you're outside this area, mention it in your availability: we'll see what's possible.",
+      "availability": "Your availability (optional)",
+      "availabilityPlaceholder": "E.g. weekdays after 6pm, Saturday mornings…",
+      "submitCta": "Send my visit request →",
+      "sending": "Sending…",
+      "noPaymentNote": "No payment is requested now. We'll call you back to set the date.",
+      "errorMsg": "Something went wrong while sending. Try again, or contact us if the problem persists."
     }
   }
 }

@@ -19,7 +19,7 @@ const emptyConfig: Config = {
   shirtFabric: "", shirtFit: "", shirtCollar: "", shirtCuff: "",
   height: "", weight: "", jacketSize: "", waistSize: "", neckSize: "", sleeveLength: "",
   hasTapeMeasure: "", shippingAddress: "", shippingCity: "", shippingZip: "",
-  firstName: "", lastName: "", email: "", message: "", referredBy: "", promoCode: "",
+  firstName: "", lastName: "", email: "", phone: "", visitPlace: "", availability: "", message: "", referredBy: "", promoCode: "",
 };
 
 function rowValue(rows: [string, string][], label: string): string | undefined {
@@ -60,20 +60,14 @@ describe("buildSummaryRows", () => {
   it("marks a custom color choice clearly, without a broken family/shade lookup", () => {
     const config: Config = { ...emptyConfig, type: "blazer", colorType: "custom" };
     const rows = buildSummaryRows(config);
-    expect(rowValue(rows, "Couleur / Motif")).toBe("À définir au rendez-vous (sur mesure)");
+    expect(rowValue(rows, "Couleur / Motif")).toBe("À définir lors de la visite (sur mesure)");
   });
 
-  it("the displayed deposit always matches the real Stripe charge (pricing.ts), never a hardcoded string", () => {
-    const rows = buildSummaryRows({ ...emptyConfig, type: "suit" });
-    // Regression guard for the incident where the UI said "150 €" while
-    // Stripe actually charged a leftover test value.
-    expect(rowValue(rows, "Acompte à régler")).toMatch(/^\d+ €$/);
-  });
-
-  it("flags the offered shirt on the suit order and shows the single 699 € price with the 150 € deposit", () => {
+  it("flags the offered shirt on the suit order and shows the single 699 € price, with no online deposit", () => {
     const rows = buildSummaryRows({ ...emptyConfig, type: "suit" });
     expect(rowValue(rows, "Chemise offerte")).toContain("1 chemise sur mesure");
     expect(rowValue(rows, "Prix")).toBe("699 €");
-    expect(rowValue(rows, "Acompte à régler")).toBe("150 €");
+    expect(rowValue(rows, "Acompte à régler")).toBeUndefined();
+    expect(rowValue(rows, "Délai")).toBe("4 semaines");
   });
 });

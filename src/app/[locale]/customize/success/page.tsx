@@ -17,6 +17,9 @@ function SuccessContent() {
   // (see sly-crm's POST /api/gift-cards/:code/redeem) — no Stripe session
   // exists for a gift redemption, so orderId is the correlation key instead.
   const isGift = searchParams.get("gift") === "1";
+  // Set by the visit request (StepVisit): no payment, no Stripe session — the
+  // request was emailed to the team, who call back to fix the date.
+  const isVisit = searchParams.get("visit") === "1";
   const giftOrderId = searchParams.get("orderId");
   const [status, setStatus] = useState<"loading" | "booking" | "done" | "error">(isGift ? "booking" : "loading");
   const [amount, setAmount] = useState<number | null>(null);
@@ -32,6 +35,16 @@ function SuccessContent() {
   });
 
   useEffect(() => {
+    if (!isVisit) return;
+    // The request is sent — nothing left to resume.
+    localStorage.removeItem("sly_config");
+    localStorage.removeItem("sly_customize_step");
+    localStorage.removeItem("sly_customize_max_step");
+    localStorage.removeItem("sly_customize_saved_at");
+  }, [isVisit]);
+
+  useEffect(() => {
+    if (isVisit) return;
     if (isGift) return; // already set to "booking" above — nothing to verify with Stripe
     if (!sessionId) return; // no session_id: render falls through to the error view below directly
 
@@ -112,6 +125,24 @@ function SuccessContent() {
     window.addEventListener("message", onMessage);
     return () => window.removeEventListener("message", onMessage);
   }, [status, booked, amount, sessionId, config, isGift, giftOrderId]);
+
+  if (isVisit) {
+    return (
+      <div className="min-h-screen flex items-center justify-center px-6">
+        <div className="max-w-md text-center">
+          <div className="w-12 h-12 bg-choco mx-auto mb-8 flex items-center justify-center">
+            <span className="text-white text-xl">✓</span>
+          </div>
+          <h1 className="font-brand text-3xl text-ink mb-4">{t("visitTitle")}</h1>
+          <p className="text-sm text-muted font-light leading-relaxed mb-4">{t("visitBody")}</p>
+          <p className="text-sm text-muted font-light leading-relaxed mb-8">{t("visitNext")}</p>
+          <Link href="/" className="text-sm text-ink border-b border-ink pb-1 hover:text-choco hover:border-choco transition-colors">
+            {t("backHome")}
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
   if (!isGift && sessionId && status === "loading") {
     return (

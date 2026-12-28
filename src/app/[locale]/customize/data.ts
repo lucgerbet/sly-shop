@@ -399,6 +399,9 @@ export type Config = {
   firstName: string;
   lastName: string;
   email: string;
+  phone: string;
+  visitPlace: string;
+  availability: string;
   message: string;
   referredBy: string;
   promoCode: string;
@@ -418,7 +421,7 @@ export type StepKey =
   | "occasion" | "type" | "jacketCut" | "closure" | "jacketButtons" | "lining" | "lapel" | "jacketPocket" | "monogram"
   | "color" | "contact" | "jacketContact" | "trouserCut" | "waistband" | "trouserButtons" | "pleats" | "hem"
   | "shirtColor" | "shirtFit" | "shirtCollar" | "shirtCuff" | "shirtMonogram"
-  | "sizing" | "recap" | "payment" | "summary";
+  | "recap" | "summary" | "visit";
 
 // Display labels (French default + per-locale via Configurator.stepLabels /
 // Configurator.phases) live in the messages catalogs, resolved in StepBar —
@@ -436,8 +439,7 @@ export const PHASES: { id: string; keys: StepKey[] }[] = [
   { id: "veste", keys: ["jacketCut", "closure", "jacketButtons", "jacketContact", "lining", "lapel", "jacketPocket", "monogram"] },
   { id: "pantalon", keys: ["trouserCut", "waistband", "trouserButtons", "pleats", "hem"] },
   { id: "chemise", keys: ["shirtFit", "shirtCollar", "shirtCuff", "shirtMonogram"] },
-  { id: "mesures", keys: ["sizing"] },
-  { id: "reservation", keys: ["recap", "summary", "payment"] },
+  { id: "reservation", keys: ["recap", "summary", "visit"] },
 ];
 
 export function buildSteps(type: string): StepDef[] {
@@ -445,14 +447,14 @@ export function buildSteps(type: string): StepDef[] {
     return [
       { key: "occasion" }, { key: "type" }, { key: "shirtColor" }, { key: "contact" },
       { key: "shirtFit" }, { key: "shirtCollar" }, { key: "shirtCuff" }, { key: "shirtMonogram" },
-      { key: "sizing" }, { key: "recap" }, { key: "summary" }, { key: "payment" },
+      { key: "recap" }, { key: "summary" }, { key: "visit" },
     ];
   }
   if (type === "trousers") {
     return [
       { key: "occasion" }, { key: "type" }, { key: "color" }, { key: "contact" },
       { key: "trouserCut" }, { key: "waistband" }, { key: "trouserButtons" }, { key: "pleats" }, { key: "hem" },
-      { key: "sizing" }, { key: "recap" }, { key: "summary" }, { key: "payment" },
+      { key: "recap" }, { key: "summary" }, { key: "visit" },
     ];
   }
   // Email capture sits right before "lining" here (not right after "color"
@@ -472,6 +474,6 @@ export function buildSteps(type: string): StepDef[] {
     steps.push({ key: "pleats" });
     steps.push({ key: "hem" });
   }
-  steps.push({ key: "sizing" }, { key: "recap" }, { key: "summary" }, { key: "payment" });
+  steps.push({ key: "recap" }, { key: "summary" }, { key: "visit" });
   return steps;
 }
