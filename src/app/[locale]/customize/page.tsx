@@ -598,9 +598,10 @@ function StepLapel({ config, set }: { config: Config; set: (k: keyof Config, v: 
 
 // Highlights, directly on the photo, the one detail that tells a notch lapel
 // from a peak lapel. Coordinates are in the photo's own 750×1000 space.
-const LAPEL_HIGHLIGHTS: Record<string, { cx: number; cy: number; rx: number; ry: number; pillY: number }> = {
-  notch: { cx: 505, cy: 215, rx: 95, ry: 80, pillY: 318 },
-  peak: { cx: 585, cy: 195, rx: 100, ry: 85, pillY: 300 },
+const LAPEL_HIGHLIGHTS: Record<string, { cx: number; cy: number; rx: number; ry: number; pillY: number; edge: string }> = {
+  // edge = the detail itself, traced in bright colour (dark cloth hides it otherwise)
+  notch: { cx: 528, cy: 240, rx: 90, ry: 72, pillY: 335, edge: "493,238 546,208 563,272 440,470 300,700 185,900" },
+  peak: { cx: 595, cy: 215, rx: 95, ry: 70, pillY: 315, edge: "553,209 640,187 560,330 470,470 330,720" },
 };
 
 function LapelHighlight({ id, label }: { id: string; label: string }) {
@@ -609,7 +610,8 @@ function LapelHighlight({ id, label }: { id: string; label: string }) {
   const pillW = 40 + label.length * 20;
   return (
     <svg viewBox="0 0 750 1000" preserveAspectRatio="xMidYMin slice" className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
-      <ellipse cx={h.cx} cy={h.cy} rx={h.rx} ry={h.ry} fill="rgba(255,255,255,0.10)" stroke="#fff" strokeWidth="5" strokeDasharray="14 9" />
+      <ellipse cx={h.cx} cy={h.cy} rx={h.rx} ry={h.ry} fill="rgba(255,255,255,0.08)" stroke="#fff" strokeWidth="5" strokeDasharray="14 9" />
+      <polyline points={h.edge} fill="none" stroke="#f2c76e" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
       <line x1={h.cx} y1={h.cy + h.ry} x2={h.cx} y2={h.pillY} stroke="#fff" strokeWidth="4" />
       <rect x={h.cx - pillW / 2} y={h.pillY} width={pillW} height="56" rx="8" fill="#fff" />
       <text x={h.cx} y={h.pillY + 38} textAnchor="middle" fontSize="30" fontWeight="600" fill="#1a1a1a">{label}</text>
@@ -756,9 +758,7 @@ function HemHighlight({ id, label }: { id: string; label: string }) {
   const cx = r.x + r.w / 2;
   return (
     <svg viewBox="0 0 750 1000" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
-      <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="6" fill="rgba(255,255,255,0.12)" stroke="#fff" strokeWidth="5" strokeDasharray="14 9" />
-      {/* contrast outline so the frame reads on the white background too */}
-      <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="6" fill="none" stroke="#b08a5a" strokeWidth="2" />
+      <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="6" fill="rgba(176,138,90,0.14)" stroke="#b08a5a" strokeWidth="6" strokeDasharray="16 10" />
       <rect x={cx - pillW / 2} y="560" width={pillW} height="56" rx="8" fill="#fff" stroke="#b08a5a" strokeWidth="2" />
       <text x={cx} y="598" textAnchor="middle" fontSize="30" fontWeight="600" fill="#1a1a1a">{label}</text>
       <line x1={cx} y1="616" x2={cx} y2={r.y} stroke="#b08a5a" strokeWidth="4" />
