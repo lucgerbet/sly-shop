@@ -445,11 +445,6 @@
         }
       },
       "patterns": {
-        "checks": {
-          "label": "Carreaux",
-          "sub": "Glen plaid, Prince de Galles, Windowpane…",
-          "detail": "Discrets ou affirmés, les carreaux donnent du caractère sans forcer le trait."
-        },
         "stripes": {
           "label": "Rayures",
           "sub": "Chalk stripe, Pinstripe, Bandes tennis…",

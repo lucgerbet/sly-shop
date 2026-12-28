@@ -1246,9 +1246,11 @@ function CustomizeInner() {
       const trouserCut = TROUSER_CUTS.some((c) => c.id === rest.trouserCut) ? rest.trouserCut : "";
       // And the old lapel widths (8,5 / 9,5 cm): the options are now 10 / 11 / 12 cm.
       const lapelWidth = LAPEL_WIDTHS.some((w) => w.id === rest.lapelWidth) ? rest.lapelWidth : "";
+      // And the removed "checks" pattern.
+      const pattern = !rest.pattern || PATTERNS.some((p) => p.id === rest.pattern) ? rest.pattern : "";
       // Drafts saved before the visit-request model lack the new contact fields.
       setConfig({
-        ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, type: "suit",
+        ...rest, occasion, jacketCut, lining, trouserCut, lapelWidth, pattern, type: "suit",
         phone: rest.phone ?? "", visitPlace: rest.visitPlace ?? "", availability: rest.availability ?? "",
       });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);

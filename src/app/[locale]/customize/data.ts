@@ -280,7 +280,6 @@ export const COLOR_FAMILIES: { id: string; label: string; hex: string; shades: {
 ];
 
 export const PATTERNS = [
-  { id: "checks", label: "Carreaux", sub: "Glen plaid, Prince de Galles, Windowpane…", detail: "Discrets ou affirmés, les carreaux donnent du caractère sans forcer le trait." },
   { id: "stripes", label: "Rayures", sub: "Chalk stripe, Pinstripe, Bandes tennis…", detail: "Les rayures allongent la silhouette. Un classique du costume anglais et italien." },
   { id: "exotic", label: "Motifs exotiques", sub: "Chevron (Herringbone), Houndstooth, Birdseye, Madras…", detail: "Pour les connaisseurs qui veulent se démarquer avec subtilité." },
 ];

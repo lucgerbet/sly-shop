@@ -445,11 +445,6 @@
         }
       },
       "patterns": {
-        "checks": {
-          "label": "Checks",
-          "sub": "Glen plaid, Prince of Wales, Windowpane…",
-          "detail": "Subtle or bold, checks give character without overdoing it."
-        },
         "stripes": {
           "label": "Stripes",
           "sub": "Chalk stripe, Pinstripe, Tennis stripe…",
