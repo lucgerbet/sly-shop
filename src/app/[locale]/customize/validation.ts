@@ -27,7 +27,7 @@ export function isStepValid(key: StepKey, config: Config): boolean {
     case "contact": case "jacketContact":
       return !!config.firstName && !!config.lastName && EMAIL_RE.test(config.email);
     case "trouserCut": return !!config.trouserCut;
-    case "waistband": return !!config.waistband && !!config.waistbandWidth;
+    case "waistband": return !!config.waistband;
     case "trouserButtons": return !!config.trouserButtons;
     case "pleats": return !!config.pleats;
     case "hem": return !!config.hem;

@@ -7,7 +7,7 @@ const emptyConfig: Config = {
   monogram: false, monogramPlacement: "", monogramInitials: "", monogramColor: "",
   colorType: "", colorFamily: "", color: "", pattern: "",
   jacketButtons: "", lapel: "", lapelWidth: "", jacketPocket: "",
-  trouserCut: "", waistband: "", waistbandWidth: "", trouserButtons: "", pleats: "", hem: "", trouserLining: "",
+  trouserCut: "", waistband: "", trouserButtons: "", pleats: "", hem: "", trouserLining: "",
   shirtFabric: "", shirtFit: "", shirtCollar: "", shirtCuff: "",
   height: "", weight: "", jacketSize: "", waistSize: "", neckSize: "", sleeveLength: "",
   hasTapeMeasure: "", shippingAddress: "", shippingCity: "", shippingZip: "",
@@ -83,9 +83,9 @@ describe("isStepValid — visit step", () => {
 });
 
 describe("isStepValid — simple required-field steps", () => {
-  it("waistband needs both the style and a width", () => {
-    expect(isStepValid("waistband", { ...emptyConfig, waistband: "standard" })).toBe(false);
-    expect(isStepValid("waistband", { ...emptyConfig, waistband: "standard", waistbandWidth: "3,5 cm" })).toBe(true);
+  it("waistband needs a style", () => {
+    expect(isStepValid("waistband", emptyConfig)).toBe(false);
+    expect(isStepValid("waistband", { ...emptyConfig, waistband: "standard" })).toBe(true);
   });
 
   it("lapel needs both the style and a width", () => {

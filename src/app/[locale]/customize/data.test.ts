@@ -29,7 +29,7 @@ describe("buildSteps", () => {
     expect(trouserStart).toBe(jacketEnd + 1);
     expect(keys).toEqual([
       "occasion", "type", "color", "jacketCut", "closure", "jacketButtons", "jacketContact", "lining", "lapel", "jacketPocket", "monogram",
-      "trouserCut", "waistband", "trouserButtons", "pleats", "hem",
+      "trouserCut", "waistband", "pleats", "hem",
       "recap", "summary", "visit",
     ]);
   });

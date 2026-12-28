@@ -254,7 +254,39 @@
       "title": "Revers",
       "subtitle": "La forme du revers change le caractère de la veste.",
       "widthLabel": "Largeur du revers",
-      "photoAlt": "{label}, {width}"
+      "photoAlt": "{label}",
+      "highlight": {
+        "notch": "Encoche",
+        "peak": "Pointe"
+      },
+      "widthHint": "Schéma de la veste vue de face : plus le revers est large, plus la veste a de présence.",
+      "recommended": "Recommandé",
+      "compareRows": [
+        {
+          "label": "Silhouette",
+          "values": [
+            "Élancée, épaules resserrées",
+            "Équilibrée, proportions naturelles",
+            "Carrure accentuée, épaules visuellement élargies"
+          ]
+        },
+        {
+          "label": "Allure",
+          "values": [
+            "Fine et discrète, très contemporaine",
+            "Intemporelle, convient à tout",
+            "Affirmée, style « power suit »"
+          ]
+        },
+        {
+          "label": "Idéal si",
+          "values": [
+            "Vous avez un gabarit fin ou moyen",
+            "Toutes morphologies, tous usages",
+            "Vous êtes grand, de forte carrure, ou aimez en imposer"
+          ]
+        }
+      ]
     },
     "trouserButtons": {
       "title": "Boutons du pantalon",
@@ -264,7 +296,6 @@
     "waistband": {
       "title": "Ceinture du pantalon",
       "subtitle": "Le type de fermeture de la ceinture change l'allure et le confort du pantalon.",
-      "widthLabel": "Largeur de la ceinture",
       "photoAlt": "Ceinture {label}"
     },
     "pleats": {
@@ -275,7 +306,11 @@
     "hem": {
       "title": "Bas du pantalon",
       "subtitle": "La finition du bas de jambe change l'allure et le tombé du pantalon.",
-      "photoAlt": "Bas du pantalon, {label}"
+      "photoAlt": "Bas du pantalon, {label}",
+      "highlight": {
+        "plain": "Bas droit, sans revers",
+        "turnup4": "Revers de 4 cm"
+      }
     },
     "summary": {
       "title": "Votre résumé",
@@ -310,19 +345,19 @@
       "titleSuffix": "configuré votre {piece}.",
       "titleFallback": "costume",
       "quote": "SLY vient de 山龙隐 (Shān Lóng Yǐn), le dragon caché dans la montagne. Ce configurateur n'est qu'un premier pas : il nous permet de comprendre votre vision avant de venir vous voir.",
-      "paragraph2Prefix": "C'est ensemble, lors de notre visite, que vous choisirez le",
-      "paragraph2Fabric": "tissu",
-      "paragraph2Mid": "(laine, lin, coton, cachemire…), les",
-      "paragraph2Buttons": "boutons",
-      "paragraph2Suffix": ", les détails de finition, et que nous prendrons vos mesures.",
+      "paragraph2Prefix": "Lors de notre visite, nous validons ensemble, en physique, vos",
+      "paragraph2Fabric": "présélections",
+      "paragraph2Mid": "(tissu, boutons, style). C'est aussi là que vous choisirez la",
+      "paragraph2Buttons": "doublure intérieure",
+      "paragraph2Suffix": ", et que nous prendrons vos mesures.",
       "paragraph3Prefix": "À l'étape suivante,",
       "paragraph3Strong": "indiquez-nous où et quand",
       "paragraph3Suffix": "venir vous voir, chez vous ou à votre bureau. Nous vous rappelons pour fixer la date.",
       "expectTitle": "Ce qui vous attend lors de la visite",
-      "expect1": "Choix du tissu et de la matière",
-      "expect2": "Sélection des boutons et garnitures",
+      "expect1": "Validation en physique de vos présélections (tissu, boutons, style)",
+      "expect2": "Choix de la doublure intérieure",
       "expect3": "Prise de mesures sur place",
-      "expect4": "Validation finale du style et des détails"
+      "expect4": "Validation finale des détails"
     },
     "priceBar": {
       "included": "tout inclus : déplacement, production, livraison",
@@ -482,11 +517,6 @@
           "label": "Sans pli",
           "sub": "Devant plat (flat front).",
           "detail": "Le pantalon tombe droit contre la jambe. Allure nette, moderne et polyvalente."
-        },
-        "single": {
-          "label": "Pli simple",
-          "sub": "Un pli par jambe.",
-          "detail": "Un pli qui s'ouvre vers la couture latérale. Plus d'aisance à la taille et de confort assis."
         },
         "double": {
           "label": "Double pli",
@@ -701,7 +731,7 @@
       "monogramThread": "fil",
       "jacketCut": "Coupe de veste",
       "closure": "Fermeture",
-      "jacketButtons": "Boutons veste",
+      "jacketButtons": "Boutons (veste et pantalon)",
       "lining": "Doublure",
       "lapel": "Revers",
       "trouserCut": "Coupe du pantalon",

@@ -9,7 +9,7 @@ import {
   OCCASIONS, TYPES, TROUSER_CUTS, JACKET_CUT_TO_TROUSER_CUT, JACKET_CUTS,
   WAISTBANDS, WAIST_SIZES, PLEATS, HEMS, CLOSURES, LININGS,
   MONOGRAM_PLACEMENTS, MONOGRAM_COLORS, BUTTON_MATERIALS,
-  LAPELS, LAPEL_WIDTHS, WAISTBAND_WIDTHS, JACKET_POCKETS,
+  LAPELS, LAPEL_WIDTHS, JACKET_POCKETS,
   SHIRT_FABRICS, SHIRT_FITS, SHIRT_COLLARS, SHIRT_CUFFS, SHIRT_MONOGRAM_PLACEMENTS,
   PHASES, buildSteps,
   type Config, type StepKey, type StepDef, type ProductType,
@@ -534,10 +534,8 @@ function StepLapel({ config, set }: { config: Config; set: (k: keyof Config, v: 
             <button key={l.id} onClick={() => set("lapel", l.id)}
               className={`text-left border transition-colors flex flex-col overflow-hidden ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
               <div className="relative w-full aspect-[3/4] bg-offwhite shrink-0">
-                <Image src={l.photo} alt={t("photoAlt", { label: l.label, width: l.widthLabel })} fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 50vw" />
-                <span className="absolute bottom-3 left-3 z-10 text-[9px] uppercase tracking-[0.2em] px-2 py-1 rounded-sm bg-ink/80 text-white">
-                  {l.widthLabel}
-                </span>
+                <Image src={l.photo} alt={t("photoAlt", { label: l.label })} fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 50vw" />
+                <LapelHighlight id={l.id} label={t(`highlight.${l.id}`)} />
               </div>
               <div className="p-6 flex flex-col">
                 <p className={`font-brand text-2xl mb-2 ${selected ? "text-white" : "text-ink"}`}>{l.label}</p>
@@ -550,21 +548,92 @@ function StepLapel({ config, set }: { config: Config; set: (k: keyof Config, v: 
       </div>
 
       <div className="mt-10">
-        <label className="text-[11px] uppercase tracking-[0.2em] text-muted mb-3 block">{t("widthLabel")}</label>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <label className="text-[11px] uppercase tracking-[0.2em] text-muted mb-1 block">{t("widthLabel")}</label>
+        <p className="text-sm text-muted font-light mb-4">{t("widthHint")}</p>
+        <div className="grid grid-cols-3 gap-3 sm:gap-4">
           {lapelWidths.map((w) => {
             const selected = config.lapelWidth === w.id;
             return (
               <button key={w.id} onClick={() => set("lapelWidth", w.id)}
-                className={`text-left p-6 border transition-colors flex flex-col ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
-                <p className={`font-brand text-2xl mb-2 ${selected ? "text-white" : "text-ink"}`}>{w.label}</p>
-                <p className={`text-xs font-light leading-relaxed ${selected ? "text-white/80" : "text-muted"}`}>{w.sub}</p>
+                className={`text-left p-4 sm:p-5 border transition-colors flex flex-col ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink text-ink"}`}>
+                <LapelWidthDiagram cm={Number(w.id)} />
+                <p className="font-brand text-2xl mt-3">{w.label}</p>
+                {w.id === "11" && (
+                  <span className={`mt-1 self-start text-[9px] uppercase tracking-[0.2em] px-2 py-1 rounded-sm ${selected ? "bg-white/20 text-white" : "bg-choco text-white"}`}>
+                    {t("recommended")}
+                  </span>
+                )}
               </button>
             );
           })}
         </div>
+
+        {/* Side-by-side: what each width changes */}
+        <div className="mt-6 border border-border bg-white overflow-x-auto">
+          <table className="w-full text-left text-sm min-w-[520px]">
+            <thead>
+              <tr className="border-b border-border">
+                <th className="p-4 w-[22%]"></th>
+                {lapelWidths.map((w) => (
+                  <th key={w.id} className={`p-4 font-brand text-xl font-normal ${config.lapelWidth === w.id ? "bg-offwhite text-choco" : "text-ink"}`}>{w.label}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {(t.raw("compareRows") as { label: string; values: string[] }[]).map((row) => (
+                <tr key={row.label} className="border-b border-border last:border-b-0 align-top">
+                  <th className="p-4 text-[11px] uppercase tracking-[0.15em] text-muted font-normal">{row.label}</th>
+                  {row.values.map((v, i) => (
+                    <td key={i} className={`p-4 font-light leading-relaxed text-muted ${config.lapelWidth === lapelWidths[i]?.id ? "bg-offwhite text-ink" : ""}`}>{v}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
+  );
+}
+
+// Highlights, directly on the photo, the one detail that tells a notch lapel
+// from a peak lapel. Coordinates are in the photo's own 750×1000 space.
+const LAPEL_HIGHLIGHTS: Record<string, { cx: number; cy: number; rx: number; ry: number; pillY: number }> = {
+  notch: { cx: 505, cy: 215, rx: 95, ry: 80, pillY: 318 },
+  peak: { cx: 585, cy: 195, rx: 100, ry: 85, pillY: 300 },
+};
+
+function LapelHighlight({ id, label }: { id: string; label: string }) {
+  const h = LAPEL_HIGHLIGHTS[id];
+  if (!h) return null;
+  const pillW = 40 + label.length * 20;
+  return (
+    <svg viewBox="0 0 750 1000" preserveAspectRatio="xMidYMin slice" className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
+      <ellipse cx={h.cx} cy={h.cy} rx={h.rx} ry={h.ry} fill="rgba(255,255,255,0.10)" stroke="#fff" strokeWidth="5" strokeDasharray="14 9" />
+      <line x1={h.cx} y1={h.cy + h.ry} x2={h.cx} y2={h.pillY} stroke="#fff" strokeWidth="4" />
+      <rect x={h.cx - pillW / 2} y={h.pillY} width={pillW} height="56" rx="8" fill="#fff" />
+      <text x={h.cx} y={h.pillY + 38} textAnchor="middle" fontSize="30" fontWeight="600" fill="#1a1a1a">{label}</text>
+    </svg>
+  );
+}
+
+// Schematic jacket front: the lapel is drawn at a proportionally exaggerated
+// width so the 10 / 11 / 12 cm difference is readable at a glance.
+function LapelWidthDiagram({ cm }: { cm: number }) {
+  const w = 40 + (cm - 10) * 11; // 40 / 51 / 62 px
+  const left = `M84 24 L${84 - w} 50 L${100 - w * 0.18} 132 L100 132 Z`;
+  const right = `M116 24 L${116 + w} 50 L${100 + w * 0.18} 132 L100 132 Z`;
+  return (
+    <svg viewBox="0 0 200 190" className="w-full h-auto" aria-hidden="true">
+      <path d="M26 44 L84 20 L100 40 L116 20 L174 44 L182 186 L18 186 Z" fill="none" stroke="currentColor" strokeOpacity="0.35" strokeWidth="2" />
+      <path d="M84 20 L100 132 L116 20" fill="none" stroke="currentColor" strokeOpacity="0.35" strokeWidth="2" />
+      <path d={left} fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
+      <path d={right} fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
+      <line x1={84 - w} y1="164" x2="84" y2="164" stroke="currentColor" strokeWidth="2" />
+      <line x1={84 - w} y1="158" x2={84 - w} y2="170" stroke="currentColor" strokeWidth="2" />
+      <line x1="84" y1="158" x2="84" y2="170" stroke="currentColor" strokeWidth="2" />
+      <text x={84 - w / 2} y="184" textAnchor="middle" fontSize="15" fill="currentColor">{cm} cm</text>
+    </svg>
   );
 }
 
@@ -630,9 +699,6 @@ function StepWaistband({ config, set }: { config: Config; set: (k: keyof Config,
               className={`text-left border transition-colors flex flex-col overflow-hidden ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
               <div className="relative w-full h-64 md:h-72 bg-offwhite shrink-0">
                 <Image src={w.photo} alt={t("photoAlt", { label: w.label })} fill className="object-cover object-[center_22%]" sizes="(max-width: 640px) 100vw, 50vw" />
-                <span className="absolute bottom-3 left-3 z-10 text-[9px] uppercase tracking-[0.2em] px-2 py-1 rounded-sm bg-ink/80 text-white">
-                  {w.widthLabel}
-                </span>
               </div>
               <div className="p-6 flex flex-col">
                 <p className={`font-brand text-2xl mb-2 ${selected ? "text-white" : "text-ink"}`}>{w.label}</p>
@@ -642,18 +708,6 @@ function StepWaistband({ config, set }: { config: Config; set: (k: keyof Config,
             </button>
           );
         })}
-      </div>
-
-      <div className="mt-10">
-        <label className="text-[11px] uppercase tracking-[0.2em] text-muted mb-3 block">{t("widthLabel")}</label>
-        <div className="grid grid-cols-3 gap-2 max-w-sm">
-          {WAISTBAND_WIDTHS.map((w) => (
-            <button key={w} onClick={() => set("waistbandWidth", w)}
-              className={`py-3 text-sm border transition-colors ${config.waistbandWidth === w ? "border-choco bg-choco text-white" : "border-border hover:border-ink text-ink"}`}>
-              {w}
-            </button>
-          ))}
-        </div>
       </div>
     </div>
   );
@@ -688,6 +742,30 @@ function StepPleats({ config, set }: { config: Config; set: (k: keyof Config, v:
   );
 }
 
+// Dashed frame on the part of the photo that differs between the two hems
+// (coordinates in the photo's own 750×1000 space).
+const HEM_HIGHLIGHTS: Record<string, { x: number; y: number; w: number; h: number; cuff?: boolean }> = {
+  plain: { x: 165, y: 790, w: 425, h: 140 },
+  turnup4: { x: 165, y: 722, w: 420, h: 200, cuff: true },
+};
+
+function HemHighlight({ id, label }: { id: string; label: string }) {
+  const r = HEM_HIGHLIGHTS[id];
+  if (!r) return null;
+  const pillW = 40 + label.length * 20;
+  const cx = r.x + r.w / 2;
+  return (
+    <svg viewBox="0 0 750 1000" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
+      <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="6" fill="rgba(255,255,255,0.12)" stroke="#fff" strokeWidth="5" strokeDasharray="14 9" />
+      {/* contrast outline so the frame reads on the white background too */}
+      <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="6" fill="none" stroke="#b08a5a" strokeWidth="2" />
+      <rect x={cx - pillW / 2} y="560" width={pillW} height="56" rx="8" fill="#fff" stroke="#b08a5a" strokeWidth="2" />
+      <text x={cx} y="598" textAnchor="middle" fontSize="30" fontWeight="600" fill="#1a1a1a">{label}</text>
+      <line x1={cx} y1="616" x2={cx} y2={r.y} stroke="#b08a5a" strokeWidth="4" />
+    </svg>
+  );
+}
+
 function StepHem({ config, set }: { config: Config; set: (k: keyof Config, v: string | boolean) => void }) {
   const t = useTranslations("Configurator.hem");
   const hems = useLocalizedOptions("hems", HEMS);
@@ -703,6 +781,7 @@ function StepHem({ config, set }: { config: Config; set: (k: keyof Config, v: st
               className={`text-left border transition-colors flex flex-col overflow-hidden ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
               <div className="relative w-full aspect-[3/4] bg-offwhite shrink-0">
                 <Image src={h.photo} alt={t("photoAlt", { label: h.label })} fill className="object-cover" sizes="(max-width: 640px) 100vw, 50vw" />
+                <HemHighlight id={h.id} label={t(`highlight.${h.id}`)} />
               </div>
               <div className="p-6 flex flex-col">
                 <p className={`font-brand text-2xl mb-2 ${selected ? "text-white" : "text-ink"}`}>{h.label}</p>
@@ -1188,7 +1267,7 @@ function CustomizeInner() {
     monogram: false, monogramPlacement: "", monogramInitials: "", monogramColor: "",
     colorType: "", colorFamily: "", color: "", pattern: "",
     jacketButtons: "", lapel: "", lapelWidth: "", jacketPocket: "",
-    trouserCut: "", waistband: "", waistbandWidth: "", trouserButtons: "", pleats: "", hem: "",
+    trouserCut: "", waistband: "", trouserButtons: "", pleats: "", hem: "",
     // No longer an explicit step — every trouser order always gets the full lining.
     trouserLining: "full",
     shirtFabric: "", shirtFit: "", shirtCollar: "", shirtCuff: "",
@@ -1216,6 +1295,8 @@ function CustomizeInner() {
       const lining = LININGS.some((l) => l.id === rest.lining) ? rest.lining : "";
       // And the removed "1 button" closure.
       const closure = CLOSURES.some((c) => c.id === rest.closure) ? rest.closure : "";
+      // And the removed "single pleat" option.
+      const pleats = PLEATS.some((x) => x.id === rest.pleats) ? rest.pleats : "";
       // And the removed "slim" trouser cut.
       const trouserCut = TROUSER_CUTS.some((c) => c.id === rest.trouserCut) ? rest.trouserCut : "";
       // And the old lapel widths (8,5 / 9,5 cm): the options are now 10 / 11 / 12 cm.
@@ -1225,7 +1306,7 @@ function CustomizeInner() {
       const colorType = rest.colorType === "pattern" ? "solid" : rest.colorType;
       // Drafts saved before the visit-request model lack the new contact fields.
       setConfig({
-        ...rest, occasion, closure, jacketCut, lining, trouserCut, lapelWidth, pattern, colorType, type: "suit",
+        ...rest, occasion, closure, pleats, jacketCut, lining, trouserCut, lapelWidth, pattern, colorType, type: "suit",
         phone: rest.phone ?? "", visitPlace: rest.visitPlace ?? "", availability: rest.availability ?? "",
       });
       setStep(draft.step > 3 ? draft.step - shift : draft.step);

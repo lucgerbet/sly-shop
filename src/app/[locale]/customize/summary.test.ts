@@ -15,7 +15,7 @@ const emptyConfig: Config = {
   monogram: false, monogramPlacement: "", monogramInitials: "", monogramColor: "",
   colorType: "", colorFamily: "", color: "", pattern: "",
   jacketButtons: "", lapel: "", lapelWidth: "", jacketPocket: "",
-  trouserCut: "", waistband: "", waistbandWidth: "", trouserButtons: "", pleats: "", hem: "", trouserLining: "",
+  trouserCut: "", waistband: "", trouserButtons: "", pleats: "", hem: "", trouserLining: "",
   shirtFabric: "", shirtFit: "", shirtCollar: "", shirtCuff: "",
   height: "", weight: "", jacketSize: "", waistSize: "", neckSize: "", sleeveLength: "",
   hasTapeMeasure: "", shippingAddress: "", shippingCity: "", shippingZip: "",
@@ -45,13 +45,13 @@ describe("buildSummaryRows", () => {
     const rows = buildSummaryRows(config);
     expect(rowValue(rows, "Occasion")).toBe("Business");
     expect(rowValue(rows, "Style de veste")).toBeUndefined();
-    expect(rowValue(rows, "Boutons veste")).toBe("Corne marron");
+    expect(rowValue(rows, "Boutons (veste et pantalon)")).toBe("Corne marron");
     expect(rowValue(rows, "Couleur / Motif")).toContain("Bleu");
     expect(rowValue(rows, "Couleur / Motif")).toContain("Navy");
   });
 
   it("only includes jacket rows for jacket-having pieces, and trouser rows for trouser-having pieces", () => {
-    const trousersOnly: Config = { ...emptyConfig, type: "trousers", trouserCut: "classic", waistband: "standard", waistbandWidth: "3,5 cm" };
+    const trousersOnly: Config = { ...emptyConfig, type: "trousers", trouserCut: "classic", waistband: "standard" };
     const rows = buildSummaryRows(trousersOnly);
     expect(rowValue(rows, "Style de veste")).toBeUndefined();
     expect(rowValue(rows, "Coupe du pantalon")).toBe("Classique");

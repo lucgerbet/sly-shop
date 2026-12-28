@@ -93,8 +93,8 @@ export function buildSummaryRows(config: Config, t: Translator): [string, string
       [t("summaryRows.trouserCut"), selectedTrouserCut ? opt("trouserCuts", selectedTrouserCut.id, "label") : "—"],
     ] as [string, string][] : []),
     ...(hasTrousers ? [
-      [t("summaryRows.waistband"), `${selectedWaistband ? opt("waistbands", selectedWaistband.id, "label") : "—"} · ${config.waistbandWidth || "—"}`],
-      [t("summaryRows.trouserButtons"), selectedTrouserButtons ? opt("buttonMaterials", selectedTrouserButtons.id, "label") : "—"],
+      [t("summaryRows.waistband"), selectedWaistband ? opt("waistbands", selectedWaistband.id, "label") : "—"],
+      ...(config.type === "suit" ? [] : [[t("summaryRows.trouserButtons"), selectedTrouserButtons ? opt("buttonMaterials", selectedTrouserButtons.id, "label") : "—"]] as [string, string][]),
       [t("summaryRows.pleats"), selectedPleats ? opt("pleats", selectedPleats.id, "label") : "—"],
       [t("summaryRows.hem"), selectedHem ? opt("hems", selectedHem.id, "label") : "—"],
       [t("summaryRows.trouserLining"), selectedTrouserLining ? opt("trouserLinings", selectedTrouserLining.id, "label") : "—"],

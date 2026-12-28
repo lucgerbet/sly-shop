@@ -79,7 +79,6 @@ export const WAISTBANDS = [
     sub: "Ceinture classique, bouton apparent.",
     detail: "Un montage simple et polyvalent, avec passants, prévu pour porter une ceinture.",
     photo: "/photos/waistbands/standard.jpg",
-    widthLabel: "3,5 cm",
   },
   {
     id: "double",
@@ -87,7 +86,6 @@ export const WAISTBANDS = [
     sub: "Boucles réglables des deux côtés.",
     detail: "Style d'inspiration militaire : deux boucles réglables sur les hanches et une façade continue, sans ceinture.",
     photo: "/photos/waistbands/double.jpg",
-    widthLabel: "5 cm",
   },
 ];
 
@@ -100,13 +98,6 @@ export const PLEATS = [
     sub: "Devant plat (flat front).",
     detail: "Le pantalon tombe droit contre la jambe. Allure nette, moderne et polyvalente.",
     photo: "/photos/pleats/none.jpg",
-  },
-  {
-    id: "single",
-    label: "Pli simple",
-    sub: "Un pli par jambe.",
-    detail: "Un pli qui s'ouvre vers la couture latérale. Plus d'aisance à la taille et de confort assis.",
-    photo: "/photos/pleats/single.jpg",
   },
   {
     id: "double",
@@ -298,8 +289,8 @@ export const BUTTON_MATERIALS = [
 ];
 
 export const LAPELS = [
-  { id: "notch", label: "Revers encoché", sub: "Notch, le revers classique.", detail: "La forme la plus polyvalente, avec une encoche nette entre le col et le revers. S'accorde à toutes les occasions.", photo: "/photos/lapels/notch-95.jpg", widthLabel: "10 cm" },
-  { id: "peak", label: "Revers en pointe", sub: "Peak, allure affirmée.", detail: "Un revers qui pointe vers le haut, plus formel et affirmé. Associé traditionnellement aux vestes croisées et aux tenues de cérémonie.", photo: "/photos/lapels/peak-11.jpg", widthLabel: "11 cm" },
+  { id: "notch", label: "Revers encoché", sub: "Notch, le revers classique.", detail: "La forme la plus polyvalente, avec une encoche nette entre le col et le revers. S'accorde à toutes les occasions.", photo: "/photos/lapels/notch-95.jpg" },
+  { id: "peak", label: "Revers en pointe", sub: "Peak, allure affirmée.", detail: "Un revers qui pointe vers le haut, plus formel et affirmé. Associé traditionnellement aux vestes croisées et aux tenues de cérémonie.", photo: "/photos/lapels/peak-11.jpg" },
 ];
 
 export const LAPEL_WIDTHS = [
@@ -307,8 +298,6 @@ export const LAPEL_WIDTHS = [
   { id: "11", label: "11 cm", sub: "Notre recommandation : assez de présence pour donner du caractère à la veste, sans jamais tomber dans l'excès." },
   { id: "12", label: "12 cm", sub: "Large et affirmé : le revers du power suit, pour une allure imposante qui capte immédiatement le regard." },
 ];
-
-export const WAISTBAND_WIDTHS = ["3,5 cm", "4 cm", "5 cm"];
 
 export const TROUSER_LININGS = [
   { id: "full", label: "Doublure complète", sub: "Jambe entièrement doublée.", detail: "Confort maximal et glissement parfait à l'enfilage. Idéal pour l'hiver et les tissus structurés." },
@@ -376,7 +365,6 @@ export type Config = {
   jacketPocket: string;
   trouserCut: string;
   waistband: string;
-  waistbandWidth: string;
   trouserButtons: string;
   pleats: string;
   hem: string;
@@ -469,7 +457,6 @@ export function buildSteps(type: string): StepDef[] {
   if (type === "suit") {
     steps.push({ key: "trouserCut" });
     steps.push({ key: "waistband" });
-    steps.push({ key: "trouserButtons" });
     steps.push({ key: "pleats" });
     steps.push({ key: "hem" });
   }

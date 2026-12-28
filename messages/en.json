@@ -254,7 +254,39 @@
       "title": "Lapel",
       "subtitle": "The lapel shape changes the jacket's character.",
       "widthLabel": "Lapel width",
-      "photoAlt": "{label}, {width}"
+      "photoAlt": "{label}",
+      "highlight": {
+        "notch": "Notch",
+        "peak": "Peak"
+      },
+      "widthHint": "Front view of the jacket: the wider the lapel, the more presence the jacket has.",
+      "recommended": "Recommended",
+      "compareRows": [
+        {
+          "label": "Silhouette",
+          "values": [
+            "Slender, narrower-looking shoulders",
+            "Balanced, natural proportions",
+            "Strong frame, visually broader shoulders"
+          ]
+        },
+        {
+          "label": "Look",
+          "values": [
+            "Slim and discreet, very contemporary",
+            "Timeless, suits everything",
+            "Bold, “power suit” style"
+          ]
+        },
+        {
+          "label": "Ideal if",
+          "values": [
+            "You have a slim or medium build",
+            "Every build, every use",
+            "You are tall, broad-shouldered, or like to make an impression"
+          ]
+        }
+      ]
     },
     "trouserButtons": {
       "title": "Trouser buttons",
@@ -264,7 +296,6 @@
     "waistband": {
       "title": "Waistband",
       "subtitle": "The waistband closure type changes the trousers' look and comfort.",
-      "widthLabel": "Waistband width",
       "photoAlt": "{label} waistband"
     },
     "pleats": {
@@ -275,7 +306,11 @@
     "hem": {
       "title": "Hem",
       "subtitle": "The leg-opening finish changes the trousers' look and drape.",
-      "photoAlt": "Hem, {label}"
+      "photoAlt": "Hem, {label}",
+      "highlight": {
+        "plain": "Straight hem, no cuff",
+        "turnup4": "4 cm turn-up"
+      }
     },
     "summary": {
       "title": "Your summary",
@@ -310,19 +345,19 @@
       "titleSuffix": "configuring your {piece}.",
       "titleFallback": "suit",
       "quote": "SLY comes from 山龙隐 (Shān Lóng Yǐn), the dragon hidden in the mountain. This configurator is only a first step: it lets us understand your vision before we come to see you.",
-      "paragraph2Prefix": "It's together, during our visit, that you'll choose the",
-      "paragraph2Fabric": "fabric",
-      "paragraph2Mid": "(wool, linen, cotton, cashmere…), the",
-      "paragraph2Buttons": "buttons",
-      "paragraph2Suffix": ", the finishing details, and that we'll take your measurements.",
+      "paragraph2Prefix": "During our visit, we validate your",
+      "paragraph2Fabric": "preselections",
+      "paragraph2Mid": "(fabric, buttons, style) together, in person. That is also where you'll choose the",
+      "paragraph2Buttons": "inner lining",
+      "paragraph2Suffix": ", and where we'll take your measurements.",
       "paragraph3Prefix": "In the next step,",
       "paragraph3Strong": "tell us where and when",
       "paragraph3Suffix": "to visit you, at home or at the office. We'll call you to set the date.",
       "expectTitle": "What to expect during the visit",
-      "expect1": "Choice of fabric and material",
-      "expect2": "Selection of buttons and trims",
+      "expect1": "In-person validation of your preselections (fabric, buttons, style)",
+      "expect2": "Choice of the inner lining",
       "expect3": "Measurements taken on the spot",
-      "expect4": "Final validation of style and details"
+      "expect4": "Final validation of the details"
     },
     "priceBar": {
       "included": "all-inclusive: travel, production, delivery",
@@ -482,11 +517,6 @@
           "label": "No pleats",
           "sub": "Flat front.",
           "detail": "The trousers fall straight against the leg. A clean, modern, versatile look."
-        },
-        "single": {
-          "label": "Single pleat",
-          "sub": "One pleat per leg.",
-          "detail": "A pleat that opens towards the side seam. More ease at the waist and comfort when sitting."
         },
         "double": {
           "label": "Double pleat",
@@ -701,7 +731,7 @@
       "monogramThread": "thread",
       "jacketCut": "Jacket cut",
       "closure": "Closure",
-      "jacketButtons": "Jacket buttons",
+      "jacketButtons": "Buttons (jacket and trousers)",
       "lining": "Lining",
       "lapel": "Lapel",
       "trouserCut": "Trouser cut",
