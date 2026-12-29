@@ -451,7 +451,7 @@ export function buildSteps(type: string): StepDef[] {
   const steps: StepDef[] = [
     { key: "occasion" }, { key: "type" }, { key: "color" },
     { key: "jacketCut" }, { key: "closure" }, { key: "jacketButtons" },
-    { key: "jacketContact" }, { key: "lining" }, { key: "lapel" }, { key: "jacketPocket" }, { key: "monogram" },
+    { key: "jacketContact" }, { key: "lining" }, { key: "lapel" }, { key: "monogram" },
   ];
   // A full two-piece suit also configures its trousers.
   if (type === "suit") {

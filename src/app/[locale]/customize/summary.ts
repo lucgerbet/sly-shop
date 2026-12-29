@@ -84,7 +84,6 @@ export function buildSummaryRows(config: Config, t: Translator): [string, string
       [t("summaryRows.jacketButtons"), selectedJacketButtons ? opt("buttonMaterials", selectedJacketButtons.id, "label") : "—"],
       [t("summaryRows.lining"), selectedLining ? opt("linings", selectedLining.id, "label") : "—"],
       [t("summaryRows.lapel"), `${selectedLapel ? opt("lapels", selectedLapel.id, "label") : "—"} · ${config.lapelWidth ? `${config.lapelWidth} cm` : "—"}`],
-      [t("summaryRows.jacketPocket"), selectedJacketPocket ? opt("jacketPockets", selectedJacketPocket.id, "label") : "—"],
       [t("summaryRows.monogram"), config.monogram
         ? `${config.monogramInitials} · ${selectedMonogramPlacement ? opt("monogramPlacements", selectedMonogramPlacement.id, "label") : ""} · ${monogramThread} ${selectedMonogramColor ? t(`options.monogramColors.${selectedMonogramColor.id}`) : ""}`
         : monogramNo],
