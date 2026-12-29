@@ -259,34 +259,13 @@
         "notch": "Encoche",
         "peak": "Pointe"
       },
-      "widthHint": "Schéma de la veste vue de face : plus le revers est large, plus la veste a de présence.",
+      "widthHint": "Plus le revers est large, plus la veste a de présence.",
       "recommended": "Recommandé",
-      "compareRows": [
-        {
-          "label": "Silhouette",
-          "values": [
-            "Élancée, épaules resserrées",
-            "Équilibrée, proportions naturelles",
-            "Carrure accentuée, épaules visuellement élargies"
-          ]
-        },
-        {
-          "label": "Allure",
-          "values": [
-            "Fine et discrète, très contemporaine",
-            "Intemporelle, convient à tout",
-            "Affirmée, style « power suit »"
-          ]
-        },
-        {
-          "label": "Idéal si",
-          "values": [
-            "Vous avez un gabarit fin ou moyen",
-            "Toutes morphologies, tous usages",
-            "Vous êtes grand, de forte carrure, ou aimez en imposer"
-          ]
-        }
-      ]
+      "widthShort": {
+        "10": "Fin, discret",
+        "11": "Équilibré",
+        "12": "Large, affirmé"
+      }
     },
     "trouserButtons": {
       "title": "Boutons du pantalon",
@@ -308,8 +287,8 @@
       "subtitle": "La finition du bas de jambe change l'allure et le tombé du pantalon.",
       "photoAlt": "Bas du pantalon, {label}",
       "highlight": {
-        "plain": "Bas droit, sans revers",
-        "turnup4": "Revers de 4 cm"
+        "plain": "Droit",
+        "turnup4": "4 cm"
       }
     },
     "summary": {

@@ -259,34 +259,13 @@
         "notch": "Notch",
         "peak": "Peak"
       },
-      "widthHint": "Front view of the jacket: the wider the lapel, the more presence the jacket has.",
+      "widthHint": "The wider the lapel, the more presence the jacket has.",
       "recommended": "Recommended",
-      "compareRows": [
-        {
-          "label": "Silhouette",
-          "values": [
-            "Slender, narrower-looking shoulders",
-            "Balanced, natural proportions",
-            "Strong frame, visually broader shoulders"
-          ]
-        },
-        {
-          "label": "Look",
-          "values": [
-            "Slim and discreet, very contemporary",
-            "Timeless, suits everything",
-            "Bold, “power suit” style"
-          ]
-        },
-        {
-          "label": "Ideal if",
-          "values": [
-            "You have a slim or medium build",
-            "Every build, every use",
-            "You are tall, broad-shouldered, or like to make an impression"
-          ]
-        }
-      ]
+      "widthShort": {
+        "10": "Slim, discreet",
+        "11": "Balanced",
+        "12": "Wide, bold"
+      }
     },
     "trouserButtons": {
       "title": "Trouser buttons",
@@ -308,8 +287,8 @@
       "subtitle": "The leg-opening finish changes the trousers' look and drape.",
       "photoAlt": "Hem, {label}",
       "highlight": {
-        "plain": "Straight hem, no cuff",
-        "turnup4": "4 cm turn-up"
+        "plain": "Straight",
+        "turnup4": "4 cm"
       }
     },
     "summary": {

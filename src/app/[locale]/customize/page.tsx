@@ -535,7 +535,7 @@ function StepLapel({ config, set }: { config: Config; set: (k: keyof Config, v: 
               className={`text-left border transition-colors flex flex-col overflow-hidden ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink"}`}>
               <div className="relative w-full aspect-[3/4] bg-offwhite shrink-0">
                 <Image src={l.photo} alt={t("photoAlt", { label: l.label })} fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 50vw" />
-                <LapelHighlight id={l.id} label={t(`highlight.${l.id}`)} />
+                <LapelZoom id={l.id} photo={l.photo} label={t(`highlight.${l.id}`)} />
               </div>
               <div className="p-6 flex flex-col">
                 <p className={`font-brand text-2xl mb-2 ${selected ? "text-white" : "text-ink"}`}>{l.label}</p>
@@ -558,6 +558,7 @@ function StepLapel({ config, set }: { config: Config; set: (k: keyof Config, v: 
                 className={`text-left p-4 sm:p-5 border transition-colors flex flex-col ${selected ? "border-choco bg-choco text-white" : "border-border bg-white hover:border-ink text-ink"}`}>
                 <LapelWidthDiagram cm={Number(w.id)} />
                 <p className="font-brand text-2xl mt-3">{w.label}</p>
+                <p className={`text-sm font-light mt-1 ${selected ? "text-white/80" : "text-muted"}`}>{t(`widthShort.${w.id}`)}</p>
                 {w.id === "11" && (
                   <span className={`mt-1 self-start text-[9px] uppercase tracking-[0.2em] px-2 py-1 rounded-sm ${selected ? "bg-white/20 text-white" : "bg-choco text-white"}`}>
                     {t("recommended")}
@@ -567,74 +568,45 @@ function StepLapel({ config, set }: { config: Config; set: (k: keyof Config, v: 
             );
           })}
         </div>
-
-        {/* Side-by-side: what each width changes */}
-        <div className="mt-6 border border-border bg-white overflow-x-auto">
-          <table className="w-full text-left text-sm min-w-[520px]">
-            <thead>
-              <tr className="border-b border-border">
-                <th className="p-4 w-[22%]"></th>
-                {lapelWidths.map((w) => (
-                  <th key={w.id} className={`p-4 font-brand text-xl font-normal ${config.lapelWidth === w.id ? "bg-offwhite text-choco" : "text-ink"}`}>{w.label}</th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {(t.raw("compareRows") as { label: string; values: string[] }[]).map((row) => (
-                <tr key={row.label} className="border-b border-border last:border-b-0 align-top">
-                  <th className="p-4 text-[11px] uppercase tracking-[0.15em] text-muted font-normal">{row.label}</th>
-                  {row.values.map((v, i) => (
-                    <td key={i} className={`p-4 font-light leading-relaxed text-muted ${config.lapelWidth === lapelWidths[i]?.id ? "bg-offwhite text-ink" : ""}`}>{v}</td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
       </div>
     </div>
   );
 }
 
-// Highlights, directly on the photo, the one detail that tells a notch lapel
-// from a peak lapel. Coordinates are in the photo's own 750×1000 space.
-const LAPEL_HIGHLIGHTS: Record<string, { cx: number; cy: number; rx: number; ry: number; pillY: number; edge: string }> = {
-  // edge = the detail itself, traced in bright colour (dark cloth hides it otherwise)
-  notch: { cx: 528, cy: 240, rx: 90, ry: 72, pillY: 335, edge: "493,238 546,208 563,272 440,470 300,700 185,900" },
-  peak: { cx: 595, cy: 215, rx: 95, ry: 70, pillY: 315, edge: "553,209 640,187 560,330 470,470 330,720" },
+// A brightened close-up of the one detail that tells a notch lapel from a peak
+// lapel (the photos are dark, so the detail is hard to see at full size).
+// Crop = a 220×220 square in the photo's own 750×1000 space.
+const LAPEL_ZOOM: Record<string, { x: number; y: number }> = {
+  notch: { x: 425, y: 130 },
+  peak: { x: 495, y: 105 },
 };
 
-function LapelHighlight({ id, label }: { id: string; label: string }) {
-  const h = LAPEL_HIGHLIGHTS[id];
-  if (!h) return null;
-  const pillW = 40 + label.length * 20;
+function LapelZoom({ id, photo, label }: { id: string; photo: string; label: string }) {
+  const c = LAPEL_ZOOM[id];
+  if (!c) return null;
+  const SIZE = 220;
   return (
-    <svg viewBox="0 0 750 1000" preserveAspectRatio="xMidYMin slice" className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
-      <ellipse cx={h.cx} cy={h.cy} rx={h.rx} ry={h.ry} fill="rgba(255,255,255,0.08)" stroke="#fff" strokeWidth="5" strokeDasharray="14 9" />
-      <polyline points={h.edge} fill="none" stroke="#f2c76e" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <line x1={h.cx} y1={h.cy + h.ry} x2={h.cx} y2={h.pillY} stroke="#fff" strokeWidth="4" />
-      <rect x={h.cx - pillW / 2} y={h.pillY} width={pillW} height="56" rx="8" fill="#fff" />
-      <text x={h.cx} y={h.pillY + 38} textAnchor="middle" fontSize="30" fontWeight="600" fill="#1a1a1a">{label}</text>
-    </svg>
+    <div className="absolute left-3 bottom-3 w-[42%] aspect-square rounded-md overflow-hidden border-[3px] border-white shadow-lg bg-offwhite pointer-events-none">
+      <div className="absolute inset-0"
+        style={{
+          backgroundImage: `url(${photo})`,
+          backgroundRepeat: "no-repeat",
+          backgroundSize: `${(750 / SIZE) * 100}% auto`,
+          backgroundPosition: `${(c.x / (750 - SIZE)) * 100}% ${(c.y / (1000 - SIZE)) * 100}%`,
+          filter: "brightness(1.9) contrast(1.15)",
+        }} />
+      <span className="absolute inset-x-0 bottom-0 text-center text-xs font-semibold tracking-wide bg-white text-ink py-1.5">{label}</span>
+    </div>
   );
 }
 
-// Schematic jacket front: the lapel is drawn at a proportionally exaggerated
-// width so the 10 / 11 / 12 cm difference is readable at a glance.
+// Two lapels, nothing else: the wider the lapel, the more of the chest it covers.
 function LapelWidthDiagram({ cm }: { cm: number }) {
-  const w = 40 + (cm - 10) * 11; // 40 / 51 / 62 px
-  const left = `M84 24 L${84 - w} 50 L${100 - w * 0.18} 132 L100 132 Z`;
-  const right = `M116 24 L${116 + w} 50 L${100 + w * 0.18} 132 L100 132 Z`;
+  const w = 24 + (cm - 10) * 14; // 24 / 38 / 52
   return (
-    <svg viewBox="0 0 200 190" className="w-full h-auto" aria-hidden="true">
-      <path d="M26 44 L84 20 L100 40 L116 20 L174 44 L182 186 L18 186 Z" fill="none" stroke="currentColor" strokeOpacity="0.35" strokeWidth="2" />
-      <path d="M84 20 L100 132 L116 20" fill="none" stroke="currentColor" strokeOpacity="0.35" strokeWidth="2" />
-      <path d={left} fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
-      <path d={right} fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
-      <line x1={84 - w} y1="164" x2="84" y2="164" stroke="currentColor" strokeWidth="2" />
-      <line x1={84 - w} y1="158" x2={84 - w} y2="170" stroke="currentColor" strokeWidth="2" />
-      <line x1="84" y1="158" x2="84" y2="170" stroke="currentColor" strokeWidth="2" />
-      <text x={84 - w / 2} y="184" textAnchor="middle" fontSize="15" fill="currentColor">{cm} cm</text>
+    <svg viewBox="0 0 160 110" className="w-full h-auto" aria-hidden="true">
+      <path d={`M72 6 L${72 - w} 30 L68 104 Z`} fill="currentColor" fillOpacity="0.85" />
+      <path d={`M88 6 L${88 + w} 30 L92 104 Z`} fill="currentColor" fillOpacity="0.85" />
     </svg>
   );
 }
@@ -744,24 +716,21 @@ function StepPleats({ config, set }: { config: Config; set: (k: keyof Config, v:
   );
 }
 
-// Dashed frame on the part of the photo that differs between the two hems
-// (coordinates in the photo's own 750×1000 space).
-const HEM_HIGHLIGHTS: Record<string, { x: number; y: number; w: number; h: number; cuff?: boolean }> = {
-  plain: { x: 165, y: 790, w: 425, h: 140 },
-  turnup4: { x: 165, y: 722, w: 420, h: 200, cuff: true },
+// A gold bracket in the left margin, spanning exactly the part of the leg that
+// differs between the two hems (coordinates in the photo's 750×1000 space).
+const HEM_BRACKETS: Record<string, { y1: number; y2: number }> = {
+  plain: { y1: 850, y2: 925 },
+  turnup4: { y1: 730, y2: 915 },
 };
 
 function HemHighlight({ id, label }: { id: string; label: string }) {
-  const r = HEM_HIGHLIGHTS[id];
+  const r = HEM_BRACKETS[id];
   if (!r) return null;
-  const pillW = 40 + label.length * 20;
-  const cx = r.x + r.w / 2;
+  const mid = (r.y1 + r.y2) / 2;
   return (
     <svg viewBox="0 0 750 1000" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
-      <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="6" fill="rgba(176,138,90,0.14)" stroke="#b08a5a" strokeWidth="6" strokeDasharray="16 10" />
-      <rect x={cx - pillW / 2} y="560" width={pillW} height="56" rx="8" fill="#fff" stroke="#b08a5a" strokeWidth="2" />
-      <text x={cx} y="598" textAnchor="middle" fontSize="30" fontWeight="600" fill="#1a1a1a">{label}</text>
-      <line x1={cx} y1="616" x2={cx} y2={r.y} stroke="#b08a5a" strokeWidth="4" />
+      <path d={`M158 ${r.y1} L140 ${r.y1} L140 ${r.y2} L158 ${r.y2}`} fill="none" stroke="#b08a5a" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+      <text x="126" y={mid + 10} textAnchor="end" fontSize="30" fontWeight="600" fill="#8a6a3a">{label}</text>
     </svg>
   );
 }
