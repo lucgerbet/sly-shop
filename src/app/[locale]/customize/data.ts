@@ -145,7 +145,7 @@ export const CLOSURES = [
     label: "Croisé 6×2",
     sub: "Double boutonnage classique, six boutons.",
     detail: "Trois rangées par côté, dont deux boutons qui ferment. La grande allure du croisé, plus structurée et plus élancée.",
-    photo: "/photos/closures/db4x2.jpg", // TODO: dedicated 6x2 photo
+    photo: "/photos/closures/db6x2.jpg",
   },
 ];
 
